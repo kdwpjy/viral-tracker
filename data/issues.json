@@ -1,31 +1,86 @@
 {
-  "updated_at": "2026-11-29T07:28:12.885808+09:00",
+  "updated_at": "2026-11-29T13:33:01.958885+09:00",
   "hot": [
     {
-      "uid": "28a8470749a8f6747bb7ecdfd3d5e1fe",
+      "uid": "8244c825283dec396b8676fc90b8e73f",
       "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://biz.heraldcorp.com/article/10952026?ref=naver",
-      "title": "집밥 물가 오르는데 배달비는 ‘0원’…美 배달업계 ‘무료배달’ 전쟁...새 창 열림",
-      "summary": "집밥 물가 오르는데 배달비는 ‘0원’…美 배달업계 ‘무료배달’ 전쟁 전 세계적으로 수억명의 프라임 회원을 확보한 아마존은 이번 제휴를 통해 미국 회원들이 음식 배달 비용을 연간",
+      "url": "https://www.insight.co.kr/news/583998",
+      "title": "결혼까지 생각했던 남친과 헤어졌다... 우연히 확인한 배달앱 리뷰가 이...새 창 열림",
+      "summary": "결혼까지 생각했던 남친과 헤어졌다 우연히 확인한 배달앱 리뷰가 이",
+      "sentiment": "negative",
+      "tags": [
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 62.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-29T12:29:34+09:00",
+      "processed_at": "2026-11-29T13:31:42.020888+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "bf9cf4d05bcd2f532e45f9b5d3e9ac81",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.segye.com/newsView/20261129502475?OutUrl=naver",
+      "title": "배달음식도 일회용기 대신 다회용기…배민·쿠팡이츠·요기요가 바꾸는...새 창 열림",
+      "summary": "배달음식도 일회용기 대신 다회용기…배민·쿠팡이츠·요기요가 바꾸는 배민, 연세대·이화여대·명지대서 다회용기 주문 캠페인 쿠팡이츠·요기요·땡겨요도 동참…서울 전역으로 서비스 확",
       "sentiment": "positive",
       "tags": [
-        "#가격·수수료",
+        "#서비스·품질",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 37.8,
+      "viral_score": 44.8,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-11-28T19:00:05+09:00",
-      "processed_at": "2026-11-29T07:28:10.297309+09:00",
+      "published_at": "2026-11-29T10:10:00+09:00",
+      "processed_at": "2026-11-29T13:31:23.867080+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달비",
-        "무료배달"
+        "배달의민족",
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "861e333dd83df7723811d497d3b9be43",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088799",
+      "title": "배민, 전국푸드뱅크 통해 도시락 1만 세트 전달…먹거리 지원 확대새 창 열림",
+      "summary": "배민, 전국푸드뱅크 통해 도시락 1만 세트 전달…먹거리 지원 확대새 창 열림 배달의민족(배민)이 보건복지부 '그냥드림' 사업에 동참해 위기가구에 도시락 1만 세트를 지원한다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 44.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-29T10:10:00+09:00",
+      "processed_at": "2026-11-29T13:31:27.076973+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -43,14 +98,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 35.5,
+      "viral_score": 32.8,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-11-27T20:25:23+09:00",
-      "processed_at": "2026-11-29T07:27:44.260273+09:00",
+      "processed_at": "2026-11-29T13:32:21.259216+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -60,30 +115,30 @@
       "duplicates": []
     },
     {
-      "uid": "879f85507bb2f31fef306f5164f272d4",
-      "brand": "배달의민족, 쿠팡이츠",
+      "uid": "28a8470749a8f6747bb7ecdfd3d5e1fe",
+      "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88517",
-      "title": "[시선] 신한은행 '땡겨요', 배민·쿠팡이츠 균열 속 존재감↑...자생력·...새 창 열림",
-      "summary": "[시선] 신한은행 '땡겨요', 배민·쿠팡이츠 균열 속 존재감↑ 배달 양강, 과징금·수수료 상한제 압박에 '흔들' '배민애즈' 등장, 광고비 필수",
-      "sentiment": "negative",
+      "url": "https://biz.heraldcorp.com/article/10952026?ref=naver",
+      "title": "집밥 물가 오르는데 배달비는 ‘0원’…美 배달업계 ‘무료배달’ 전쟁...새 창 열림",
+      "summary": "집밥 물가 오르는데 배달비는 ‘0원’…美 배달업계 ‘무료배달’ 전쟁 전 세계적으로 수억명의 프라임 회원을 확보한 아마존은 이번 제휴를 통해 미국 회원들이 음식 배달 비용을 연간",
+      "sentiment": "positive",
       "tags": [
-        "#점주·자영업",
+        "#가격·수수료",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 30.6,
+      "viral_score": 32.5,
       "status": "Stable",
       "stakeholders": [
-        "점주"
+        "소비자"
       ],
-      "published_at": "2026-11-27T08:00:00+09:00",
-      "processed_at": "2026-11-29T07:27:20.784808+09:00",
+      "published_at": "2026-11-28T19:00:05+09:00",
+      "processed_at": "2026-11-29T13:32:58.447430+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
+        "배달비",
+        "무료배달"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -101,14 +156,14 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 27.7,
+      "viral_score": 25.5,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-11-27T14:34:05+09:00",
-      "processed_at": "2026-11-29T07:27:46.836412+09:00",
+      "processed_at": "2026-11-29T13:32:24.614314+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -130,14 +185,14 @@
         "#점주·자영업",
         "#소비자반응"
       ],
-      "viral_score": 27.1,
+      "viral_score": 24.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-11-28T04:43:00+09:00",
-      "processed_at": "2026-11-29T07:28:12.881298+09:00",
+      "processed_at": "2026-11-29T13:33:01.954565+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -159,48 +214,18 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 25.2,
+      "viral_score": 23.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-11-27T14:24:04+09:00",
-      "processed_at": "2026-11-29T07:27:18.284973+09:00",
+      "processed_at": "2026-11-29T13:31:54.460171+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "c0c2b205c701aeba65e4c031edfb3f2c",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.youthdaily.co.kr/news/article.html?no=230434",
-      "title": "\"포장에도 배달비 적용\"...'배달 앱' 음식값, 매장 보다 400∼3천500원↑새 창 열림",
-      "summary": "\"포장에도 배달비 적용\" '배달 앱' 음식값, 매장 보다 400∼3천500원↑새 창 열림",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#소비자반응"
-      ],
-      "viral_score": 21.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-11-27T12:08:52+09:00",
-      "processed_at": "2026-11-29T07:27:51.666230+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달비"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -217,13 +242,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 19.5,
+      "viral_score": 17.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-27T21:02:17+09:00",
-      "processed_at": "2026-11-29T07:27:05.468203+09:00",
+      "processed_at": "2026-11-29T13:31:36.737871+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -245,40 +270,13 @@
         "#기업·정책",
         "#감동·긍정"
       ],
-      "viral_score": 18.5,
+      "viral_score": 15.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-28T10:00:00+09:00",
-      "processed_at": "2026-11-29T07:27:00.945704+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "47a0700e46c97a8912e1803f8b430d9c",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631207",
-      "title": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림",
-      "summary": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림 배달의민족이 운영하는 배민B마트가 주문 후 30분 내에 배달되는 퀵커머스 서비스의 편리함을 알리는 신규 광고",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고"
-      ],
-      "viral_score": 18.4,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-27T17:56:33+09:00",
-      "processed_at": "2026-11-29T07:27:07.384267+09:00",
+      "processed_at": "2026-11-29T13:31:30.233177+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -289,6 +287,108 @@
     }
   ],
   "feed": [
+    {
+      "uid": "8244c825283dec396b8676fc90b8e73f",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.insight.co.kr/news/583998",
+      "title": "결혼까지 생각했던 남친과 헤어졌다... 우연히 확인한 배달앱 리뷰가 이...새 창 열림",
+      "summary": "결혼까지 생각했던 남친과 헤어졌다 우연히 확인한 배달앱 리뷰가 이",
+      "sentiment": "negative",
+      "tags": [
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 62.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-29T12:29:34+09:00",
+      "processed_at": "2026-11-29T13:31:42.020888+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "bf9cf4d05bcd2f532e45f9b5d3e9ac81",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.segye.com/newsView/20261129502475?OutUrl=naver",
+      "title": "배달음식도 일회용기 대신 다회용기…배민·쿠팡이츠·요기요가 바꾸는...새 창 열림",
+      "summary": "배달음식도 일회용기 대신 다회용기…배민·쿠팡이츠·요기요가 바꾸는 배민, 연세대·이화여대·명지대서 다회용기 주문 캠페인 쿠팡이츠·요기요·땡겨요도 동참…서울 전역으로 서비스 확",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 44.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-29T10:10:00+09:00",
+      "processed_at": "2026-11-29T13:31:23.867080+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "배민·쿠팡이츠 ‘타임 할인’ 맞불 속…요기요, ‘요기패스 200만’ 록...새 창 열림",
+          "url": "https://www.ceoscoredaily.com/page/view/2026110516030527079",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "472c4ef3c674fc17da6bc614406bc61b",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.seoultimes.news/news/article.html?no=2000102535",
+      "title": "배민, 위기가구에 ‘배민드림도시락’ 1만 세트 지원새 창 열림",
+      "summary": "배민, 위기가구에 ‘배민드림도시락’ 1만 세트 지원새 창 열림 보건복지부 ‘그냥드림’ 사업 동참…지자체·전국푸드뱅크 통해 전달 임직원 직접 포장한 도시락 200세트 전남 ",
+      "sentiment": "positive",
+      "tags": [
+        "#마케팅·광고",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 57.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "직원"
+      ],
+      "published_at": "2026-11-23T13:32:10+09:00",
+      "processed_at": "2026-11-23T13:40:45.081871+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "배민, 기부 외식업소 1만4215곳 지원새 창 열림",
+          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=667674",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 전국푸드뱅크 통해 도시락 1만 세트 전달…먹거리 지원 확대새 창 열림",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088799",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
     {
       "uid": "28a8470749a8f6747bb7ecdfd3d5e1fe",
       "brand": "배달앱 일반",
@@ -302,13 +402,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 37.8,
+      "viral_score": 32.5,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-28T19:00:05+09:00",
-      "processed_at": "2026-11-29T07:28:10.297309+09:00",
+      "processed_at": "2026-11-29T13:32:58.447430+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -479,13 +579,13 @@
       "duplicate_count": 2,
       "duplicates": [
         {
-          "title": "배민B마트, 장보기 불편 줄인다…평균 30분 즉시 배송 강조새 창 열림",
-          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117360",
+          "title": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631207",
           "channel": "네이버뉴스"
         },
         {
-          "title": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631207",
+          "title": "배민B마트, 장보기 불편 줄인다…평균 30분 즉시 배송 강조새 창 열림",
+          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117360",
           "channel": "네이버뉴스"
         }
       ]
@@ -871,13 +971,13 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 10.7,
+      "viral_score": 9.8,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-11-27T06:40:00+09:00",
-      "processed_at": "2026-11-29T07:27:55.538026+09:00",
+      "processed_at": "2026-11-29T13:32:36.792589+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1018,14 +1118,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 8.6,
+      "viral_score": 8.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "라이더"
       ],
       "published_at": "2026-11-26T10:44:46+09:00",
-      "processed_at": "2026-11-29T07:27:41.841839+09:00",
+      "processed_at": "2026-11-29T13:32:17.832995+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1206,13 +1306,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 35.2,
+      "viral_score": 34.9,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-11-25T16:43:40+09:00",
-      "processed_at": "2026-11-29T07:27:13.530353+09:00",
+      "processed_at": "2026-11-29T13:31:47.713485+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1270,13 +1370,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 18.8,
+      "viral_score": 18.6,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-11-25T10:14:10+09:00",
-      "processed_at": "2026-11-29T07:27:25.376197+09:00",
+      "processed_at": "2026-11-29T13:32:04.428778+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1823,47 +1923,6 @@
       "duplicates": []
     },
     {
-      "uid": "a8b7d9728a9777b56bd43b60c00da489",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.ceoscoredaily.com/page/view/2026091616513276662",
-      "title": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부...새 창 열림",
-      "summary": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부 중소벤처기업부는 저렴한 수수료를 내세운 공공·상생배달앱에 1200억원대 예산을 편성했고, 국회에서는 민간 배",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 84.3,
-      "status": "Hot",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-09-16T17:22:18+09:00",
-      "processed_at": "2026-09-16T18:05:28.339759+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "[배달앱 제재 이후] '수수료 상한제' 재점화…엇갈린 이해관계자 목소리...새 창 열림",
-          "url": "https://dealsite.co.kr/articles/173248",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "\"수수료 상한제 강행, '알뜰배달 무료' 폐지 검토\"...배달앱 규제 역풍 ...새 창 열림",
-          "url": "https://www.ajunews.com/view/20261120155423260",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "ff696ba38658c3bec65113b016cb5cc3",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -1924,6 +1983,42 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
+    },
+    {
+      "uid": "a8b7d9728a9777b56bd43b60c00da489",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.ceoscoredaily.com/page/view/2026091616513276662",
+      "title": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부...새 창 열림",
+      "summary": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부 중소벤처기업부는 저렴한 수수료를 내세운 공공·상생배달앱에 1200억원대 예산을 편성했고, 국회에서는 민간 배",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 84.3,
+      "status": "Hot",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-09-16T17:22:18+09:00",
+      "processed_at": "2026-09-16T18:05:28.339759+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "\"수수료 상한제 강행, '알뜰배달 무료' 폐지 검토\"...배달앱 규제 역풍 ...새 창 열림",
+          "url": "https://www.ajunews.com/view/20261120155423260",
+          "channel": "네이버뉴스"
+        }
+      ]
     },
     {
       "uid": "f661db9726d19d3b14eeb22d97221e2c",
@@ -1990,8 +2085,8 @@
       "summary": "\"할인 끝, 단골 모셔라\"… 배달앱 ‘구독·적립’ 록인 전쟁새 창 열림 시장 1위 배달의민족은 지난달 1일 기존 구독 서비스에 포인트 적립 기능을 더한 '배민클럽 에디션 2'를 출",
       "sentiment": "neutral",
       "tags": [
-        "#가격·수수료",
         "#서비스·품질",
+        "#소비자반응",
         "#마케팅·광고"
       ],
       "viral_score": 12.7,
@@ -2001,7 +2096,7 @@
         "점주"
       ],
       "published_at": "2026-11-23T16:13:45+09:00",
-      "processed_at": "2026-11-29T07:27:37.083043+09:00",
+      "processed_at": "2026-11-29T13:32:14.382942+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -2076,41 +2171,6 @@
           "title": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준",
           "url": "https://www.clien.net/service/board/news/19297376",
           "channel": "클리앙"
-        }
-      ]
-    },
-    {
-      "uid": "472c4ef3c674fc17da6bc614406bc61b",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.seoultimes.news/news/article.html?no=2000102535",
-      "title": "배민, 위기가구에 ‘배민드림도시락’ 1만 세트 지원새 창 열림",
-      "summary": "배민, 위기가구에 ‘배민드림도시락’ 1만 세트 지원새 창 열림 보건복지부 ‘그냥드림’ 사업 동참…지자체·전국푸드뱅크 통해 전달 임직원 직접 포장한 도시락 200세트 전남 ",
-      "sentiment": "positive",
-      "tags": [
-        "#마케팅·광고",
-        "#기업·정책",
-        "#감동·긍정"
-      ],
-      "viral_score": 57.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "직원"
-      ],
-      "published_at": "2026-11-23T13:32:10+09:00",
-      "processed_at": "2026-11-23T13:40:45.081871+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민, 기부 외식업소 1만4215곳 지원새 창 열림",
-          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=667674",
-          "channel": "네이버뉴스"
         }
       ]
     },
@@ -7336,35 +7396,6 @@
       "duplicates": []
     },
     {
-      "uid": "237b33c4a77c6c9ba22a932fa85af574",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.ceoscoredaily.com/page/view/2026110516030527079",
-      "title": "배민·쿠팡이츠 ‘타임 할인’ 맞불 속…요기요, ‘요기패스 200만’ 록...새 창 열림",
-      "summary": "배민·쿠팡이츠 ‘타임 할인’ 맞불 속…요기요, ‘요기패스 200만’ 록 배달의민족(배민)과 쿠팡이츠의 타임세일 공세 속에서, 요기요는 포인트 적립과 제휴 혜택을 무기로 실속형 충성",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 41.2,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-07T07:00:00+09:00",
-      "processed_at": "2026-11-07T08:59:00.550392+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "2b90c389f716e97966b86c719b3bef89",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "다음뉴스",
@@ -9038,40 +9069,39 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "aea28fca22aa2dbb3b006a2e2eee2cfb",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=730440",
-      "title": "[배달앱, 어디까지②] 2만원 주문에 6116원 부담, '수수료의 무게'새 창 열림",
-      "summary": "[배달앱, 어디까지②] 2만원 주문에 6116원 부담, '수수료의 무게'새 창 열림 거래비용 구성은 중개수수료가 42",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 22.3,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-03T06:20:00+09:00",
-      "processed_at": "2026-11-04T07:50:58.082740+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
+        {
+          "uid": "861e333dd83df7723811d497d3b9be43",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088799",
+          "title": "배민, 전국푸드뱅크 통해 도시락 1만 세트 전달…먹거리 지원 확대새 창 열림",
+          "summary": "배민, 전국푸드뱅크 통해 도시락 1만 세트 전달…먹거리 지원 확대새 창 열림 배달의민족(배민)이 보건복지부 '그냥드림' 사업에 동참해 위기가구에 도시락 1만 세트를 지원한다",
+          "sentiment": "positive",
+          "tags": [
+            "#서비스·품질",
+            "#기업·정책",
+            "#감동·긍정"
+          ],
+          "viral_score": 44.8,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-11-29T10:10:00+09:00",
+          "processed_at": "2026-11-29T13:31:27.076973+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
         {
           "uid": "f742225453ae77fdcba8ed11d9d9ec70",
           "brand": "배달의민족",
@@ -9085,13 +9115,13 @@
             "#기업·정책",
             "#감동·긍정"
           ],
-          "viral_score": 18.5,
+          "viral_score": 15.9,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-11-28T10:00:00+09:00",
-          "processed_at": "2026-11-29T07:27:00.945704+09:00",
+          "processed_at": "2026-11-29T13:31:30.233177+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9112,40 +9142,13 @@
             "#서비스·품질",
             "#마케팅·광고"
           ],
-          "viral_score": 19.5,
+          "viral_score": 17.4,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-11-27T21:02:17+09:00",
-          "processed_at": "2026-11-29T07:27:05.468203+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "47a0700e46c97a8912e1803f8b430d9c",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631207",
-          "title": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림",
-          "summary": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림 배달의민족이 운영하는 배민B마트가 주문 후 30분 내에 배달되는 퀵커머스 서비스의 편리함을 알리는 신규 광고",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#마케팅·광고"
-          ],
-          "viral_score": 18.4,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-11-27T17:56:33+09:00",
-          "processed_at": "2026-11-29T07:27:07.384267+09:00",
+          "processed_at": "2026-11-29T13:31:36.737871+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9167,14 +9170,14 @@
             "#점주·자영업",
             "#소비자반응"
           ],
-          "viral_score": 15.3,
+          "viral_score": 14.1,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
           "published_at": "2026-11-27T16:24:27+09:00",
-          "processed_at": "2026-11-29T07:27:49.145909+09:00",
+          "processed_at": "2026-11-29T13:32:27.816202+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9196,14 +9199,14 @@
             "#점주·자영업",
             "#기업·정책"
           ],
-          "viral_score": 25.2,
+          "viral_score": 23.6,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
           "published_at": "2026-11-27T14:24:04+09:00",
-          "processed_at": "2026-11-29T07:27:18.284973+09:00",
+          "processed_at": "2026-11-29T13:31:54.460171+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9214,7 +9217,7 @@
         }
       ],
       "total": 5,
-      "avg_score": 19.4,
+      "avg_score": 23.2,
       "ratio": {
         "negative": 0,
         "positive": 60,
@@ -9223,44 +9226,15 @@
       "mentions": 6
     },
     "coupang": {
-      "issues": [
-        {
-          "uid": "180ee29362477b3e4fd28beb58c565f7",
-          "brand": "쿠팡이츠",
-          "channel": "네이버뉴스",
-          "url": "http://www.breaknews.com/1254563",
-          "title": "쿠팡이츠서비스-우리은행, '라이더 안전정산 서비스' 협약 체결새 창 열림",
-          "summary": "쿠팡이츠서비스-우리은행, '라이더 안전정산 서비스' 협약 체결새 창 열림 쿠팡이츠서비스는 라이더의 정산 피해를 막기 위해 지난 25일 우리은행과 '라이더 안전정산 서비스' 업무협약을",
-          "sentiment": "neutral",
-          "tags": [
-            "#서비스·품질",
-            "#라이더",
-            "#기업·정책"
-          ],
-          "viral_score": 14.0,
-          "status": "Stable",
-          "stakeholders": [
-            "라이더"
-          ],
-          "published_at": "2026-11-27T09:59:00+09:00",
-          "processed_at": "2026-11-29T07:27:53.644724+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "쿠팡이츠"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        }
-      ],
-      "total": 1,
-      "avg_score": 14.0,
+      "issues": [],
+      "total": 0,
+      "avg_score": 0,
       "ratio": {
         "negative": 0,
         "positive": 0,
-        "neutral": 100
+        "neutral": 0
       },
-      "mentions": 3
+      "mentions": 2
     }
   }
 }
