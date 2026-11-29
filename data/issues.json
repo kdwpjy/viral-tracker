@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-11-29T23:54:23.385072+09:00",
+  "updated_at": "2026-11-30T07:33:07.688324+09:00",
   "hot": [
+    {
+      "uid": "944675be2ecc5b4d2423efd6bc4661b0",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.dailian.co.kr/news/view/1720645/?sc=Naver",
+      "title": "온플법 대신 현행법 제재?…쿠팡이츠 과징금에 커지는 통상 긴장새 창 열림",
+      "summary": "온플법 대신 현행법 제재 …쿠팡이츠 과징금에 커지는 통상 긴장새 창 열림",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 63.0,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T06:34:00+09:00",
+      "processed_at": "2026-11-30T07:30:55.933728+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
     {
       "uid": "06cfd2f0c298b36cbaf337122396b54a",
       "brand": "배달앱 일반",
@@ -14,14 +42,14 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 68.4,
+      "viral_score": 54.7,
       "status": "Rising",
       "stakeholders": [
         "소비자",
         "라이더"
       ],
       "published_at": "2026-11-29T23:04:49+09:00",
-      "processed_at": "2026-11-29T23:54:16.841129+09:00",
+      "processed_at": "2026-11-30T07:32:59.560800+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -40,16 +68,15 @@
       "sentiment": "negative",
       "tags": [
         "#소비자반응",
-        "#마케팅·광고",
         "#감동·긍정"
       ],
-      "viral_score": 60.0,
-      "status": "Rising",
+      "viral_score": 48.6,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-29T18:37:51+09:00",
-      "processed_at": "2026-11-29T23:52:44.127240+09:00",
+      "processed_at": "2026-11-30T07:31:00.128645+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -76,13 +103,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 47.4,
+      "viral_score": 38.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-29T13:58:00+09:00",
-      "processed_at": "2026-11-29T23:52:52.527258+09:00",
+      "processed_at": "2026-11-30T07:31:10.855816+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -110,13 +137,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 37.3,
+      "viral_score": 29.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-29T14:43:17+09:00",
-      "processed_at": "2026-11-29T23:52:49.752624+09:00",
+      "processed_at": "2026-11-30T07:31:07.277496+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -138,13 +165,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 32.6,
+      "viral_score": 26.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-29T10:10:00+09:00",
-      "processed_at": "2026-11-29T23:52:26.128212+09:00",
+      "processed_at": "2026-11-30T07:30:41.346040+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -167,13 +194,13 @@
         "#기업·정책",
         "#감동·긍정"
       ],
-      "viral_score": 32.6,
+      "viral_score": 26.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-29T10:10:00+09:00",
-      "processed_at": "2026-11-29T23:52:29.260262+09:00",
+      "processed_at": "2026-11-30T07:30:45.326569+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -195,13 +222,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 31.5,
+      "viral_score": 24.8,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-29T20:40:00+09:00",
-      "processed_at": "2026-11-29T23:52:22.821389+09:00",
+      "processed_at": "2026-11-30T07:30:37.161297+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -223,47 +250,18 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 26.0,
+      "viral_score": 22.7,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-28T19:00:05+09:00",
-      "processed_at": "2026-11-29T23:54:20.000061+09:00",
+      "processed_at": "2026-11-30T07:33:03.563009+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달비",
         "무료배달"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "87dbece89df83ae01426958483475b93",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "http://www.yonhapnewstv.co.kr/news/MYH20261128134258pKE",
-      "title": "치솟는 배달 수수료 부담…공공배달앱 쓰자 달라졌다새 창 열림",
-      "summary": "치솟는 배달 수수료 부담…공공배달앱 쓰자 달라졌다새 창 열림 민간 배달앱의 높은 중개수수료 탓에, 배달비까지 떼고 나면 손에 쥐는 돈이 거의 없었기 때문입니다",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#점주·자영업",
-        "#소비자반응"
-      ],
-      "viral_score": 20.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-28T04:43:00+09:00",
-      "processed_at": "2026-11-29T23:54:23.380297+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -278,16 +276,15 @@
       "sentiment": "neutral",
       "tags": [
         "#마케팅·광고",
-        "#기업·정책",
-        "#감동·긍정"
+        "#기업·정책"
       ],
-      "viral_score": 12.8,
+      "viral_score": 11.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-28T10:00:00+09:00",
-      "processed_at": "2026-11-29T23:52:32.345554+09:00",
+      "processed_at": "2026-11-30T07:30:49.061861+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -298,6 +295,34 @@
     }
   ],
   "feed": [
+    {
+      "uid": "944675be2ecc5b4d2423efd6bc4661b0",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.dailian.co.kr/news/view/1720645/?sc=Naver",
+      "title": "온플법 대신 현행법 제재?…쿠팡이츠 과징금에 커지는 통상 긴장새 창 열림",
+      "summary": "온플법 대신 현행법 제재 …쿠팡이츠 과징금에 커지는 통상 긴장새 창 열림",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 63.0,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T06:34:00+09:00",
+      "processed_at": "2026-11-30T07:30:55.933728+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
     {
       "uid": "06cfd2f0c298b36cbaf337122396b54a",
       "brand": "배달앱 일반",
@@ -311,14 +336,14 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 68.4,
+      "viral_score": 54.7,
       "status": "Rising",
       "stakeholders": [
         "소비자",
         "라이더"
       ],
       "published_at": "2026-11-29T23:04:49+09:00",
-      "processed_at": "2026-11-29T23:54:16.841129+09:00",
+      "processed_at": "2026-11-30T07:32:59.560800+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -381,16 +406,15 @@
       "sentiment": "negative",
       "tags": [
         "#소비자반응",
-        "#마케팅·광고",
         "#감동·긍정"
       ],
-      "viral_score": 60.0,
-      "status": "Rising",
+      "viral_score": 48.6,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-29T18:37:51+09:00",
-      "processed_at": "2026-11-29T23:52:44.127240+09:00",
+      "processed_at": "2026-11-30T07:31:00.128645+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -451,13 +475,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 47.4,
+      "viral_score": 38.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-29T13:58:00+09:00",
-      "processed_at": "2026-11-29T23:52:52.527258+09:00",
+      "processed_at": "2026-11-30T07:31:10.855816+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -498,8 +522,13 @@
         "배달의민족",
         "쿠팡이츠"
       ],
-      "duplicate_count": 1,
+      "duplicate_count": 2,
       "duplicates": [
+        {
+          "title": "[2026 결산]몸집 키운 배민·쿠팡이츠···경쟁 방식 바뀐다새 창 열림",
+          "url": "http://www.finomy.com/news/articleView.html?idxno=267886",
+          "channel": "네이버뉴스"
+        },
         {
           "title": "배달음식도 일회용기 대신 다회용기…배민·쿠팡이츠·요기요가 바꾸는...새 창 열림",
           "url": "https://www.segye.com/newsView/20261129502475?OutUrl=naver",
@@ -560,13 +589,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 26.0,
+      "viral_score": 22.7,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-11-28T19:00:05+09:00",
-      "processed_at": "2026-11-29T23:54:20.000061+09:00",
+      "processed_at": "2026-11-30T07:33:03.563009+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -711,39 +740,34 @@
       "duplicates": []
     },
     {
-      "uid": "132216021c63dd12852bef9ab1e7e4ff",
+      "uid": "6626a4492c49ac02aff46572d808f48d",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.dailian.co.kr/news/view/1720430/?sc=Naver",
-      "title": "배민B마트, ‘평균 30분 배송’ 내세운 새 광고 공개새 창 열림",
-      "summary": "배민B마트, ‘평균 30분 배송’ 내세운 새 광고 공개새 창 열림 배달의민족이 장보기 상품을 주문 후 평균 30분 안에 받을 수 있다는 점을 내세워 배민B마트 광고에 나선다",
-      "sentiment": "neutral",
+      "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117360",
+      "title": "배민B마트, 장보기 불편 줄인다…평균 30분 즉시 배송 강조새 창 열림",
+      "summary": "배민B마트, 장보기 불편 줄인다…평균 30분 즉시 배송 강조새 창 열림 |데일리포스트=송협 대표기자| \"필요한 순간 필요한 만큼, 걱정 없는 장보기를 배민B마트에서 경험해 보시길 ",
+      "sentiment": "positive",
       "tags": [
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 31.6,
+      "viral_score": 34.3,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-11-27T11:46:00+09:00",
-      "processed_at": "2026-11-27T14:50:42.331940+09:00",
+      "published_at": "2026-11-27T21:02:17+09:00",
+      "processed_at": "2026-11-28T08:57:56.688779+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631207",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민B마트, 장보기 불편 줄인다…평균 30분 즉시 배송 강조새 창 열림",
-          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117360",
+          "title": "배민B마트, ‘평균 30분 배송’ 내세운 새 광고 공개새 창 열림",
+          "url": "https://www.dailian.co.kr/news/view/1720430/?sc=Naver",
           "channel": "네이버뉴스"
         }
       ]
@@ -832,6 +856,33 @@
           "channel": "네이버뉴스"
         }
       ]
+    },
+    {
+      "uid": "47a0700e46c97a8912e1803f8b430d9c",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631207",
+      "title": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림",
+      "summary": "배민B마트, '즉시 배달' 내세운 광고 공개…3편 시리즈 연말까지 전개새 창 열림 배달의민족이 운영하는 배민B마트가 주문 후 30분 내에 배달되는 퀵커머스 서비스의 편리함을 알리는 신규 광고",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 31.4,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-27T17:56:33+09:00",
+      "processed_at": "2026-11-28T08:57:57.997936+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "f3a70fb8496158190962fcb22d52cebf",
@@ -1101,13 +1152,13 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 8.8,
+      "viral_score": 8.3,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-11-27T06:40:00+09:00",
-      "processed_at": "2026-11-29T23:53:55.701710+09:00",
+      "processed_at": "2026-11-30T07:32:31.668458+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1248,14 +1299,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 7.8,
+      "viral_score": 7.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "라이더"
       ],
       "published_at": "2026-11-26T10:44:46+09:00",
-      "processed_at": "2026-11-29T23:53:37.280895+09:00",
+      "processed_at": "2026-11-30T07:32:08.132670+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1385,35 +1436,6 @@
       "duplicates": []
     },
     {
-      "uid": "0e3d6467fd2e3943d9b737b0fbed8c45",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "http://www.finomy.com/news/articleView.html?idxno=267886",
-      "title": "[2026 연말결산]몸집 키운 배민·쿠팡이츠···경쟁 방식 바뀐다새 창 열림",
-      "summary": "[2026 연말결산]몸집 키운 배민·쿠팡이츠···경쟁 방식 바뀐다새 창 열림 상생 논의에도 양사를 둘러싼 논란은 하반기까지 이어졌다",
-      "sentiment": "negative",
-      "tags": [
-        "#소비자반응",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 34.5,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-11-25T16:43:40+09:00",
-      "processed_at": "2026-11-29T23:53:01.106277+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "28c959dd77b35fbaa86005f01cf64937",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -1461,13 +1483,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 18.5,
+      "viral_score": 18.4,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-11-25T10:14:10+09:00",
-      "processed_at": "2026-11-29T23:53:17.562054+09:00",
+      "processed_at": "2026-11-30T07:31:42.038669+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -2192,7 +2214,7 @@
         "점주"
       ],
       "published_at": "2026-11-23T16:13:45+09:00",
-      "processed_at": "2026-11-29T23:53:30.845639+09:00",
+      "processed_at": "2026-11-30T07:32:04.085307+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -2532,40 +2554,6 @@
       "duplicates": []
     },
     {
-      "uid": "a93ce396eb5f439d487a836797d561e2",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.srtimes.kr/news/articleView.html?idxno=218281",
-      "title": "배민, 서대문구 대학가서 다회용기 이용 확대새 창 열림",
-      "summary": "배민, 서대문구 대학가서 다회용기 이용 확대새 창 열림 배민은 대학생들의 참여를 유도하기 위해 교내 홍보 활동과 할인 혜택을 제공한다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 61.7,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-22T10:42:49+09:00",
-      "processed_at": "2026-11-22T10:55:06.075059+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민, 연세대·이화여대 등 서울 대학가서 다회용기 배달 확대새 창 열림",
-          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=320879",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "810137ed23acd9539ff43e9ad2e5850b",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -2646,6 +2634,34 @@
       "comments": 0,
       "matched_keywords": [
         "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "a93ce396eb5f439d487a836797d561e2",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=218281",
+      "title": "배민, 서대문구 대학가서 다회용기 이용 확대새 창 열림",
+      "summary": "배민, 서대문구 대학가서 다회용기 이용 확대새 창 열림 배민은 대학생들의 참여를 유도하기 위해 교내 홍보 활동과 할인 혜택을 제공한다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 61.7,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-22T10:42:49+09:00",
+      "processed_at": "2026-11-22T10:55:06.075059+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -9075,34 +9091,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "d5b9e5180cb485348067ce9f552fef75",
-      "brand": "쿠팡이츠",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261103162221808",
-      "title": "쿠팡이츠, 배달파트너에 3000만원 규모 방한용품 기부",
-      "summary": "쿠팡이츠, 배달파트너에 3000만원 규모 방한용품 기부 김명규(왼쪽) 쿠팡이츠서비스 대표와 김동만 한국플랫폼프리랜서노동공제회 이사장이 3일 서울 영등포구 한국노총회",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#기업·정책",
-        "#감동·긍정"
-      ],
-      "viral_score": 36.2,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-03T16:22:00+09:00",
-      "processed_at": "2026-11-04T02:32:23.052985+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
@@ -9121,13 +9109,13 @@
             "#점주·자영업",
             "#마케팅·광고"
           ],
-          "viral_score": 31.5,
+          "viral_score": 24.8,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-11-29T20:40:00+09:00",
-          "processed_at": "2026-11-29T23:52:22.821389+09:00",
+          "processed_at": "2026-11-30T07:30:37.161297+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9149,13 +9137,13 @@
             "#기업·정책",
             "#감동·긍정"
           ],
-          "viral_score": 32.6,
+          "viral_score": 26.4,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-11-29T10:10:00+09:00",
-          "processed_at": "2026-11-29T23:52:29.260262+09:00",
+          "processed_at": "2026-11-30T07:30:45.326569+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9174,16 +9162,15 @@
           "sentiment": "neutral",
           "tags": [
             "#마케팅·광고",
-            "#기업·정책",
-            "#감동·긍정"
+            "#기업·정책"
           ],
-          "viral_score": 12.8,
+          "viral_score": 11.2,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-11-28T10:00:00+09:00",
-          "processed_at": "2026-11-29T23:52:32.345554+09:00",
+          "processed_at": "2026-11-30T07:30:49.061861+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9194,7 +9181,7 @@
         }
       ],
       "total": 3,
-      "avg_score": 25.6,
+      "avg_score": 20.8,
       "ratio": {
         "negative": 0,
         "positive": 33,
@@ -9203,15 +9190,44 @@
       "mentions": 5
     },
     "coupang": {
-      "issues": [],
-      "total": 0,
-      "avg_score": 0,
+      "issues": [
+        {
+          "uid": "944675be2ecc5b4d2423efd6bc4661b0",
+          "brand": "쿠팡이츠",
+          "channel": "네이버뉴스",
+          "url": "https://www.dailian.co.kr/news/view/1720645/?sc=Naver",
+          "title": "온플법 대신 현행법 제재?…쿠팡이츠 과징금에 커지는 통상 긴장새 창 열림",
+          "summary": "온플법 대신 현행법 제재 …쿠팡이츠 과징금에 커지는 통상 긴장새 창 열림",
+          "sentiment": "negative",
+          "tags": [
+            "#가격·수수료",
+            "#마케팅·광고",
+            "#기업·정책"
+          ],
+          "viral_score": 63.0,
+          "status": "Rising",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-11-30T06:34:00+09:00",
+          "processed_at": "2026-11-30T07:30:55.933728+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "쿠팡이츠"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        }
+      ],
+      "total": 1,
+      "avg_score": 63.0,
       "ratio": {
-        "negative": 0,
+        "negative": 100,
         "positive": 0,
         "neutral": 0
       },
-      "mentions": 2
+      "mentions": 3
     }
   }
 }
