@@ -1,26 +1,556 @@
 {
-  "updated_at": "2026-11-30T14:04:26.182957+09:00",
+  "updated_at": "2026-12-01T02:51:23.773010+09:00",
   "hot": [
     {
-      "uid": "19f6286a931067b4c9919bb3e0025361",
+      "uid": "5d114b310a830208f56c8ed938de54f6",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105159",
+      "title": "배달앱 음식점 10곳 중 7곳 매장보다 비싸…포장 주문도 배달가격 적용새 창 열림",
+      "summary": "배달앱 음식점 10곳 중 7곳 매장보다 비싸…포장 주문도 배달가격 적용새 창 열림 매장가격 보다 배달앱 음식 가격이 더 비싸다는 사실이 다시 한 번 확인 됐다",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#소비자반응"
+      ],
+      "viral_score": 47.7,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-11-30T17:10:00+09:00",
+      "processed_at": "2026-12-01T02:50:34.702137+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "882214882a2d1f77cbe7be7fac8c257a",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=329148",
+      "title": "프랭크버거, 쿠팡이츠 첫 주문·90일 이상 미주문 와우회원에 5000원 할인새 창 열림",
+      "summary": "프랭크버거, 쿠팡이츠 첫 주문·90일 이상 미주문 와우회원에 5000원 할인새 창 열림 버거 브랜드 프랭크버거가 11월에 이어 12월에도 쿠팡이츠 와우회원에게 5000원 할인 혜택을 제공하는 '와",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 46.6,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T18:48:19+09:00",
+      "processed_at": "2026-12-01T02:50:26.648302+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "10a86f94603ede0c1a1a101ac03aad8b",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.catchnews.kr/news/articleView.html?idxno=131120",
-      "title": "\"내달6일까지 '이삭 햄치즈토스트' 1천원\" 배민 '배짱할인'새 창 열림",
-      "summary": "\"내달6일까지 '이삭 햄치즈토스트' 1천원\" 배민 '배짱할인'새 창 열림 우아한형제들 관계자는 30일 \"올 한해 배민을 아껴주신 고객들에게 감사의 마음을 전하고자 많은 브랜드와 함께",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631990",
+      "title": "배민, 12월 연중 최대 할인 행사…인기 메뉴 1000원·반값 판매새 창 열림",
+      "summary": "배민, 12월 연중 최대 할인 행사…인기 메뉴 1000원·반값 판매새 창 열림 배달의민족(배민)이 연말을 맞아 주요 외식 프랜차이즈와 함께 연중 최대 규모의 할인 행사에 나선다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 45.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T18:05:47+09:00",
+      "processed_at": "2026-12-01T02:50:12.218854+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "배민, 연중 최대 프로모션 ‘배짱할인’ 개최새 창 열림",
+          "url": "https://www.inthenews.co.kr/news/article.html?no=95218",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "56887b9e3b1e7f9a244cff81f9e82429",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://byline.network/?p=9004111222629746",
+      "title": "이를 통해 매장 예약 SaaS나 배달앱 가맹점 영업 등 기존에 고려하지 않았던 분야의 후보자까지 탐색할 수 있다. 서치라이트AI는 휴리 출시를 계기로 AI 기반 인재 소싱 기술의 활용 범위를 넓히고, 산업별 적용 사례를 확보해 중견·대기업 시장으로 고객 기반을 확대할 계획이다. 양승모 서치라이트AI 대표는... 새 창 열림",
+      "summary": "이를 통해 매장 예약 SaaS나 배달앱 가맹점 영업 등 기존에 고려하지 않았던 분야의 후보자까지 탐색할 수 있다 서치라이트AI는 휴리 출시를 계기로 AI 기반 인재 소싱 기술의 활용 범위를 넓히고, 산업별 적용 사례를 확",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 43.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T19:46:43+09:00",
+      "processed_at": "2026-12-01T02:50:32.069897+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "aa0dbfd79317116b008b20868b2a2813",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=157911",
+      "title": "배민, 연말 할인부터 로봇 배달·리뷰 개편까지...'고객·파트너' 편의성...새 창 열림",
+      "summary": "배민, 연말 할인부터 로봇 배달·리뷰 개편까지 '고객·파트너' 편의성",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#점주·자영업"
+      ],
+      "viral_score": 41.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-11-30T13:46:27+09:00",
+      "processed_at": "2026-12-01T02:51:06.685266+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "736d5c39729737e2642ffd6f29bf963d",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.newsis.com/view/NISX20261130_0003889271",
+      "title": "미국육류수출협회, 배민과 '2026 딜리버리위크 시즌3'…20% 할인 기회새 창 열림",
+      "summary": "미국육류수출협회, 배민과 '2026 딜리버리위크 시즌3'…20% 할인 기회새 창 열림 미국육류수출협회는 역대 최대 규모의 '2026 딜리버리위크 시즌3'을 다음달 6일까지 일주일간 진행한다고 3",
       "sentiment": "positive",
       "tags": [
         "#서비스·품질",
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 58.5,
+      "viral_score": 40.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T16:42:43+09:00",
+      "processed_at": "2026-12-01T02:50:17.883318+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "a658c0173cedbc74ba4416182a071e5c",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=370894",
+      "title": "배달의민족, 12월 한 달간 연중 최대 프로모션 '배짱할인' 진행새 창 열림",
+      "summary": "배달의민족, 12월 한 달간 연중 최대 프로모션 '배짱할인' 진행새 창 열림 배달의민족(이하 배민) 운영사 우아한형제들은 오는 12월 31일까지 한 달간 연중 최대 규모 할인 프로모션인",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 39.0,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T15:31:38+09:00",
+      "processed_at": "2026-12-01T02:50:23.725784+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "06cfd2f0c298b36cbaf337122396b54a",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://biz.heraldcorp.com/article/10953070?ref=naver",
+      "title": "“쌀 5포대 1만원”…배달비 거부한 70대 손님, 차로 친 20대 배달원새 창 열림",
+      "summary": "“쌀 5포대 1만원”…배달비 거부한 70대 손님, 차로 친 20대 배달원새 창 열림 쌀 배송비 문제로 갈등을 빚던 70대 손님을 화물차로 들이받아 다치게 한 20대 남성이 집행유예를 선고받았다",
+      "sentiment": "negative",
+      "tags": [
+        "#라이더",
+        "#소비자반응",
+        "#기업·정책"
+      ],
+      "viral_score": 34.5,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "라이더"
+      ],
+      "published_at": "2026-11-29T23:04:49+09:00",
+      "processed_at": "2026-12-01T02:51:23.767616+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달비"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "6f7702d04a7efd5053d6fef27119070a",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271752140930004",
+      "title": "“라이더가 안전한 세상 꿈꾼다”…‘배민 라이더웨어’ 만드는 우아한...새 창 열림",
+      "summary": "“라이더가 안전한 세상 꿈꾼다”…‘배민 라이더웨어’ 만드는 우아한 그렇게 제작한 ‘배민라이더웨어’ 제품들은 좋은 품질과 합리적인 가격으로 라이더 사이에서 입소문을 탔다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 34.1,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-11-30T14:40:26+09:00",
+      "processed_at": "2026-12-01T02:51:03.679848+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "ea0c4cc91eb898534f22922514134406",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196536",
+      "title": "배달의민족, 이삭토스트 1000원에 판매… 행사 기간은?새 창 열림",
+      "summary": "배달의민족, 이삭토스트 1000원에 판매… 행사 기간은 사진=배달의민족 배달의민족(배민)이 이삭토스트 할인 행사를 진행한다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 33.0,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T19:17:31+09:00",
+      "processed_at": "2026-12-01T02:50:09.488761+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    }
+  ],
+  "feed": [
+    {
+      "uid": "56887b9e3b1e7f9a244cff81f9e82429",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://byline.network/?p=9004111222629746",
+      "title": "이를 통해 매장 예약 SaaS나 배달앱 가맹점 영업 등 기존에 고려하지 않았던 분야의 후보자까지 탐색할 수 있다. 서치라이트AI는 휴리 출시를 계기로 AI 기반 인재 소싱 기술의 활용 범위를 넓히고, 산업별 적용 사례를 확보해 중견·대기업 시장으로 고객 기반을 확대할 계획이다. 양승모 서치라이트AI 대표는... 새 창 열림",
+      "summary": "이를 통해 매장 예약 SaaS나 배달앱 가맹점 영업 등 기존에 고려하지 않았던 분야의 후보자까지 탐색할 수 있다 서치라이트AI는 휴리 출시를 계기로 AI 기반 인재 소싱 기술의 활용 범위를 넓히고, 산업별 적용 사례를 확",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 43.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T19:46:43+09:00",
+      "processed_at": "2026-12-01T02:50:32.069897+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "20cd53199b30153ceaae19c233758892",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250025",
+      "title": "국수나무, 배달의민족 첫 주문 고객 대상 전 메뉴 3,000원 할인새 창 열림",
+      "summary": "국수나무, 배달의민족 첫 주문 고객 대상 전 메뉴 3,000원 할인새 창 열림 국수 전문 분식 프랜차이즈 국수나무가 배달의민족에서 국수나무 메뉴를 처음 주문하는 고객을 대상으로 할인 프로",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 47.6,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-19T09:50:05+09:00",
+      "processed_at": "2026-11-19T14:00:14.555355+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "배달의민족, 이삭토스트 1000원에 판매… 행사 기간은?새 창 열림",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196536",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "f661db9726d19d3b14eeb22d97221e2c",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=328089",
+      "title": "프랭크버거, 쿠팡이츠 신규·장기 미이용 와우회원에 최대 1만원 할인새 창 열림",
+      "summary": "프랭크버거, 쿠팡이츠 신규·장기 미이용 와우회원에 최대 1만원 할인새 창 열림 수제버거 브랜드 프랭크버거가 배달 플랫폼 쿠팡이츠와 함께 와우회원에게 최대 1만원의 할인 혜택을 제공하는 프",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 47.0,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-23T18:19:36+09:00",
+      "processed_at": "2026-11-24T02:02:14.165017+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "프랭크버거, 쿠팡이츠 첫 주문·90일 이상 미주문 와우회원에 5000원 할인새 창 열림",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=329148",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "10a86f94603ede0c1a1a101ac03aad8b",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631990",
+      "title": "배민, 12월 연중 최대 할인 행사…인기 메뉴 1000원·반값 판매새 창 열림",
+      "summary": "배민, 12월 연중 최대 할인 행사…인기 메뉴 1000원·반값 판매새 창 열림 배달의민족(배민)이 연말을 맞아 주요 외식 프랜차이즈와 함께 연중 최대 규모의 할인 행사에 나선다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 45.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T18:05:47+09:00",
+      "processed_at": "2026-12-01T02:50:12.218854+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "c0c2b205c701aeba65e4c031edfb3f2c",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=230434",
+      "title": "\"포장에도 배달비 적용\"...'배달 앱' 음식값, 매장 보다 400∼3천500원↑새 창 열림",
+      "summary": "\"포장에도 배달비 적용\" '배달 앱' 음식값, 매장 보다 400∼3천500원↑새 창 열림",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#소비자반응"
+      ],
+      "viral_score": 59.4,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-11-27T12:08:52+09:00",
+      "processed_at": "2026-11-27T14:51:41.100661+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달비"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "배달앱 음식점 10곳 중 7곳 매장보다 비싸…포장 주문도 배달가격 적용새 창 열림",
+          "url": "http://www.dailypop.kr/news/articleView.html?idxno=105159",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배달앱 음식 70% 매장보다 비싸새 창 열림",
+          "url": "https://www.bigtanews.co.kr/article/view/big202611270016",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "ecb88420b62916a747960130b3a7cb50",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.newsdream.kr/news/articleView.html?idxno=123300",
+      "title": "배달의민족, 연중 최대 프로모션 '배짱할인' 개최새 창 열림",
+      "summary": "배달의민족, 연중 최대 프로모션 '배짱할인' 개최새 창 열림 배달의민족(이하 배민) 운영사 우아한형제들이 연말 외식 수요를 겨냥해 12월 한 달간 주요 프랜차이즈 브랜드",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 53.8,
       "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-11-30T11:53:09+09:00",
-      "processed_at": "2026-11-30T14:03:04.092687+09:00",
+      "published_at": "2026-11-30T13:54:34+09:00",
+      "processed_at": "2026-11-30T14:02:52.743795+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "백억커피, '최대 6천원' 쿠팡이츠 할인 프로모션 진행새 창 열림",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=885899",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 연중 최대 프로모션 ‘배짱할인’ 개최새 창 열림",
+          "url": "https://www.inthenews.co.kr/news/article.html?no=95218",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "cfbfaedf070b8b17f8156d049db992ba",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121772",
+      "title": "미국육류수출협회, 배달의민족과 '2026 딜리버리위크 시즌 3' 진행새 창 열림",
+      "summary": "미국육류수출협회, 배달의민족과 '2026 딜리버리위크 시즌 3' 진행새 창 열림 미국육류수출협회가 다음 달 6일까지 배달의민족과 함께 미국산 소고기와 돼지고기 메뉴를 할인하는 '2026 딜",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 50.4,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-30T11:45:54+09:00",
+      "processed_at": "2026-11-30T14:03:17.694303+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "미국육류수출협회, 배민과 '2026 딜리버리위크 시즌3'…20% 할인 기회새 창 열림",
+          "url": "https://www.newsis.com/view/NISX20261130_0003889271",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "d4fcfe8d9de7c70bcaa97e1d69ce1300",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=268341",
+      "title": "배민, 프랜차이즈 협업으로 연말 배달 수요 공략새 창 열림",
+      "summary": "배민, 프랜차이즈 협업으로 연말 배달 수요 공략새 창 열림 배민 운영사 우아한형제들은 오는 12월31일까지 연중 최대 규모 프로모션인 '배짱할인'을 진행한다고 30일 ",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 30.8,
+      "status": "Stable",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-11-30T16:30:52+09:00",
+      "processed_at": "2026-12-01T02:50:20.646569+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -57,60 +587,32 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "배민, 연중 최대 '배짱할인' 행사...12월 한 달간 진행새 창 열림",
-          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719122",
+          "title": "배달의민족, 12월 한 달간 연중 최대 프로모션 '배짱할인' 진행새 창 열림",
+          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=370894",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "ecb88420b62916a747960130b3a7cb50",
+      "uid": "6f7702d04a7efd5053d6fef27119070a",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "http://www.newsdream.kr/news/articleView.html?idxno=123300",
-      "title": "배달의민족, 연중 최대 프로모션 '배짱할인' 개최새 창 열림",
-      "summary": "배달의민족, 연중 최대 프로모션 '배짱할인' 개최새 창 열림 배달의민족(이하 배민) 운영사 우아한형제들이 연말 외식 수요를 겨냥해 12월 한 달간 주요 프랜차이즈 브랜드",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 53.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-30T13:54:34+09:00",
-      "processed_at": "2026-11-30T14:02:52.743795+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "fddadc5bdc1af6c5d9df3ebfe847cfa2",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=516874",
-      "title": "[뉴스워커_우아한형제들] 배민, 외식 프랜차이즈와 연말 할인 행사…주...새 창 열림",
-      "summary": "[뉴스워커_우아한형제들] 배민, 외식 프랜차이즈와 연말 할인 행사…주 배민은 행사 기간 주차별로 할인 대상과 방식을 변경하는 '주차별 테마딜'을 운영한다",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271752140930004",
+      "title": "“라이더가 안전한 세상 꿈꾼다”…‘배민 라이더웨어’ 만드는 우아한...새 창 열림",
+      "summary": "“라이더가 안전한 세상 꿈꾼다”…‘배민 라이더웨어’ 만드는 우아한 그렇게 제작한 ‘배민라이더웨어’ 제품들은 좋은 품질과 합리적인 가격으로 라이더 사이에서 입소문을 탔다",
       "sentiment": "positive",
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 53.7,
-      "status": "Rising",
+      "viral_score": 34.1,
+      "status": "Stable",
       "stakeholders": [
-        "소비자"
+        "라이더"
       ],
-      "published_at": "2026-11-30T11:17:41+09:00",
-      "processed_at": "2026-11-30T14:03:09.863361+09:00",
+      "published_at": "2026-11-30T14:40:26+09:00",
+      "processed_at": "2026-12-01T02:51:03.679848+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -129,223 +631,18 @@
       "sentiment": "positive",
       "tags": [
         "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 53.5,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-30T13:46:27+09:00",
-      "processed_at": "2026-11-30T14:02:55.661165+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "cfbfaedf070b8b17f8156d049db992ba",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121772",
-      "title": "미국육류수출협회, 배달의민족과 '2026 딜리버리위크 시즌 3' 진행새 창 열림",
-      "summary": "미국육류수출협회, 배달의민족과 '2026 딜리버리위크 시즌 3' 진행새 창 열림 미국육류수출협회가 다음 달 6일까지 배달의민족과 함께 미국산 소고기와 돼지고기 메뉴를 할인하는 '2026 딜",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#마케팅·광고"
-      ],
-      "viral_score": 50.4,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-30T11:45:54+09:00",
-      "processed_at": "2026-11-30T14:03:17.694303+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "6045d0ec75ebee1ae8c13fd7b8547497",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.starnewskorea.com/sports/2026/11/30/2026113008260928310",
-      "title": "\"한일전 이긴 날 태어났어요\" 147㎞ 개성고 좌완 배민성, ML 관심 폭발! ...새 창 열림",
-      "summary": "\"한일전 이긴 날 태어났어요\" 147㎞ 개성고 좌완 배민성, ML 관심 폭발 개성고 배민성(17)의 이야기다",
-      "sentiment": "positive",
-      "tags": [
         "#라이더",
-        "#감동·긍정"
+        "#점주·자영업"
       ],
-      "viral_score": 47.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-30T12:10:00+09:00",
-      "processed_at": "2026-11-30T14:02:58.336318+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "06cfd2f0c298b36cbaf337122396b54a",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://biz.heraldcorp.com/article/10953070?ref=naver",
-      "title": "“쌀 5포대 1만원”…배달비 거부한 70대 손님, 차로 친 20대 배달원새 창 열림",
-      "summary": "“쌀 5포대 1만원”…배달비 거부한 70대 손님, 차로 친 20대 배달원새 창 열림 쌀 배송비 문제로 갈등을 빚던 70대 손님을 화물차로 들이받아 다치게 한 20대 남성이 집행유예를 선고받았다",
-      "sentiment": "negative",
-      "tags": [
-        "#라이더",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 46.0,
+      "viral_score": 41.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
+        "점주",
         "라이더"
       ],
-      "published_at": "2026-11-29T23:04:49+09:00",
-      "processed_at": "2026-11-30T14:04:23.385149+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달비"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "f683437647e790842972cd66c189c2ed",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.kdfnews.com/news/articleView.html?idxno=191591",
-      "title": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25...\"3200원...새 창 열림",
-      "summary": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25 유통업계가 연말을 앞두고 배달 메뉴와 뷰티 선물 할인에 나서는 한편, 균일가 택배와 신선식품 예약으로 편의점",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 35.4,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-30T11:53:09+09:00",
-      "processed_at": "2026-11-30T14:03:01.307292+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "b4045e9baf8a84182e59b5e44a422cf1",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323769",
-      "title": "쿠팡이츠서비스, 우리은행과 라이더 정산금 시스템 구축…명의도용도 ...새 창 열림",
-      "summary": "쿠팡이츠서비스, 우리은행과 라이더 정산금 시스템 구축…명의도용도 ▲] 쿠팡이츠서비스와 우리은행은 '라이더 안전정산 서비스' 추진을 위한 업무협약을 체결했다",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 29.8,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-11-30T09:08:01+09:00",
-      "processed_at": "2026-11-30T14:03:20.244285+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    }
-  ],
-  "feed": [
-    {
-      "uid": "ecb88420b62916a747960130b3a7cb50",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.newsdream.kr/news/articleView.html?idxno=123300",
-      "title": "배달의민족, 연중 최대 프로모션 '배짱할인' 개최새 창 열림",
-      "summary": "배달의민족, 연중 최대 프로모션 '배짱할인' 개최새 창 열림 배달의민족(이하 배민) 운영사 우아한형제들이 연말 외식 수요를 겨냥해 12월 한 달간 주요 프랜차이즈 브랜드",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 53.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-30T13:54:34+09:00",
-      "processed_at": "2026-11-30T14:02:52.743795+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "백억커피, '최대 6천원' 쿠팡이츠 할인 프로모션 진행새 창 열림",
-          "url": "https://www.gokorea.kr/news/articleView.html?idxno=885899",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "aa0dbfd79317116b008b20868b2a2813",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.techm.kr/news/articleView.html?idxno=157911",
-      "title": "배민, 연말 할인부터 로봇 배달·리뷰 개편까지...'고객·파트너' 편의성...새 창 열림",
-      "summary": "배민, 연말 할인부터 로봇 배달·리뷰 개편까지 '고객·파트너' 편의성",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 53.5,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
       "published_at": "2026-11-30T13:46:27+09:00",
-      "processed_at": "2026-11-30T14:02:55.661165+09:00",
+      "processed_at": "2026-12-01T02:51:06.685266+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -387,21 +684,20 @@
       "channel": "네이버뉴스",
       "url": "http://www.kdfnews.com/news/articleView.html?idxno=191591",
       "title": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25...\"3200원...새 창 열림",
-      "summary": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25 유통업계가 연말을 앞두고 배달 메뉴와 뷰티 선물 할인에 나서는 한편, 균일가 택배와 신선식품 예약으로 편의점",
+      "summary": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25 이마트24는 CJ대한통운과 약 4개월간 시스템을 시범 운영했으며, 가맹점의 택배 접수 수수료를 기존보다 최대",
       "sentiment": "neutral",
       "tags": [
-        "#서비스·품질",
+        "#가격·수수료",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 35.4,
+      "viral_score": 24.8,
       "status": "Stable",
       "stakeholders": [
-        "소비자",
         "점주"
       ],
       "published_at": "2026-11-30T11:53:09+09:00",
-      "processed_at": "2026-11-30T14:03:01.307292+09:00",
+      "processed_at": "2026-12-01T02:50:43.125298+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -451,103 +747,6 @@
       ]
     },
     {
-      "uid": "cfbfaedf070b8b17f8156d049db992ba",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121772",
-      "title": "미국육류수출협회, 배달의민족과 '2026 딜리버리위크 시즌 3' 진행새 창 열림",
-      "summary": "미국육류수출협회, 배달의민족과 '2026 딜리버리위크 시즌 3' 진행새 창 열림 미국육류수출협회가 다음 달 6일까지 배달의민족과 함께 미국산 소고기와 돼지고기 메뉴를 할인하는 '2026 딜",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#마케팅·광고"
-      ],
-      "viral_score": 50.4,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-30T11:45:54+09:00",
-      "processed_at": "2026-11-30T14:03:17.694303+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "e97dfe8b57b8e680606f642f40a7ccae",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133336",
-      "title": "배민, 12월 한 달간 '배짱할인' 진행…인기 외식 브랜드 대거 참여새 창 열림",
-      "summary": "배민, 12월 한 달간 '배짱할인' 진행…인기 외식 브랜드 대거 참여새 창 열림 배달의민족(이하 배민)이 연중 최대 규모의 할인 프로모션을 통해 연말 배달 수요 공략에 나선다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 57.7,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-30T11:20:28+09:00",
-      "processed_at": "2026-11-30T14:03:07.007594+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민, 연중 최대 '배짱할인' 행사...12월 한 달간 진행새 창 열림",
-          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719122",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "ce6733d96d44c9033c137c9a78e77781",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=139125",
-      "title": "우아한형제들, 기부하는 식당에 고객 응원 더한다...배민 할인 지원새 창 열림",
-      "summary": "우아한형제들, 기부하는 식당에 고객 응원 더한다 배민 할인 지원새 창 열림",
-      "sentiment": "positive",
-      "tags": [
-        "#마케팅·광고",
-        "#기업·정책",
-        "#감동·긍정"
-      ],
-      "viral_score": 54.9,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-06T11:08:54+09:00",
-      "processed_at": "2026-11-06T13:06:18.768264+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "[뉴스워커_우아한형제들] 배민, 외식 프랜차이즈와 연말 할인 행사…주...새 창 열림",
-          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=516874",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "9d008d07e4e45fb1e2725f37f746bd65",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
@@ -572,36 +771,11 @@
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 6,
+      "duplicate_count": 1,
       "duplicates": [
         {
           "title": "쿠팡이츠서비스, 우리은행과 라이더 정산금 시스템 구축…명의도용도 ...새 창 열림",
           "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323769",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠서비스, 우리은행과 대금예치 기반 라이더 정산 협약 체결새 창 열림",
-          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55203",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[은행] 우리은행, 쿠팡이츠서비스와 라이더 배달료 보호…KB금융, AI 기술...새 창 열림",
-          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2392250",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠서비스-우리은행, '라이더 안전정산 서비스' 협약 체결새 창 열림",
-          "url": "http://www.breaknews.com/1254563",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠서비스, 우리은행과 '라이더 안전정산' 협약…대금예치 도입 논...새 창 열림",
-          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904622",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "우리은행·쿠팡이츠서비스, 라이더 배달료 정산금 보호 협약새 창 열림",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3764630",
           "channel": "네이버뉴스"
         }
       ]
@@ -647,14 +821,14 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 46.0,
+      "viral_score": 34.5,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "라이더"
       ],
       "published_at": "2026-11-29T23:04:49+09:00",
-      "processed_at": "2026-11-30T14:04:23.385149+09:00",
+      "processed_at": "2026-12-01T02:51:23.767616+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -923,13 +1097,13 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "세금 107억, '대구로' 5년 만에 종료...지자체 '공공배달앱' 실효성 논란새 창 열림",
-          "url": "https://www.pn.or.kr/news/articleView.html?idxno=34452",
+          "title": "화장품까지 배달하는 배달앱…대구 공공배달앱도 새 판 짠다새 창 열림",
+          "url": "https://www.yeongnam.com/web/view.php?key=20261115025367827",
           "channel": "네이버뉴스"
         },
         {
-          "title": "화장품까지 배달하는 배달앱…대구 공공배달앱도 새 판 짠다새 창 열림",
-          "url": "https://www.yeongnam.com/web/view.php?key=20261115025367827",
+          "title": "세금 107억, '대구로' 5년 만에 종료...지자체 '공공배달앱' 실효성 논란새 창 열림",
+          "url": "https://www.pn.or.kr/news/articleView.html?idxno=34452",
           "channel": "네이버뉴스"
         }
       ]
@@ -996,41 +1170,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "f3a70fb8496158190962fcb22d52cebf",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.bigtanews.co.kr/article/view/big202611270016",
-      "title": "배달앱 음식 70% 매장보다 비싸새 창 열림",
-      "summary": "배달앱 음식 70% 매장보다 비싸새 창 열림 한국소비자연맹은 배달의민족, 쿠팡이츠, 요기요, 땡겨요에 입점한 음식점 113곳의 주문 가격을 지난달 23일",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#점주·자영업",
-        "#소비자반응"
-      ],
-      "viral_score": 40.8,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-27T17:56:28+09:00",
-      "processed_at": "2026-11-28T08:58:03.827190+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "\"포장에도 배달비 적용\"...'배달 앱' 음식값, 매장 보다 400∼3천500원↑새 창 열림",
-          "url": "https://www.youthdaily.co.kr/news/article.html?no=230434",
-          "channel": "네이버뉴스"
-        }
-      ]
     },
     {
       "uid": "c660571b756bca774b6545226b0bf1c0",
@@ -1381,14 +1520,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 7.4,
+      "viral_score": 7.3,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "라이더"
       ],
       "published_at": "2026-11-26T10:44:46+09:00",
-      "processed_at": "2026-11-30T14:03:51.003361+09:00",
+      "processed_at": "2026-12-01T02:51:09.533260+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1569,13 +1708,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 34.2,
+      "viral_score": 34.0,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-11-25T16:43:40+09:00",
-      "processed_at": "2026-11-30T14:03:24.971658+09:00",
+      "processed_at": "2026-12-01T02:50:37.348601+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1797,16 +1936,11 @@
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
         {
           "title": "쿠팡·쿠팡이츠, 전통시장 소상공인 일본 진출 돕는다…도쿄서 K-푸드 판...새 창 열림",
           "url": "https://www.seoultimes.news/news/article.html?no=2000102596",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, 전남광주 전통시장 기획전…3000원 쿠폰 선착순 제공새 창 열림",
-          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=5312",
           "channel": "네이버뉴스"
         }
       ]
@@ -2206,16 +2340,11 @@
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
         {
           "title": "[배달앱 제재 이후] '수수료 상한제' 재점화…엇갈린 이해관계자 목소리...새 창 열림",
           "url": "https://dealsite.co.kr/articles/173248",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "\"수수료 상한제 강행, '알뜰배달 무료' 폐지 검토\"...배달앱 규제 역풍 ...새 창 열림",
-          "url": "https://www.ajunews.com/view/20261120155423260",
           "channel": "네이버뉴스"
         }
       ]
@@ -2312,34 +2441,6 @@
       "duplicates": []
     },
     {
-      "uid": "f661db9726d19d3b14eeb22d97221e2c",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=328089",
-      "title": "프랭크버거, 쿠팡이츠 신규·장기 미이용 와우회원에 최대 1만원 할인새 창 열림",
-      "summary": "프랭크버거, 쿠팡이츠 신규·장기 미이용 와우회원에 최대 1만원 할인새 창 열림 수제버거 브랜드 프랭크버거가 배달 플랫폼 쿠팡이츠와 함께 와우회원에게 최대 1만원의 할인 혜택을 제공하는 프",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 47.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-23T18:19:36+09:00",
-      "processed_at": "2026-11-24T02:02:14.165017+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "7f59308bd2a216583e7ca4895dbeb76a",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -2395,75 +2496,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "4661724ce927c57b8d13dd59e51d6ac4",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.hankyung.com/article/2026112223621",
-      "title": "\"여기서만 팝니다\"…단독상품 내놓는 배달앱새 창 열림",
-      "summary": "\"여기서만 팝니다\"…단독상품 내놓는 배달앱새 창 열림 무료 배달과 할인쿠폰 등만으로 이용자를 붙잡기 어려워진 가운데 경쟁사에 없는 전용 메뉴와 상품을 앞세워 충성",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 27.5,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-22T17:03:13+09:00",
-      "processed_at": "2026-11-23T08:07:26.495648+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "'여기서만 팝니다'…단독상품 내놓는 배달앱",
-          "url": "https://www.clien.net/service/board/news/19297393",
-          "channel": "클리앙"
-        }
-      ]
-    },
-    {
-      "uid": "ffb2f9a2f5996aa25967a11c4ed761dd",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.mt.co.kr/tech/2026/11/23/2026111710350447856",
-      "title": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준새 창 열림",
-      "summary": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준새 창 열림 배민은 지역화폐 결제 건에 대해서는 공공 배달앱(0~2%) 수준의 낮은 중개수수료율을 적용할 예정이다",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 24.9,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-11-23T11:10:00+09:00",
-      "processed_at": "2026-11-24T02:02:37.278932+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "배달앱"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준",
-          "url": "https://www.clien.net/service/board/news/19297376",
-          "channel": "클리앙"
-        }
-      ]
     },
     {
       "uid": "472c4ef3c674fc17da6bc614406bc61b",
@@ -2608,6 +2640,35 @@
       "duplicates": []
     },
     {
+      "uid": "ffb2f9a2f5996aa25967a11c4ed761dd",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.mt.co.kr/tech/2026/11/23/2026111710350447856",
+      "title": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준새 창 열림",
+      "summary": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준새 창 열림 배민은 지역화폐 결제 건에 대해서는 공공 배달앱(0~2%) 수준의 낮은 중개수수료율을 적용할 예정이다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 24.9,
+      "status": "Stable",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-11-23T11:10:00+09:00",
+      "processed_at": "2026-11-24T02:02:37.278932+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "d4d3e17e5d4e70319f876bb2e114d75d",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -2741,6 +2802,34 @@
       ],
       "published_at": "2026-11-23T05:00:00+09:00",
       "processed_at": "2026-11-23T13:42:19.932982+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "4661724ce927c57b8d13dd59e51d6ac4",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.hankyung.com/article/2026112223621",
+      "title": "\"여기서만 팝니다\"…단독상품 내놓는 배달앱새 창 열림",
+      "summary": "\"여기서만 팝니다\"…단독상품 내놓는 배달앱새 창 열림 무료 배달과 할인쿠폰 등만으로 이용자를 붙잡기 어려워진 가운데 경쟁사에 없는 전용 메뉴와 상품을 앞세워 충성",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 27.5,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-22T17:03:13+09:00",
+      "processed_at": "2026-11-23T08:07:26.495648+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -3609,34 +3698,6 @@
       "comments": 0,
       "matched_keywords": [
         "배달비"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "20cd53199b30153ceaae19c233758892",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=250025",
-      "title": "국수나무, 배달의민족 첫 주문 고객 대상 전 메뉴 3,000원 할인새 창 열림",
-      "summary": "국수나무, 배달의민족 첫 주문 고객 대상 전 메뉴 3,000원 할인새 창 열림 국수 전문 분식 프랜차이즈 국수나무가 배달의민족에서 국수나무 메뉴를 처음 주문하는 고객을 대상으로 할인 프로",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 47.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-19T09:50:05+09:00",
-      "processed_at": "2026-11-19T14:00:14.555355+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -7864,6 +7925,35 @@
       "duplicates": []
     },
     {
+      "uid": "ce6733d96d44c9033c137c9a78e77781",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=139125",
+      "title": "우아한형제들, 기부하는 식당에 고객 응원 더한다...배민 할인 지원새 창 열림",
+      "summary": "우아한형제들, 기부하는 식당에 고객 응원 더한다 배민 할인 지원새 창 열림",
+      "sentiment": "positive",
+      "tags": [
+        "#마케팅·광고",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 54.9,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-11-06T11:08:54+09:00",
+      "processed_at": "2026-11-06T13:06:18.768264+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "8ef24a19e9af2e48534280deb1d20b30",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -8937,147 +9027,177 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "7b6f9644aacc41acf5d4e786f04f78d1",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.news2day.co.kr/article/20261103500088",
-      "title": "우아한청년들, 배민라이더스쿨 셔틀 확대…수도권 18개 시로 넓힌다새 창 열림",
-      "summary": "우아한청년들, 배민라이더스쿨 셔틀 확대…수도권 18개 시로 넓힌다새 창 열림 배달의민족 물류서비스를 전담하는 우아한청년들은 하남 배민라이더스쿨까지 교육생을 무료로 태워주는 ‘출동",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#마케팅·광고"
-      ],
-      "viral_score": 49.8,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-11-04T07:47:00+09:00",
-      "processed_at": "2026-11-04T07:53:30.996420+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "fbea8b1da6cf75d46a06d452444acbea",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=712307",
-      "title": "배민 '시스템 통합' vs 컬리 '거점 확대' vs 쿠팡 '재고 활용'...퀵커머스...새 창 열림",
-      "summary": "배민 '시스템 통합' vs 컬리 '거점 확대' vs 쿠팡 '재고 활용' B마트와 배민스토어로 나뉘어 있던 상품과 재고 시스템을 통합해 셀러를 붙이는 데 드는 비용을 낮췄다",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 34.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-04T07:30:00+09:00",
-      "processed_at": "2026-11-04T07:48:08.029492+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "014a2a7968575faa58ce7c898f5d4076",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261104060322086",
-      "title": "해외 배달앱 8곳 평균 수수료 28%…\"15% 적용 전 배달비 분담 합의해야\"",
-      "summary": "해외 배달앱 8곳 평균 수수료 28%…\"15% 적용 전 배달비 분담 합의해야\" 현재 국내 수준도 해외보다 낮은 편이다",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#점주·자영업"
-      ],
-      "viral_score": 10.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-11-04T06:03:00+09:00",
-      "processed_at": "2026-11-09T10:30:41.397626+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달비",
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "122202782c7087f29b2bb4685f50bbfb",
-      "brand": "배달앱 일반",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261104060319074",
-      "title": "\"배달앱 상한제, 되레 영세점주 잡을라\"",
-      "summary": "\"배달앱 상한제, 되레 영세점주 잡을라\" [이유석 동국대 경영학과 교수] 배달앱 중개수수료와 배달비 등 총비용을 주문금액의 15% 이내로 묶으려는 수",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#점주·자영업",
-        "#기업·정책"
-      ],
-      "viral_score": 18.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-04T06:03:00+09:00",
-      "processed_at": "2026-11-05T09:43:55.182555+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
         {
-          "uid": "ecb88420b62916a747960130b3a7cb50",
+          "uid": "ea0c4cc91eb898534f22922514134406",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "http://www.newsdream.kr/news/articleView.html?idxno=123300",
-          "title": "배달의민족, 연중 최대 프로모션 '배짱할인' 개최새 창 열림",
-          "summary": "배달의민족, 연중 최대 프로모션 '배짱할인' 개최새 창 열림 배달의민족(이하 배민) 운영사 우아한형제들이 연말 외식 수요를 겨냥해 12월 한 달간 주요 프랜차이즈 브랜드",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196536",
+          "title": "배달의민족, 이삭토스트 1000원에 판매… 행사 기간은?새 창 열림",
+          "summary": "배달의민족, 이삭토스트 1000원에 판매… 행사 기간은 사진=배달의민족 배달의민족(배민)이 이삭토스트 할인 행사를 진행한다",
+          "sentiment": "neutral",
+          "tags": [
+            "#가격·수수료",
+            "#소비자반응",
+            "#마케팅·광고"
+          ],
+          "viral_score": 33.0,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-11-30T19:17:31+09:00",
+          "processed_at": "2026-12-01T02:50:09.488761+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
+          "uid": "10a86f94603ede0c1a1a101ac03aad8b",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631990",
+          "title": "배민, 12월 연중 최대 할인 행사…인기 메뉴 1000원·반값 판매새 창 열림",
+          "summary": "배민, 12월 연중 최대 할인 행사…인기 메뉴 1000원·반값 판매새 창 열림 배달의민족(배민)이 연말을 맞아 주요 외식 프랜차이즈와 함께 연중 최대 규모의 할인 행사에 나선다",
           "sentiment": "positive",
+          "tags": [
+            "#가격·수수료",
+            "#서비스·품질",
+            "#마케팅·광고"
+          ],
+          "viral_score": 45.8,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-11-30T18:05:47+09:00",
+          "processed_at": "2026-12-01T02:50:12.218854+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 1,
+          "duplicates": [
+            {
+              "title": "배민, 연중 최대 프로모션 ‘배짱할인’ 개최새 창 열림",
+              "url": "https://www.inthenews.co.kr/news/article.html?no=95218",
+              "channel": "네이버뉴스"
+            }
+          ]
+        },
+        {
+          "uid": "736d5c39729737e2642ffd6f29bf963d",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://www.newsis.com/view/NISX20261130_0003889271",
+          "title": "미국육류수출협회, 배민과 '2026 딜리버리위크 시즌3'…20% 할인 기회새 창 열림",
+          "summary": "미국육류수출협회, 배민과 '2026 딜리버리위크 시즌3'…20% 할인 기회새 창 열림 미국육류수출협회는 역대 최대 규모의 '2026 딜리버리위크 시즌3'을 다음달 6일까지 일주일간 진행한다고 3",
+          "sentiment": "positive",
+          "tags": [
+            "#서비스·품질",
+            "#소비자반응",
+            "#마케팅·광고"
+          ],
+          "viral_score": 40.2,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-11-30T16:42:43+09:00",
+          "processed_at": "2026-12-01T02:50:17.883318+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
+          "uid": "d4fcfe8d9de7c70bcaa97e1d69ce1300",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "http://www.finomy.com/news/articleView.html?idxno=268341",
+          "title": "배민, 프랜차이즈 협업으로 연말 배달 수요 공략새 창 열림",
+          "summary": "배민, 프랜차이즈 협업으로 연말 배달 수요 공략새 창 열림 배민 운영사 우아한형제들은 오는 12월31일까지 연중 최대 규모 프로모션인 '배짱할인'을 진행한다고 30일 ",
+          "sentiment": "neutral",
           "tags": [
             "#서비스·품질",
             "#점주·자영업",
             "#마케팅·광고"
           ],
-          "viral_score": 53.8,
-          "status": "Rising",
+          "viral_score": 30.8,
+          "status": "Stable",
+          "stakeholders": [
+            "점주"
+          ],
+          "published_at": "2026-11-30T16:30:52+09:00",
+          "processed_at": "2026-12-01T02:50:20.646569+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
+          "uid": "a658c0173cedbc74ba4416182a071e5c",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=370894",
+          "title": "배달의민족, 12월 한 달간 연중 최대 프로모션 '배짱할인' 진행새 창 열림",
+          "summary": "배달의민족, 12월 한 달간 연중 최대 프로모션 '배짱할인' 진행새 창 열림 배달의민족(이하 배민) 운영사 우아한형제들은 오는 12월 31일까지 한 달간 연중 최대 규모 할인 프로모션인",
+          "sentiment": "positive",
+          "tags": [
+            "#가격·수수료",
+            "#점주·자영업",
+            "#마케팅·광고"
+          ],
+          "viral_score": 39.0,
+          "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
-          "published_at": "2026-11-30T13:54:34+09:00",
-          "processed_at": "2026-11-30T14:02:52.743795+09:00",
+          "published_at": "2026-11-30T15:31:38+09:00",
+          "processed_at": "2026-12-01T02:50:23.725784+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
+          "uid": "6f7702d04a7efd5053d6fef27119070a",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611271752140930004",
+          "title": "“라이더가 안전한 세상 꿈꾼다”…‘배민 라이더웨어’ 만드는 우아한...새 창 열림",
+          "summary": "“라이더가 안전한 세상 꿈꾼다”…‘배민 라이더웨어’ 만드는 우아한 그렇게 제작한 ‘배민라이더웨어’ 제품들은 좋은 품질과 합리적인 가격으로 라이더 사이에서 입소문을 탔다",
+          "sentiment": "positive",
+          "tags": [
+            "#가격·수수료",
+            "#서비스·품질",
+            "#마케팅·광고"
+          ],
+          "viral_score": 34.1,
+          "status": "Stable",
+          "stakeholders": [
+            "라이더"
+          ],
+          "published_at": "2026-11-30T14:40:26+09:00",
+          "processed_at": "2026-12-01T02:51:03.679848+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9096,44 +9216,18 @@
           "sentiment": "positive",
           "tags": [
             "#서비스·품질",
-            "#소비자반응",
-            "#마케팅·광고"
-          ],
-          "viral_score": 53.5,
-          "status": "Rising",
-          "stakeholders": [
-            "소비자",
-            "점주"
-          ],
-          "published_at": "2026-11-30T13:46:27+09:00",
-          "processed_at": "2026-11-30T14:02:55.661165+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "6045d0ec75ebee1ae8c13fd7b8547497",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.starnewskorea.com/sports/2026/11/30/2026113008260928310",
-          "title": "\"한일전 이긴 날 태어났어요\" 147㎞ 개성고 좌완 배민성, ML 관심 폭발! ...새 창 열림",
-          "summary": "\"한일전 이긴 날 태어났어요\" 147㎞ 개성고 좌완 배민성, ML 관심 폭발 개성고 배민성(17)의 이야기다",
-          "sentiment": "positive",
-          "tags": [
             "#라이더",
-            "#감동·긍정"
+            "#점주·자영업"
           ],
-          "viral_score": 47.0,
+          "viral_score": 41.2,
           "status": "Stable",
           "stakeholders": [
-            "소비자"
+            "소비자",
+            "점주",
+            "라이더"
           ],
-          "published_at": "2026-11-30T12:10:00+09:00",
-          "processed_at": "2026-11-30T14:02:58.336318+09:00",
+          "published_at": "2026-11-30T13:46:27+09:00",
+          "processed_at": "2026-12-01T02:51:06.685266+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9148,139 +9242,20 @@
           "channel": "네이버뉴스",
           "url": "http://www.kdfnews.com/news/articleView.html?idxno=191591",
           "title": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25...\"3200원...새 창 열림",
-          "summary": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25 유통업계가 연말을 앞두고 배달 메뉴와 뷰티 선물 할인에 나서는 한편, 균일가 택배와 신선식품 예약으로 편의점",
+          "summary": "[리테일 인사이드] 이마트24·배민·알럭스·무신사·G마켓·GS25 이마트24는 CJ대한통운과 약 4개월간 시스템을 시범 운영했으며, 가맹점의 택배 접수 수수료를 기존보다 최대",
           "sentiment": "neutral",
           "tags": [
-            "#서비스·품질",
+            "#가격·수수료",
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 35.4,
+          "viral_score": 24.8,
           "status": "Stable",
           "stakeholders": [
-            "소비자",
             "점주"
           ],
           "published_at": "2026-11-30T11:53:09+09:00",
-          "processed_at": "2026-11-30T14:03:01.307292+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "19f6286a931067b4c9919bb3e0025361",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.catchnews.kr/news/articleView.html?idxno=131120",
-          "title": "\"내달6일까지 '이삭 햄치즈토스트' 1천원\" 배민 '배짱할인'새 창 열림",
-          "summary": "\"내달6일까지 '이삭 햄치즈토스트' 1천원\" 배민 '배짱할인'새 창 열림 우아한형제들 관계자는 30일 \"올 한해 배민을 아껴주신 고객들에게 감사의 마음을 전하고자 많은 브랜드와 함께",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#소비자반응",
-            "#마케팅·광고"
-          ],
-          "viral_score": 58.5,
-          "status": "Rising",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-11-30T11:53:09+09:00",
-          "processed_at": "2026-11-30T14:03:04.092687+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "cfbfaedf070b8b17f8156d049db992ba",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121772",
-          "title": "미국육류수출협회, 배달의민족과 '2026 딜리버리위크 시즌 3' 진행새 창 열림",
-          "summary": "미국육류수출협회, 배달의민족과 '2026 딜리버리위크 시즌 3' 진행새 창 열림 미국육류수출협회가 다음 달 6일까지 배달의민족과 함께 미국산 소고기와 돼지고기 메뉴를 할인하는 '2026 딜",
-          "sentiment": "positive",
-          "tags": [
-            "#가격·수수료",
-            "#서비스·품질",
-            "#마케팅·광고"
-          ],
-          "viral_score": 50.4,
-          "status": "Rising",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-11-30T11:45:54+09:00",
-          "processed_at": "2026-11-30T14:03:17.694303+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "e97dfe8b57b8e680606f642f40a7ccae",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133336",
-          "title": "배민, 12월 한 달간 '배짱할인' 진행…인기 외식 브랜드 대거 참여새 창 열림",
-          "summary": "배민, 12월 한 달간 '배짱할인' 진행…인기 외식 브랜드 대거 참여새 창 열림 배달의민족(이하 배민)이 연중 최대 규모의 할인 프로모션을 통해 연말 배달 수요 공략에 나선다",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#점주·자영업",
-            "#마케팅·광고"
-          ],
-          "viral_score": 57.7,
-          "status": "Rising",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-11-30T11:20:28+09:00",
-          "processed_at": "2026-11-30T14:03:07.007594+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 1,
-          "duplicates": [
-            {
-              "title": "배민, 연중 최대 '배짱할인' 행사...12월 한 달간 진행새 창 열림",
-              "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719122",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
-        {
-          "uid": "fddadc5bdc1af6c5d9df3ebfe847cfa2",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=516874",
-          "title": "[뉴스워커_우아한형제들] 배민, 외식 프랜차이즈와 연말 할인 행사…주...새 창 열림",
-          "summary": "[뉴스워커_우아한형제들] 배민, 외식 프랜차이즈와 연말 할인 행사…주 배민은 행사 기간 주차별로 할인 대상과 방식을 변경하는 '주차별 테마딜'을 운영한다",
-          "sentiment": "positive",
-          "tags": [
-            "#가격·수수료",
-            "#서비스·품질",
-            "#마케팅·광고"
-          ],
-          "viral_score": 53.7,
-          "status": "Rising",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-11-30T11:17:41+09:00",
-          "processed_at": "2026-11-30T14:03:09.863361+09:00",
+          "processed_at": "2026-12-01T02:50:43.125298+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9291,16 +9266,44 @@
         }
       ],
       "total": 8,
-      "avg_score": 51.2,
+      "avg_score": 36.1,
       "ratio": {
         "negative": 0,
-        "positive": 88,
-        "neutral": 12
+        "positive": 62,
+        "neutral": 38
       },
       "mentions": 9
     },
     "coupang": {
       "issues": [
+        {
+          "uid": "882214882a2d1f77cbe7be7fac8c257a",
+          "brand": "쿠팡이츠",
+          "channel": "네이버뉴스",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=329148",
+          "title": "프랭크버거, 쿠팡이츠 첫 주문·90일 이상 미주문 와우회원에 5000원 할인새 창 열림",
+          "summary": "프랭크버거, 쿠팡이츠 첫 주문·90일 이상 미주문 와우회원에 5000원 할인새 창 열림 버거 브랜드 프랭크버거가 11월에 이어 12월에도 쿠팡이츠 와우회원에게 5000원 할인 혜택을 제공하는 '와",
+          "sentiment": "positive",
+          "tags": [
+            "#가격·수수료",
+            "#소비자반응",
+            "#마케팅·광고"
+          ],
+          "viral_score": 46.6,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-11-30T18:48:19+09:00",
+          "processed_at": "2026-12-01T02:50:26.648302+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "쿠팡이츠"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
         {
           "uid": "b4045e9baf8a84182e59b5e44a422cf1",
           "brand": "쿠팡이츠",
@@ -9314,13 +9317,13 @@
             "#라이더",
             "#기업·정책"
           ],
-          "viral_score": 29.8,
+          "viral_score": 20.4,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-11-30T09:08:01+09:00",
-          "processed_at": "2026-11-30T14:03:20.244285+09:00",
+          "processed_at": "2026-12-01T02:51:20.852946+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9330,14 +9333,14 @@
           "duplicates": []
         }
       ],
-      "total": 1,
-      "avg_score": 29.8,
+      "total": 2,
+      "avg_score": 33.5,
       "ratio": {
         "negative": 0,
-        "positive": 0,
-        "neutral": 100
+        "positive": 50,
+        "neutral": 50
       },
-      "mentions": 1
+      "mentions": 2
     }
   }
 }
