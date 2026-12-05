@@ -1,57 +1,78 @@
 {
-  "updated_at": "2026-12-05T01:45:30.714942+09:00",
+  "updated_at": "2026-12-05T09:30:16.059117+09:00",
   "hot": [
     {
-      "uid": "18b2633bc6b1bc1ad1c0d3690c557878",
+      "uid": "484460a1d50da8255515ccaa09995428",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.newsis.com/view/NISX20261204_0003896783",
-      "title": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림",
-      "summary": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림 쿠팡이츠가 한집배달비 할인 프로모션을 종료하고 지역별 배달 환경에 따라 요금을 달리 책정하는 탄력형 배달비를",
+      "url": "https://www.newspim.com/news/view/20261204001139",
+      "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
+      "summary": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림 두 달 뒤 업계 1위인 배달의민족까지 무료배달 서비스를 도입하면서 가격 경쟁은 한층 치열해졌다",
       "sentiment": "negative",
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
-        "#소비자반응"
+        "#기업·정책"
       ],
-      "viral_score": 60.0,
+      "viral_score": 57.5,
       "status": "Rising",
       "stakeholders": [
-        "소비자"
+        "소비자",
+        "점주"
       ],
-      "published_at": "2026-12-04T20:29:36+09:00",
-      "processed_at": "2026-12-05T01:45:20.555725+09:00",
+      "published_at": "2026-12-04T19:25:00+09:00",
+      "processed_at": "2026-12-05T09:28:57.658380+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "쿠팡이츠",
         "배달비"
       ],
-      "duplicate_count": 9,
+      "duplicate_count": 12,
       "duplicates": [
+        {
+          "title": "도로교통공단·쿠팡이츠, 배달종사자 안전교육새 창 열림",
+          "url": "https://www.naeil.com/news/read/611280?ref=naver",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896783",
+          "channel": "네이버뉴스"
+        },
         {
           "title": "무료배달 그대로·한집배달은 다르게…쿠팡이츠의 배달비 개편, 왜?새 창 열림",
           "url": "https://www.ddaily.co.kr/page/view/2026120421153965472",
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
-          "url": "https://www.newspim.com/news/view/20261204001139",
+          "title": "쿠팡이츠, '옆동네 맛집' 전국 확대···배달 가능 권역 넓힌다새 창 열림",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=155869",
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡이츠 한집배달 할인 종료… 지역별 890~1490원 탄력요금 적용새 창 열림",
-          "url": "https://www.hidomin.com/news/articleView.html?idxno=732363",
+          "title": "쿠팡이츠, 3년 만에 배달비 인상새 창 열림",
+          "url": "https://www.hankyung.com/article/2026120404841",
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡이츠, 한집배달 요금 개편…서울 1480원·세종 890원새 창 열림",
-          "url": "https://www.ddaily.co.kr/page/view/2026120419572799034",
+          "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림",
+          "url": "https://www.hankyung.com/article/202612049790i",
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡이츠, ‘한집배달’ 할인 종료…지역·환경 따라 탄력 요금제 도입새 창 열림",
-          "url": "https://view.asiae.co.kr/article/2026120420333604807",
+          "title": "동네 밖 맛집도 배달... 쿠팡이츠, 배달 시장 외연 넓힌다새 창 열림",
+          "url": "https://www.insight.co.kr/news/584868",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, 배달 권역 넓힌다…지역 맛집 주문 가능 지역 확대새 창 열림",
+          "url": "https://www.starnewskorea.com/business-life/2026/12/04/2026120413020726054",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, '옆동네 맛집' 배달 시범운영 전국으로 확대새 창 열림",
+          "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255704",
           "channel": "네이버뉴스"
         },
         {
@@ -65,13 +86,8 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡이츠, 한집배달 요금 차등화…지역별 890~1490원새 창 열림",
-          "url": "https://byline.network/?p=9004111222630679",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, 한집배달 이용료 지역별 차등 조정…수도권 일부 1490원새 창 열림",
-          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432501",
+          "title": "쿠팡이츠, 장거리 배달 ‘옆동네 맛집’ 전국 확대…고객 배달비 별도 ...새 창 열림",
+          "url": "https://zdnet.co.kr/view/?no=20261204102653",
           "channel": "네이버뉴스"
         }
       ]
@@ -89,13 +105,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 51.7,
-      "status": "Rising",
+      "viral_score": 43.5,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-04T18:36:45+09:00",
-      "processed_at": "2026-12-05T01:43:31.528483+09:00",
+      "processed_at": "2026-12-05T09:28:50.424886+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -123,13 +139,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 51.7,
-      "status": "Rising",
+      "viral_score": 43.5,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-04T18:33:08+09:00",
-      "processed_at": "2026-12-05T01:43:33.898626+09:00",
+      "processed_at": "2026-12-05T09:28:51.992588+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -154,20 +170,49 @@
       "sentiment": "positive",
       "tags": [
         "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
+        "#소비자반응",
+        "#마케팅·광고"
       ],
-      "viral_score": 50.5,
-      "status": "Rising",
+      "viral_score": 42.6,
+      "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-04T17:36:52+09:00",
-      "processed_at": "2026-12-05T01:44:01.110064+09:00",
+      "processed_at": "2026-12-05T09:29:09.415008+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "무료배달"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "fee8866139cee05f77d630b4a6232cb0",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212548",
+      "title": "하나로마트·쿠팡이츠, 연말 장보기 할인 행사 진행새 창 열림",
+      "summary": "하나로마트·쿠팡이츠, 연말 장보기 할인 행사 진행새 창 열림 이러한 가운데 농협경제지주는 쿠팡이츠와 함께 오는 14일까지 연말 장보기 할인 행사를 진행한다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 37.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "processed_at": "2026-12-05T09:29:00.533377+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -185,19 +230,19 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 45.0,
+      "viral_score": 37.6,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-04T09:51:31+09:00",
-      "processed_at": "2026-12-05T01:44:12.612669+09:00",
+      "processed_at": "2026-12-05T09:29:18.734987+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 4,
+      "duplicate_count": 3,
       "duplicates": [
         {
           "title": "배민, 영세 가맹점에 선불결제 수수료 우대 안해새 창 열림",
@@ -212,11 +257,6 @@
         {
           "title": "영세 가맹점 선불 수수료, 배민 3%·카카오페이 0.37%…수수료 격차 커새 창 열림",
           "url": "http://www.dailypop.kr/news/articleView.html?idxno=105383",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "11번가·배민, 영세가맹점 선불 결제수수료 우대 '미흡'새 창 열림",
-          "url": "http://www.newsprime.co.kr/news/article.html?no=757763",
           "channel": "네이버뉴스"
         }
       ]
@@ -234,7 +274,7 @@
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 44.8,
+      "viral_score": 37.4,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -242,32 +282,17 @@
         "라이더"
       ],
       "published_at": "2026-12-04T16:05:21+09:00",
-      "processed_at": "2026-12-05T01:44:53.662060+09:00",
+      "processed_at": "2026-12-05T09:29:45.424528+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 7,
+      "duplicate_count": 4,
       "duplicates": [
         {
           "title": "쿠팡이츠, 배달 거리의 한계 넓힌다…'옆동네 맛집' 전국 확대새 창 열림",
           "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215616",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, '옆동네 맛집' 전국 확대···배달 가능 권역 넓힌다새 창 열림",
-          "url": "https://www.ziksir.com/news/articleView.html?idxno=155869",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, '옆동네 맛집' 배달 시범운영 전국으로 확대새 창 열림",
-          "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255704",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, 장거리 배달 ‘옆동네 맛집’ 전국 확대…고객 배달비 별도 ...새 창 열림",
-          "url": "https://zdnet.co.kr/view/?no=20261204102653",
           "channel": "네이버뉴스"
         },
         {
@@ -299,13 +324,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 43.0,
+      "viral_score": 35.0,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-04T18:00:25+09:00",
-      "processed_at": "2026-12-05T01:43:58.745709+09:00",
+      "processed_at": "2026-12-05T09:29:07.777191+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -327,31 +352,20 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 42.2,
+      "viral_score": 34.5,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-04T17:23:29+09:00",
-      "processed_at": "2026-12-05T01:44:03.347746+09:00",
+      "processed_at": "2026-12-05T09:29:10.914714+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "동네 밖 맛집도 배달... 쿠팡이츠, 배달 시장 외연 넓힌다새 창 열림",
-          "url": "https://www.insight.co.kr/news/584868",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, 배달 권역 넓힌다…지역 맛집 주문 가능 지역 확대새 창 열림",
-          "url": "https://www.starnewskorea.com/business-life/2026/12/04/2026120413020726054",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "28a849819ce86d88f21b0b12c116bae1",
@@ -366,13 +380,13 @@
         "#라이더",
         "#감동·긍정"
       ],
-      "viral_score": 41.9,
+      "viral_score": 34.2,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-04T17:06:32+09:00",
-      "processed_at": "2026-12-05T01:43:38.073621+09:00",
+      "processed_at": "2026-12-05T09:28:56.247956+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -386,13 +400,13 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "배달의민족, 라이더 축제 'B:SAFE' 개막...소비자 관심도 상승새 창 열림",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=202612041118247899df3c2a17b7_23",
+          "title": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림",
+          "url": "https://www.etnews.com/20261204000202",
           "channel": "네이버뉴스"
         },
         {
-          "title": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림",
-          "url": "https://www.etnews.com/20261204000202",
+          "title": "배달의민족, 라이더 축제 'B:SAFE' 개막...소비자 관심도 상승새 창 열림",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612041118247899df3c2a17b7_23",
           "channel": "네이버뉴스"
         },
         {
@@ -401,28 +415,64 @@
           "channel": "네이버뉴스"
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "uid": "8e383811990adb3897bb1c1d2a58e3e1",
+      "uid": "8a29e5839dd5c0dc290d344f2571fd9a",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96523",
-      "title": "배달 권역 확대로 외식업주 판로·소비자 선택권 동시 제고…쿠팡이츠...새 창 열림",
-      "summary": "배달 권역 확대로 외식업주 판로·소비자 선택권 동시 제고…쿠팡이츠 운영하는 점주는 배달 거리 확대는 이전부터 꾸준히 바라왔던 만큼 이번 '옆동네 맛집' 서비스 확대가 반갑다고",
+      "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=5378",
+      "title": "쿠팡이츠서비스, 한국도로교통공단과 배달파트너 주행 교육새 창 열림",
+      "summary": "쿠팡이츠서비스, 한국도로교통공단과 배달파트너 주행 교육새 창 열림 쿠팡이츠서비스가 한국도로교통공단과 손잡고 배달파트너를 대상으로 이륜차 주행 실습 중심의 안전교육을 확대한다",
       "sentiment": "positive",
       "tags": [
         "#서비스·품질",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 53.2,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-17T14:12:58+09:00",
+      "processed_at": "2026-11-17T14:42:31.184774+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "도로교통공단·쿠팡이츠, 배달종사자 안전교육새 창 열림",
+          "url": "https://www.naeil.com/news/read/611280?ref=naver",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "fee8866139cee05f77d630b4a6232cb0",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212548",
+      "title": "하나로마트·쿠팡이츠, 연말 장보기 할인 행사 진행새 창 열림",
+      "summary": "하나로마트·쿠팡이츠, 연말 장보기 할인 행사 진행새 창 열림 이러한 가운데 농협경제지주는 쿠팡이츠와 함께 오는 14일까지 연말 장보기 할인 행사를 진행한다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 30.6,
+      "viral_score": 37.8,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
-      "published_at": "2026-12-04T09:52:56+09:00",
-      "processed_at": "2026-12-05T01:45:18.227800+09:00",
+      "published_at": "2026-12-05T07:00:00+09:00",
+      "processed_at": "2026-12-05T09:29:00.533377+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -430,29 +480,27 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    }
-  ],
-  "feed": [
+    },
     {
-      "uid": "5211b833654f8d383459a458a7e73327",
+      "uid": "7ad527a5996a1122d50f005e09cd8be8",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612041756533918d0a8833aad_23",
-      "title": "쿠팡·쿠팡이츠, 청주 육거리시장 등과 전통시장 경쟁력 강화...11월 '전...새 창 열림",
-      "summary": "쿠팡·쿠팡이츠, 청주 육거리시장 등과 전통시장 경쟁력 강화 같은 기간 '쿠팡이츠' 포스팅의 유의미한 연관어 TOP10은 '배달', '배달의민족', '메뉴', '배달민족",
+      "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133668",
+      "title": "쿠팡·쿠팡이츠, 청주 육거리시장·서원대와 협력…전통시장 디지털 전...새 창 열림",
+      "summary": "쿠팡·쿠팡이츠, 청주 육거리시장·서원대와 협력…전통시장 디지털 전 쿠팡과 쿠팡이츠가 지역 대학과 연계한 산학협력 프로그램을 통해 전통시장 소상공인의 디지털 전환과 온라인 판로",
       "sentiment": "positive",
       "tags": [
         "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 51.7,
-      "status": "Rising",
+      "viral_score": 49.5,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-04T18:36:45+09:00",
-      "processed_at": "2026-12-05T01:43:31.528483+09:00",
+      "published_at": "2026-12-04T15:22:20+09:00",
+      "processed_at": "2026-12-04T15:39:55.990164+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -461,13 +509,13 @@
       "duplicate_count": 3,
       "duplicates": [
         {
-          "title": "쿠팡·쿠팡이츠, 청주 육거리시장·서원대와 협력…전통시장 디지털 전...새 창 열림",
-          "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133668",
+          "title": "쿠팡·쿠팡이츠, 전통시장 소상공인 이끌고 일본서 K-푸드 행사 성료새 창 열림",
+          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117235",
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡·쿠팡이츠, 전통시장 소상공인 이끌고 일본서 K-푸드 행사 성료새 창 열림",
-          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117235",
+          "title": "쿠팡·쿠팡이츠, 청주 육거리시장 등과 전통시장 경쟁력 강화...11월 '전...새 창 열림",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612041756533918d0a8833aad_23",
           "channel": "네이버뉴스"
         },
         {
@@ -503,11 +551,16 @@
         "쿠팡이츠",
         "무료배달"
       ],
-      "duplicate_count": 1,
+      "duplicate_count": 2,
       "duplicates": [
         {
           "title": "무료배달 그대로·한집배달은 다르게…쿠팡이츠의 배달비 개편, 왜?새 창 열림",
           "url": "https://www.ddaily.co.kr/page/view/2026120421153965472",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, 3년 만에 배달비 인상새 창 열림",
+          "url": "https://www.hankyung.com/article/2026120404841",
           "channel": "네이버뉴스"
         }
       ]
@@ -525,26 +578,21 @@
         "#서비스·품질",
         "#소비자반응"
       ],
-      "viral_score": 60.0,
-      "status": "Rising",
+      "viral_score": 48.4,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-04T20:29:36+09:00",
-      "processed_at": "2026-12-05T01:45:20.555725+09:00",
+      "processed_at": "2026-12-05T09:30:09.039221+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "쿠팡이츠",
         "배달비"
       ],
-      "duplicate_count": 8,
+      "duplicate_count": 7,
       "duplicates": [
-        {
-          "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
-          "url": "https://www.newspim.com/news/view/20261204001139",
-          "channel": "네이버뉴스"
-        },
         {
           "title": "쿠팡이츠 한집배달 할인 종료… 지역별 890~1490원 탄력요금 적용새 창 열림",
           "url": "https://www.hidomin.com/news/articleView.html?idxno=732363",
@@ -578,6 +626,42 @@
         {
           "title": "쿠팡이츠, 한집배달 이용료 지역별 차등 조정…수도권 일부 1490원새 창 열림",
           "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432501",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "c4467450f3a2cb574d407966f10ceec5",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93058",
+      "title": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없...새 창 열림",
+      "summary": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없 와우회원에게는 매 주문 배달비 무료 혜택이 적용된다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 59.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-02T13:22:29+09:00",
+      "processed_at": "2026-12-02T14:43:05.193538+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠",
+        "배달비"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
+          "url": "https://www.newspim.com/news/view/20261204001139",
           "channel": "네이버뉴스"
         }
       ]
@@ -685,13 +769,13 @@
       "duplicate_count": 2,
       "duplicates": [
         {
-          "title": "무료배달은 기본, 일상 혜택까지…요기요, 차별화로 '반격'새 창 열림",
-          "url": "https://news.mtn.co.kr/article/2026120416161941566",
+          "title": "'무료배달' 전쟁서 밀려난 요기요, 구독자 중심 서비스로 부활 신호탄새 창 열림",
+          "url": "https://www.insight.co.kr/news/580845",
           "channel": "네이버뉴스"
         },
         {
-          "title": "'무료배달' 전쟁서 밀려난 요기요, 구독자 중심 서비스로 부활 신호탄새 창 열림",
-          "url": "https://www.insight.co.kr/news/580845",
+          "title": "무료배달은 기본, 일상 혜택까지…요기요, 차별화로 '반격'새 창 열림",
+          "url": "https://news.mtn.co.kr/article/2026120416161941566",
           "channel": "네이버뉴스"
         }
       ]
@@ -854,6 +938,36 @@
       ]
     },
     {
+      "uid": "8a139ffec1788d42574e2658d2498550",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.hankyung.com/article/202612049790i",
+      "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림",
+      "summary": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림 하지만 이용자 증가세가 둔화하고 정부의 수수료 인하 압박이 거세지면서 이 같은 경쟁이 한계에 부딪혔다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 29.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-04T16:27:06+09:00",
+      "processed_at": "2026-12-05T09:29:13.994263+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠",
+        "배달비"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "ce2ca8f0044afaf5132b8bde145e6368",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -879,7 +993,7 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 7,
+      "duplicate_count": 6,
       "duplicates": [
         {
           "title": "한국가맹점주協 \"1100억원은 혜택 아냐\"…배민에 통합할인 수수료 환급...새 창 열림",
@@ -897,23 +1011,18 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡페이·11번가·배민, 영세 가맹점 선불결제 수수료 우대 '사각지대...새 창 열림",
-          "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629338",
-          "channel": "네이버뉴스"
-        },
-        {
           "title": "상생 나선 배민 … 점주 수수료 부담 낮춘다새 창 열림",
           "url": "https://www.mk.co.kr/article/12206651",
           "channel": "네이버뉴스"
         },
         {
-          "title": "영세 가맹점 선불 수수료, 배민 3%·카카오페이 0.37%…수수료 격차 커새 창 열림",
-          "url": "http://www.dailypop.kr/news/articleView.html?idxno=105383",
+          "title": "쿠팡페이·11번가·배민, 영세 가맹점 선불결제 수수료 우대 '사각지대...새 창 열림",
+          "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=629338",
           "channel": "네이버뉴스"
         },
         {
-          "title": "11번가·배민, 영세가맹점 선불 결제수수료 우대 '미흡'새 창 열림",
-          "url": "http://www.newsprime.co.kr/news/article.html?no=757763",
+          "title": "영세 가맹점 선불 수수료, 배민 3%·카카오페이 0.37%…수수료 격차 커새 창 열림",
+          "url": "http://www.dailypop.kr/news/articleView.html?idxno=105383",
           "channel": "네이버뉴스"
         }
       ]
@@ -954,25 +1063,25 @@
       ]
     },
     {
-      "uid": "92c4aefe9ac31a2873485801aee34f45",
+      "uid": "16d92f502738c642e29ba5441e13a8ea",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633375",
-      "title": "배민 라이더 축제 'B:SAFE'로 새 단장…내년 1월 13일 본행사새 창 열림",
-      "summary": "배민 라이더 축제 'B:SAFE'로 새 단장…내년 1월 13일 본행사새 창 열림 우아한청년들은 내년 1월 13일 하남 배민라이더스쿨에서 본행사를 연다",
-      "sentiment": "neutral",
+      "url": "https://www.etnews.com/20261204000202",
+      "title": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림",
+      "summary": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림 비세이프는 지난해 처음 열린 라이더 전용 축제 '배민라이더페스타'가 두 번째 행사를 맞아 변경한 이름이다",
+      "sentiment": "positive",
       "tags": [
         "#서비스·품질",
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 26.7,
+      "viral_score": 27.5,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
-      "published_at": "2026-12-04T13:36:07+09:00",
-      "processed_at": "2026-12-05T01:44:40.484864+09:00",
+      "published_at": "2026-12-04T13:39:27+09:00",
+      "processed_at": "2026-12-05T09:29:34.507986+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -981,8 +1090,8 @@
       "duplicate_count": 2,
       "duplicates": [
         {
-          "title": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림",
-          "url": "https://www.etnews.com/20261204000202",
+          "title": "배민 라이더 축제 'B:SAFE'로 새 단장…내년 1월 13일 본행사새 창 열림",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633375",
           "channel": "네이버뉴스"
         },
         {
@@ -1067,14 +1176,14 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 30.6,
+      "viral_score": 24.9,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-04T09:52:56+09:00",
-      "processed_at": "2026-12-05T01:45:18.227800+09:00",
+      "processed_at": "2026-12-05T09:30:02.192381+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1451,13 +1560,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 17.4,
+      "viral_score": 15.4,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-03T09:17:15+09:00",
-      "processed_at": "2026-12-05T01:44:26.921632+09:00",
+      "processed_at": "2026-12-05T09:29:26.809170+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1510,10 +1619,10 @@
       "sentiment": "neutral",
       "tags": [
         "#라이더",
-        "#점주·자영업",
-        "#소비자반응"
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 9.4,
+      "viral_score": 8.7,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -1521,7 +1630,7 @@
         "라이더"
       ],
       "published_at": "2026-12-02T14:30:50+09:00",
-      "processed_at": "2026-12-05T01:44:31.482446+09:00",
+      "processed_at": "2026-12-05T09:29:29.850178+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1610,36 +1719,6 @@
       "comments": 0,
       "matched_keywords": [
         "배달의민족",
-        "배달비"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "c4467450f3a2cb574d407966f10ceec5",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93058",
-      "title": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없...새 창 열림",
-      "summary": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없 와우회원에게는 매 주문 배달비 무료 혜택이 적용된다",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 59.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-02T13:22:29+09:00",
-      "processed_at": "2026-12-02T14:43:05.193538+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠",
         "배달비"
       ],
       "duplicate_count": 0,
@@ -1749,7 +1828,7 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 9.0,
+      "viral_score": 8.5,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -1757,7 +1836,7 @@
         "라이더"
       ],
       "published_at": "2026-12-02T10:43:34+09:00",
-      "processed_at": "2026-12-05T01:44:36.011267+09:00",
+      "processed_at": "2026-12-05T09:29:33.008253+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1780,13 +1859,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 20.7,
+      "viral_score": 20.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-02T09:58:11+09:00",
-      "processed_at": "2026-12-05T01:43:54.504521+09:00",
+      "processed_at": "2026-12-05T09:29:04.988216+09:00",
       "views": 0,
       "comments": 22,
       "matched_keywords": [
@@ -1963,13 +2042,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 12.3,
+      "viral_score": 11.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-01T13:09:17+09:00",
-      "processed_at": "2026-12-05T01:43:56.513852+09:00",
+      "processed_at": "2026-12-05T09:29:06.265795+09:00",
       "views": 0,
       "comments": 3,
       "matched_keywords": [
@@ -2633,14 +2712,8 @@
         "배달비",
         "배달앱"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "“직접 포장하는데 왜 더 비싸?”…배달앱 가격의 함정새 창 열림",
-          "url": "https://www.mk.co.kr/article/12220278",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "47a0700e46c97a8912e1803f8b430d9c",
@@ -5550,34 +5623,6 @@
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "8a29e5839dd5c0dc290d344f2571fd9a",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=5378",
-      "title": "쿠팡이츠서비스, 한국도로교통공단과 배달파트너 주행 교육새 창 열림",
-      "summary": "쿠팡이츠서비스, 한국도로교통공단과 배달파트너 주행 교육새 창 열림 쿠팡이츠서비스가 한국도로교통공단과 손잡고 배달파트너를 대상으로 이륜차 주행 실습 중심의 안전교육을 확대한다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 53.2,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-17T14:12:58+09:00",
-      "processed_at": "2026-11-17T14:42:31.184774+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -9257,63 +9302,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "40ae15046e29764c5f4ac408a1a18377",
-      "brand": "배달앱 일반",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261105224924011",
-      "title": "\"배달기사가 음식 몰래 빼먹어\" vs 배달앱 \"파손 음식 폐기 오해\"",
-      "summary": "\"배달기사가 음식 몰래 빼먹어\" vs 배달앱 \"파손 음식 폐기 오해\" 자체 폐기하는 과정에서 생긴 오해\"라고 해명했다",
-      "sentiment": "negative",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 67.0,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "라이더"
-      ],
-      "published_at": "2026-11-05T22:49:00+09:00",
-      "processed_at": "2026-11-06T03:03:02.072342+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "2df40d0bfcc5b1e782d3360452f88956",
-      "brand": "배달앱 일반",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261105214358228",
-      "title": "양산시, 급식 담당자 교육... 카드 배달앱 결제 안내",
-      "summary": "양산시, 급식 담당자 교육 카드 배달앱 결제 안내",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 42.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-05T21:43:00+09:00",
-      "processed_at": "2026-11-06T03:03:17.419684+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
@@ -9332,13 +9320,13 @@
             "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 51.7,
-          "status": "Rising",
+          "viral_score": 43.5,
+          "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-04T18:33:08+09:00",
-          "processed_at": "2026-12-05T01:43:33.898626+09:00",
+          "processed_at": "2026-12-05T09:28:51.992588+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9366,13 +9354,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 42.2,
+          "viral_score": 34.5,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-04T17:23:29+09:00",
-          "processed_at": "2026-12-05T01:44:03.347746+09:00",
+          "processed_at": "2026-12-05T09:29:10.914714+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9394,13 +9382,13 @@
             "#라이더",
             "#감동·긍정"
           ],
-          "viral_score": 41.9,
+          "viral_score": 34.2,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-04T17:06:32+09:00",
-          "processed_at": "2026-12-05T01:43:38.073621+09:00",
+          "processed_at": "2026-12-05T09:28:56.247956+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9414,13 +9402,13 @@
               "channel": "네이버뉴스"
             },
             {
-              "title": "배달의민족, 라이더 축제 'B:SAFE' 개막...소비자 관심도 상승새 창 열림",
-              "url": "https://www.thebigdata.co.kr/view.php?ud=202612041118247899df3c2a17b7_23",
+              "title": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림",
+              "url": "https://www.etnews.com/20261204000202",
               "channel": "네이버뉴스"
             },
             {
-              "title": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림",
-              "url": "https://www.etnews.com/20261204000202",
+              "title": "배달의민족, 라이더 축제 'B:SAFE' 개막...소비자 관심도 상승새 창 열림",
+              "url": "https://www.thebigdata.co.kr/view.php?ud=202612041118247899df3c2a17b7_23",
               "channel": "네이버뉴스"
             },
             {
@@ -9443,19 +9431,19 @@
             "#점주·자영업",
             "#기업·정책"
           ],
-          "viral_score": 45.0,
+          "viral_score": 37.6,
           "status": "Stable",
           "stakeholders": [
             "점주"
           ],
           "published_at": "2026-12-04T09:51:31+09:00",
-          "processed_at": "2026-12-05T01:44:12.612669+09:00",
+          "processed_at": "2026-12-05T09:29:18.734987+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달의민족"
           ],
-          "duplicate_count": 4,
+          "duplicate_count": 3,
           "duplicates": [
             {
               "title": "배민, 영세 가맹점에 선불결제 수수료 우대 안해새 창 열림",
@@ -9470,11 +9458,6 @@
             {
               "title": "영세 가맹점 선불 수수료, 배민 3%·카카오페이 0.37%…수수료 격차 커새 창 열림",
               "url": "http://www.dailypop.kr/news/articleView.html?idxno=105383",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "11번가·배민, 영세가맹점 선불 결제수수료 우대 '미흡'새 창 열림",
-              "url": "http://www.newsprime.co.kr/news/article.html?no=757763",
               "channel": "네이버뉴스"
             }
           ]
@@ -9492,13 +9475,13 @@
             "#라이더",
             "#마케팅·광고"
           ],
-          "viral_score": 26.7,
+          "viral_score": 22.0,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-04T13:36:07+09:00",
-          "processed_at": "2026-12-05T01:44:40.484864+09:00",
+          "processed_at": "2026-12-05T09:29:36.185103+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9526,13 +9509,13 @@
             "#라이더",
             "#기업·정책"
           ],
-          "viral_score": 21.4,
+          "viral_score": 17.5,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-04T09:50:22+09:00",
-          "processed_at": "2026-12-05T01:44:44.659794+09:00",
+          "processed_at": "2026-12-05T09:29:40.658386+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9550,18 +9533,18 @@
           "summary": "3일 유통가 소식] 현대백화점·삼양식품·bhc·롯데리아·배민 행사는 한 해 동안 브랜드 성장에 힘쓴 가맹점주의 노고를 치하하고, 본사와 가맹점의 결속을 다지기 위해 마련",
           "sentiment": "neutral",
           "tags": [
-            "#서비스·품질",
             "#점주·자영업",
-            "#마케팅·광고"
+            "#마케팅·광고",
+            "#기업·정책"
           ],
-          "viral_score": 15.5,
+          "viral_score": 13.9,
           "status": "Stable",
           "stakeholders": [
             "점주",
             "직원"
           ],
           "published_at": "2026-12-03T11:26:08+09:00",
-          "processed_at": "2026-12-05T01:44:24.391574+09:00",
+          "processed_at": "2026-12-05T09:29:25.096096+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9572,16 +9555,116 @@
         }
       ],
       "total": 7,
-      "avg_score": 34.9,
+      "avg_score": 29.0,
       "ratio": {
         "negative": 14,
         "positive": 43,
         "neutral": 43
       },
-      "mentions": 23
+      "mentions": 20
     },
     "coupang": {
       "issues": [
+        {
+          "uid": "484460a1d50da8255515ccaa09995428",
+          "brand": "쿠팡이츠",
+          "channel": "네이버뉴스",
+          "url": "https://www.newspim.com/news/view/20261204001139",
+          "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
+          "summary": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림 두 달 뒤 업계 1위인 배달의민족까지 무료배달 서비스를 도입하면서 가격 경쟁은 한층 치열해졌다",
+          "sentiment": "negative",
+          "tags": [
+            "#가격·수수료",
+            "#서비스·품질",
+            "#기업·정책"
+          ],
+          "viral_score": 57.5,
+          "status": "Rising",
+          "stakeholders": [
+            "소비자",
+            "점주"
+          ],
+          "published_at": "2026-12-04T19:25:00+09:00",
+          "processed_at": "2026-12-05T09:28:57.658380+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "쿠팡이츠",
+            "배달비"
+          ],
+          "duplicate_count": 8,
+          "duplicates": [
+            {
+              "title": "도로교통공단·쿠팡이츠, 배달종사자 안전교육새 창 열림",
+              "url": "https://www.naeil.com/news/read/611280?ref=naver",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림",
+              "url": "https://www.newsis.com/view/NISX20261204_0003896783",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "무료배달 그대로·한집배달은 다르게…쿠팡이츠의 배달비 개편, 왜?새 창 열림",
+              "url": "https://www.ddaily.co.kr/page/view/2026120421153965472",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "쿠팡이츠, '옆동네 맛집' 전국 확대···배달 가능 권역 넓힌다새 창 열림",
+              "url": "https://www.ziksir.com/news/articleView.html?idxno=155869",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "쿠팡이츠, 3년 만에 배달비 인상새 창 열림",
+              "url": "https://www.hankyung.com/article/2026120404841",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림",
+              "url": "https://www.hankyung.com/article/202612049790i",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "쿠팡이츠, 한집배달비 할인 종료…1000원→지역별 최대 1490원새 창 열림",
+              "url": "https://www.joongang.co.kr/article/25484755",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "한집배달비 할인 종료하는 쿠팡이츠…지역별 890∼1490원 적용새 창 열림",
+              "url": "https://www.mk.co.kr/article/12226538",
+              "channel": "네이버뉴스"
+            }
+          ]
+        },
+        {
+          "uid": "fee8866139cee05f77d630b4a6232cb0",
+          "brand": "쿠팡이츠",
+          "channel": "네이버뉴스",
+          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212548",
+          "title": "하나로마트·쿠팡이츠, 연말 장보기 할인 행사 진행새 창 열림",
+          "summary": "하나로마트·쿠팡이츠, 연말 장보기 할인 행사 진행새 창 열림 이러한 가운데 농협경제지주는 쿠팡이츠와 함께 오는 14일까지 연말 장보기 할인 행사를 진행한다",
+          "sentiment": "neutral",
+          "tags": [
+            "#가격·수수료",
+            "#점주·자영업",
+            "#마케팅·광고"
+          ],
+          "viral_score": 37.8,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자",
+            "점주"
+          ],
+          "published_at": "2026-12-05T07:00:00+09:00",
+          "processed_at": "2026-12-05T09:29:00.533377+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "쿠팡이츠"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
         {
           "uid": "5211b833654f8d383459a458a7e73327",
           "brand": "쿠팡이츠",
@@ -9595,13 +9678,13 @@
             "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 51.7,
-          "status": "Rising",
+          "viral_score": 43.5,
+          "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-04T18:36:45+09:00",
-          "processed_at": "2026-12-05T01:43:31.528483+09:00",
+          "processed_at": "2026-12-05T09:28:50.424886+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9617,48 +9700,32 @@
           ]
         },
         {
-          "uid": "18b2633bc6b1bc1ad1c0d3690c557878",
+          "uid": "e8ba8a134e69fd728a7b38bdaeb07140",
           "brand": "쿠팡이츠",
           "channel": "네이버뉴스",
-          "url": "https://www.newsis.com/view/NISX20261204_0003896783",
-          "title": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림",
-          "summary": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림 쿠팡이츠가 한집배달비 할인 프로모션을 종료하고 지역별 배달 환경에 따라 요금을 달리 책정하는 탄력형 배달비를",
-          "sentiment": "negative",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=732363",
+          "title": "쿠팡이츠 한집배달 할인 종료… 지역별 890~1490원 탄력요금 적용새 창 열림",
+          "summary": "쿠팡이츠 한집배달 할인 종료… 지역별 890~1490원 탄력요금 적용새 창 열림 탄력형 배달비 체제로 개편했다",
+          "sentiment": "neutral",
           "tags": [
             "#가격·수수료",
             "#서비스·품질",
-            "#소비자반응"
+            "#마케팅·광고"
           ],
-          "viral_score": 60.0,
-          "status": "Rising",
+          "viral_score": 26.4,
+          "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
-          "published_at": "2026-12-04T20:29:36+09:00",
-          "processed_at": "2026-12-05T01:45:20.555725+09:00",
+          "published_at": "2026-12-04T20:54:07+09:00",
+          "processed_at": "2026-12-05T09:30:03.966041+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
-            "쿠팡이츠",
-            "배달비"
+            "쿠팡이츠"
           ],
-          "duplicate_count": 9,
+          "duplicate_count": 4,
           "duplicates": [
-            {
-              "title": "무료배달 그대로·한집배달은 다르게…쿠팡이츠의 배달비 개편, 왜?새 창 열림",
-              "url": "https://www.ddaily.co.kr/page/view/2026120421153965472",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
-              "url": "https://www.newspim.com/news/view/20261204001139",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠 한집배달 할인 종료… 지역별 890~1490원 탄력요금 적용새 창 열림",
-              "url": "https://www.hidomin.com/news/articleView.html?idxno=732363",
-              "channel": "네이버뉴스"
-            },
             {
               "title": "쿠팡이츠, 한집배달 요금 개편…서울 1480원·세종 890원새 창 열림",
               "url": "https://www.ddaily.co.kr/page/view/2026120419572799034",
@@ -9667,16 +9734,6 @@
             {
               "title": "쿠팡이츠, ‘한집배달’ 할인 종료…지역·환경 따라 탄력 요금제 도입새 창 열림",
               "url": "https://view.asiae.co.kr/article/2026120420333604807",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠, 한집배달비 할인 종료…1000원→지역별 최대 1490원새 창 열림",
-              "url": "https://www.joongang.co.kr/article/25484755",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "한집배달비 할인 종료하는 쿠팡이츠…지역별 890∼1490원 적용새 창 열림",
-              "url": "https://www.mk.co.kr/article/12226538",
               "channel": "네이버뉴스"
             },
             {
@@ -9692,95 +9749,43 @@
           ]
         },
         {
-          "uid": "707d87ae574502483822349036a51aa7",
+          "uid": "3ea085cdfc0dd26a1afa84db5102c5eb",
           "brand": "쿠팡이츠",
           "channel": "네이버뉴스",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=759674",
-          "title": "쿠팡이츠, '옆동네 맛집' 확대…집에서 즐기는 전국 인기 메뉴새 창 열림",
-          "summary": "쿠팡이츠, '옆동네 맛집' 확대…집에서 즐기는 전국 인기 메뉴새 창 열림 입점업체나 배달파트너(라이더)의 경우 추가 수익을 기대할 수 있다",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#라이더",
-            "#마케팅·광고"
-          ],
-          "viral_score": 44.8,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자",
-            "점주",
-            "라이더"
-          ],
-          "published_at": "2026-12-04T16:05:21+09:00",
-          "processed_at": "2026-12-05T01:44:53.662060+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "쿠팡이츠"
-          ],
-          "duplicate_count": 3,
-          "duplicates": [
-            {
-              "title": "쿠팡이츠, 배달 거리의 한계 넓힌다…'옆동네 맛집' 전국 확대새 창 열림",
-              "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215616",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠, '옆동네 맛집' 전국 확대···배달 가능 권역 넓힌다새 창 열림",
-              "url": "https://www.ziksir.com/news/articleView.html?idxno=155869",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠, '옆동네 맛집' 배달 시범운영 전국으로 확대새 창 열림",
-              "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255704",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
-        {
-          "uid": "0e69e65a51bfa22654df1d66430d651c",
-          "brand": "쿠팡이츠",
-          "channel": "네이버뉴스",
-          "url": "https://www.insight.co.kr/news/584868",
-          "title": "동네 밖 맛집도 배달... 쿠팡이츠, 배달 시장 외연 넓힌다새 창 열림",
-          "summary": "동네 밖 맛집도 배달 쿠팡이츠, 배달 시장 외연 넓힌다새 창 열림",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=215616",
+          "title": "쿠팡이츠, 배달 거리의 한계 넓힌다…'옆동네 맛집' 전국 확대새 창 열림",
+          "summary": "쿠팡이츠, 배달 거리의 한계 넓힌다…'옆동네 맛집' 전국 확대새 창 열림 서울 노량진수산시장에서 횟집 '이레'를 운영하는 점주는 \"배달 거리 확대는 이전부터 꾸준히 바라왔던 만큼 이",
           "sentiment": "positive",
           "tags": [
             "#서비스·품질",
             "#점주·자영업",
             "#마케팅·광고"
           ],
-          "viral_score": 34.7,
+          "viral_score": 30.0,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
-          "published_at": "2026-12-04T14:09:56+09:00",
-          "processed_at": "2026-12-05T01:45:03.393417+09:00",
+          "published_at": "2026-12-04T16:48:28+09:00",
+          "processed_at": "2026-12-05T09:29:48.686403+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "쿠팡이츠"
           ],
-          "duplicate_count": 1,
-          "duplicates": [
-            {
-              "title": "쿠팡이츠, 배달 권역 넓힌다…지역 맛집 주문 가능 지역 확대새 창 열림",
-              "url": "https://www.starnewskorea.com/business-life/2026/12/04/2026120413020726054",
-              "channel": "네이버뉴스"
-            }
-          ]
+          "duplicate_count": 0,
+          "duplicates": []
         }
       ],
-      "total": 4,
-      "avg_score": 47.8,
+      "total": 5,
+      "avg_score": 39.0,
       "ratio": {
-        "negative": 25,
-        "positive": 75,
-        "neutral": 0
+        "negative": 20,
+        "positive": 40,
+        "neutral": 40
       },
-      "mentions": 25
+      "mentions": 29
     }
   }
 }
