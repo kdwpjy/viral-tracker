@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-05T19:09:08.123119+09:00",
+  "updated_at": "2026-12-06T03:44:57.916444+09:00",
   "hot": [
+    {
+      "uid": "c7099463a40567a67cb4901a083bb254",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197340",
+      "title": "배민, 크리스마스 케이크 79종 사전예약… 최대 1만 3000원 할인?새 창 열림",
+      "summary": "배민, 크리스마스 케이크 79종 사전예약… 최대 1만 3000원 할인 특히 뚜레쥬르와 협업해 배민 단독으로 선보이는 '배민 홀리데이 푸파나잇'은 배민클럽 최대 할인 혜택을 적용하",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 42.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-05T12:00:00+09:00",
+      "processed_at": "2026-12-06T03:41:56.866162+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
     {
       "uid": "a01e711932fc2d7c091dbde2d64433b4",
       "brand": "쿠팡이츠",
@@ -14,14 +42,14 @@
         "#서비스·품질",
         "#라이더"
       ],
-      "viral_score": 51.9,
-      "status": "Rising",
+      "viral_score": 40.2,
+      "status": "Stable",
       "stakeholders": [
         "소비자",
         "라이더"
       ],
       "published_at": "2026-12-05T12:09:57+09:00",
-      "processed_at": "2026-12-05T19:06:36.813996+09:00",
+      "processed_at": "2026-12-06T03:41:52.680789+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -78,25 +106,25 @@
       ]
     },
     {
-      "uid": "c7099463a40567a67cb4901a083bb254",
+      "uid": "577facf792dac8fdefe8d0de1655f730",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197340",
-      "title": "배민, 크리스마스 케이크 79종 사전예약… 최대 1만 3000원 할인?새 창 열림",
-      "summary": "배민, 크리스마스 케이크 79종 사전예약… 최대 1만 3000원 할인 특히 뚜레쥬르와 협업해 배민 단독으로 선보이는 '배민 홀리데이 푸파나잇'은 배민클럽 최대 할인 혜택을 적용하",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588218103536",
+      "title": "배민, 야구장까지 마케팅 무대 넓힌다…고척돔서 관중 참여형 이벤트새 창 열림",
+      "summary": "배민, 야구장까지 마케팅 무대 넓힌다…고척돔서 관중 참여형 이벤트새 창 열림 배민은 경기장 내 브랜드 부스를 마련하고 픽업 서비스와 연계한 참여형 이벤트를 운영한다",
       "sentiment": "positive",
       "tags": [
-        "#가격·수수료",
         "#서비스·품질",
+        "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 51.7,
-      "status": "Rising",
+      "viral_score": 36.4,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-05T12:00:00+09:00",
-      "processed_at": "2026-12-05T19:06:40.355178+09:00",
+      "published_at": "2026-12-05T13:43:47+09:00",
+      "processed_at": "2026-12-06T03:41:48.991955+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -118,41 +146,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 46.5,
+      "viral_score": 35.5,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-05T16:55:00+09:00",
-      "processed_at": "2026-12-05T19:06:26.990398+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "577facf792dac8fdefe8d0de1655f730",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588218103536",
-      "title": "배민, 야구장까지 마케팅 무대 넓힌다…고척돔서 관중 참여형 이벤트새 창 열림",
-      "summary": "배민, 야구장까지 마케팅 무대 넓힌다…고척돔서 관중 참여형 이벤트새 창 열림 배민은 경기장 내 브랜드 부스를 마련하고 픽업 서비스와 연계한 참여형 이벤트를 운영한다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 46.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-05T13:43:47+09:00",
-      "processed_at": "2026-12-05T19:06:33.755854+09:00",
+      "processed_at": "2026-12-06T03:41:40.499757+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -174,13 +174,13 @@
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 44.9,
+      "viral_score": 34.4,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-05T15:50:37+09:00",
-      "processed_at": "2026-12-05T19:06:30.496523+09:00",
+      "processed_at": "2026-12-06T03:41:45.232095+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -196,6 +196,34 @@
       ]
     },
     {
+      "uid": "5211b833654f8d383459a458a7e73327",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612041756533918d0a8833aad_23",
+      "title": "쿠팡·쿠팡이츠, 청주 육거리시장 등과 전통시장 경쟁력 강화...11월 '전...새 창 열림",
+      "summary": "쿠팡·쿠팡이츠, 청주 육거리시장 등과 전통시장 경쟁력 강화 같은 기간 '쿠팡이츠' 포스팅의 유의미한 연관어 TOP10은 '배달', '배달의민족', '메뉴', '배달민족",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 32.1,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-04T18:36:45+09:00",
+      "processed_at": "2026-12-06T03:42:26.100090+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "4b46fc16559f4cec7380e73f1ed100ee",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
@@ -208,13 +236,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 41.2,
+      "viral_score": 31.8,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-05T13:07:58+09:00",
-      "processed_at": "2026-12-05T19:06:50.159282+09:00",
+      "processed_at": "2026-12-06T03:42:04.596006+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -275,34 +303,6 @@
       ]
     },
     {
-      "uid": "5211b833654f8d383459a458a7e73327",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=202612041756533918d0a8833aad_23",
-      "title": "쿠팡·쿠팡이츠, 청주 육거리시장 등과 전통시장 경쟁력 강화...11월 '전...새 창 열림",
-      "summary": "쿠팡·쿠팡이츠, 청주 육거리시장 등과 전통시장 경쟁력 강화 같은 기간 '쿠팡이츠' 포스팅의 유의미한 연관어 TOP10은 '배달', '배달의민족', '메뉴', '배달민족",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 36.4,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-04T18:36:45+09:00",
-      "processed_at": "2026-12-05T19:07:08.060379+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "775623df151aaf0975d3d1f227897ced",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
@@ -315,13 +315,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 35.8,
+      "viral_score": 31.7,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-04T17:36:52+09:00",
-      "processed_at": "2026-12-05T19:07:14.568388+09:00",
+      "processed_at": "2026-12-06T03:42:34.070146+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -343,13 +343,13 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 31.2,
+      "viral_score": 27.3,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-04T09:51:31+09:00",
-      "processed_at": "2026-12-05T19:07:34.554173+09:00",
+      "processed_at": "2026-12-06T03:42:58.864134+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -382,14 +382,14 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 30.3,
+      "viral_score": 24.1,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-05T11:36:06+09:00",
-      "processed_at": "2026-12-05T19:06:53.377457+09:00",
+      "processed_at": "2026-12-06T03:42:08.397089+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -446,13 +446,13 @@
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 44.9,
+      "viral_score": 34.4,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-05T15:50:37+09:00",
-      "processed_at": "2026-12-05T19:06:30.496523+09:00",
+      "processed_at": "2026-12-06T03:41:45.232095+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -480,13 +480,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 46.0,
+      "viral_score": 36.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-05T13:43:47+09:00",
-      "processed_at": "2026-12-05T19:06:33.755854+09:00",
+      "processed_at": "2026-12-06T03:41:48.991955+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -575,42 +575,36 @@
       ]
     },
     {
-      "uid": "a01e711932fc2d7c091dbde2d64433b4",
+      "uid": "18b2633bc6b1bc1ad1c0d3690c557878",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261951",
-      "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림",
-      "summary": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림 여성경제신문 서은정 기자 sej@seoulmedia",
+      "url": "https://www.newsis.com/view/NISX20261204_0003896783",
+      "title": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림",
+      "summary": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림 쿠팡이츠가 한집배달비 할인 프로모션을 종료하고 지역별 배달 환경에 따라 요금을 달리 책정하는 탄력형 배달비를",
       "sentiment": "negative",
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
-        "#라이더"
+        "#소비자반응"
       ],
-      "viral_score": 51.9,
-      "status": "Rising",
+      "viral_score": 48.4,
+      "status": "Stable",
       "stakeholders": [
-        "소비자",
-        "라이더"
+        "소비자"
       ],
-      "published_at": "2026-12-05T12:09:57+09:00",
-      "processed_at": "2026-12-05T19:06:36.813996+09:00",
+      "published_at": "2026-12-04T20:29:36+09:00",
+      "processed_at": "2026-12-05T09:30:09.039221+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "쿠팡이츠",
         "배달비"
       ],
-      "duplicate_count": 7,
+      "duplicate_count": 6,
       "duplicates": [
         {
-          "title": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림",
-          "url": "https://www.newsis.com/view/NISX20261204_0003896783",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림",
-          "url": "https://www.hankyung.com/article/202612049790i",
+          "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림",
+          "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261951",
           "channel": "네이버뉴스"
         },
         {
@@ -721,13 +715,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 26.2,
+      "viral_score": 20.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-05T10:00:00+09:00",
-      "processed_at": "2026-12-05T19:06:43.664853+09:00",
+      "processed_at": "2026-12-06T03:42:00.856835+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1034,38 +1028,34 @@
       ]
     },
     {
-      "uid": "03aca956b2a2e8cf31af11843ac004f1",
-      "brand": "배달앱 일반",
+      "uid": "8a139ffec1788d42574e2658d2498550",
+      "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.pennmike.com/news/articleView.html?idxno=130402",
-      "title": "\"수수료 와 이리 착하노!\"...부산 서구, 신한은행과 손잡고 공공배달앱...새 창 열림",
-      "summary": "\"수수료 와 이리 착하노 부산 서구, 신한은행과 손잡고 공공배달앱",
-      "sentiment": "positive",
+      "url": "https://www.hankyung.com/article/202612049790i",
+      "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림",
+      "summary": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림 하지만 이용자 증가세가 둔화하고 정부의 수수료 인하 압박이 거세지면서 이 같은 경쟁이 한계에 부딪혔다",
+      "sentiment": "neutral",
       "tags": [
         "#가격·수수료",
-        "#점주·자영업",
+        "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 51.1,
-      "status": "Rising",
+      "viral_score": 21.8,
+      "status": "Stable",
       "stakeholders": [
+        "소비자",
         "점주"
       ],
-      "published_at": "2026-10-27T16:46:15+09:00",
-      "processed_at": "2026-10-27T18:33:57.013613+09:00",
+      "published_at": "2026-12-04T16:27:06+09:00",
+      "processed_at": "2026-12-06T03:42:46.364189+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달앱"
+        "쿠팡이츠",
+        "배달비"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "공공배달앱 통합…신한은행 ‘땡겨요’ 웃을까 [노승욱의 리테일 인사이...새 창 열림",
-          "url": "https://www.mk.co.kr/article/12226322",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "ce2ca8f0044afaf5132b8bde145e6368",
@@ -1093,11 +1083,16 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 5,
+      "duplicate_count": 6,
       "duplicates": [
         {
           "title": "한국가맹점주協 \"1100억원은 혜택 아냐\"…배민에 통합할인 수수료 환급...새 창 열림",
           "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33158",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "상생 나선 배민 … 점주 수수료 부담 낮춘다새 창 열림",
+          "url": "https://www.mk.co.kr/article/12206651",
           "channel": "네이버뉴스"
         },
         {
@@ -1111,13 +1106,13 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "상생 나선 배민 … 점주 수수료 부담 낮춘다새 창 열림",
-          "url": "https://www.mk.co.kr/article/12206651",
+          "title": "영세 가맹점 선불 수수료, 배민 3%·카카오페이 0.37%…수수료 격차 커새 창 열림",
+          "url": "http://www.dailypop.kr/news/articleView.html?idxno=105383",
           "channel": "네이버뉴스"
         },
         {
-          "title": "영세 가맹점 선불 수수료, 배민 3%·카카오페이 0.37%…수수료 격차 커새 창 열림",
-          "url": "http://www.dailypop.kr/news/articleView.html?idxno=105383",
+          "title": "11번가·배민, 영세가맹점 선불 결제수수료 우대 '미흡'새 창 열림",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=757763",
           "channel": "네이버뉴스"
         }
       ]
@@ -1226,13 +1221,13 @@
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 18.0,
+      "viral_score": 15.5,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-04T13:36:07+09:00",
-      "processed_at": "2026-12-05T19:08:11.300964+09:00",
+      "processed_at": "2026-12-06T03:43:48.559544+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1288,14 +1283,14 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 20.0,
+      "viral_score": 17.0,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-04T09:52:56+09:00",
-      "processed_at": "2026-12-05T19:08:50.792026+09:00",
+      "processed_at": "2026-12-06T03:44:35.998421+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1599,13 +1594,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 13.6,
+      "viral_score": 12.5,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-03T09:17:15+09:00",
-      "processed_at": "2026-12-05T19:07:48.240060+09:00",
+      "processed_at": "2026-12-06T03:43:19.306611+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1659,9 +1654,9 @@
       "tags": [
         "#라이더",
         "#점주·자영업",
-        "#마케팅·광고"
+        "#소비자반응"
       ],
-      "viral_score": 8.1,
+      "viral_score": 7.8,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -1669,7 +1664,7 @@
         "라이더"
       ],
       "published_at": "2026-12-02T14:30:50+09:00",
-      "processed_at": "2026-12-05T19:07:55.055806+09:00",
+      "processed_at": "2026-12-06T03:43:27.508715+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1838,9 +1833,9 @@
       "tags": [
         "#라이더",
         "#점주·자영업",
-        "#마케팅·광고"
+        "#기업·정책"
       ],
-      "viral_score": 8.0,
+      "viral_score": 7.7,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -1848,7 +1843,7 @@
         "라이더"
       ],
       "published_at": "2026-12-02T10:43:34+09:00",
-      "processed_at": "2026-12-05T19:08:01.698398+09:00",
+      "processed_at": "2026-12-06T03:43:35.532619+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1871,13 +1866,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 19.7,
+      "viral_score": 19.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-02T09:58:11+09:00",
-      "processed_at": "2026-12-05T19:06:58.479244+09:00",
+      "processed_at": "2026-12-06T03:42:14.562817+09:00",
       "views": 0,
       "comments": 22,
       "matched_keywords": [
@@ -2026,13 +2021,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 11.6,
+      "viral_score": 11.3,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-01T13:09:17+09:00",
-      "processed_at": "2026-12-05T19:07:01.103300+09:00",
+      "processed_at": "2026-12-06T03:42:17.620963+09:00",
       "views": 0,
       "comments": 3,
       "matched_keywords": [
@@ -9271,13 +9266,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 46.5,
+          "viral_score": 35.5,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-05T16:55:00+09:00",
-          "processed_at": "2026-12-05T19:06:26.990398+09:00",
+          "processed_at": "2026-12-06T03:41:40.499757+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9299,13 +9294,13 @@
             "#라이더",
             "#마케팅·광고"
           ],
-          "viral_score": 44.9,
+          "viral_score": 34.4,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-05T15:50:37+09:00",
-          "processed_at": "2026-12-05T19:06:30.496523+09:00",
+          "processed_at": "2026-12-06T03:41:45.232095+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9333,13 +9328,13 @@
             "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 46.0,
+          "viral_score": 36.4,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-05T13:43:47+09:00",
-          "processed_at": "2026-12-05T19:06:33.755854+09:00",
+          "processed_at": "2026-12-06T03:41:48.991955+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9361,13 +9356,13 @@
             "#서비스·품질",
             "#마케팅·광고"
           ],
-          "viral_score": 51.7,
-          "status": "Rising",
+          "viral_score": 42.8,
+          "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-05T12:00:00+09:00",
-          "processed_at": "2026-12-05T19:06:40.355178+09:00",
+          "processed_at": "2026-12-06T03:41:56.866162+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9389,13 +9384,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 26.2,
+          "viral_score": 20.4,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-05T10:00:00+09:00",
-          "processed_at": "2026-12-05T19:06:43.664853+09:00",
+          "processed_at": "2026-12-06T03:42:00.856835+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9417,13 +9412,13 @@
             "#마케팅·광고",
             "#감동·긍정"
           ],
-          "viral_score": 27.5,
+          "viral_score": 23.4,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-04T17:06:32+09:00",
-          "processed_at": "2026-12-05T19:08:04.821963+09:00",
+          "processed_at": "2026-12-06T03:43:39.381708+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9456,13 +9451,13 @@
             "#점주·자영업",
             "#기업·정책"
           ],
-          "viral_score": 31.2,
+          "viral_score": 27.3,
           "status": "Stable",
           "stakeholders": [
             "점주"
           ],
           "published_at": "2026-12-04T09:51:31+09:00",
-          "processed_at": "2026-12-05T19:07:34.554173+09:00",
+          "processed_at": "2026-12-06T03:42:58.864134+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9495,13 +9490,13 @@
             "#라이더",
             "#마케팅·광고"
           ],
-          "viral_score": 18.0,
+          "viral_score": 15.5,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-04T13:36:07+09:00",
-          "processed_at": "2026-12-05T19:08:11.300964+09:00",
+          "processed_at": "2026-12-06T03:43:48.559544+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9512,13 +9507,13 @@
         }
       ],
       "total": 8,
-      "avg_score": 36.5,
+      "avg_score": 29.5,
       "ratio": {
         "negative": 12,
         "positive": 62,
         "neutral": 25
       },
-      "mentions": 16
+      "mentions": 15
     },
     "coupang": {
       "issues": [
@@ -9535,19 +9530,19 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 41.2,
+          "viral_score": 31.8,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-05T13:07:58+09:00",
-          "processed_at": "2026-12-05T19:06:50.159282+09:00",
+          "processed_at": "2026-12-06T03:42:04.596006+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "쿠팡이츠"
           ],
-          "duplicate_count": 3,
+          "duplicate_count": 4,
           "duplicates": [
             {
               "title": "쿠팡이츠, '옆동네 맛집' 확대…집에서 즐기는 전국 인기 메뉴새 창 열림",
@@ -9562,6 +9557,11 @@
             {
               "title": "쿠팡이츠, '옆동네 맛집' 전국 확대···배달 가능 권역 넓힌다새 창 열림",
               "url": "https://www.ziksir.com/news/articleView.html?idxno=155869",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "동네 밖 맛집도 배달... 쿠팡이츠, 배달 시장 외연 넓힌다새 창 열림",
+              "url": "https://www.insight.co.kr/news/584868",
               "channel": "네이버뉴스"
             }
           ]
@@ -9579,14 +9579,14 @@
             "#서비스·품질",
             "#라이더"
           ],
-          "viral_score": 51.9,
-          "status": "Rising",
+          "viral_score": 40.2,
+          "status": "Stable",
           "stakeholders": [
             "소비자",
             "라이더"
           ],
           "published_at": "2026-12-05T12:09:57+09:00",
-          "processed_at": "2026-12-05T19:06:36.813996+09:00",
+          "processed_at": "2026-12-06T03:41:52.680789+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9655,14 +9655,14 @@
             "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 30.3,
+          "viral_score": 24.1,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
           "published_at": "2026-12-05T11:36:06+09:00",
-          "processed_at": "2026-12-05T19:06:53.377457+09:00",
+          "processed_at": "2026-12-06T03:42:08.397089+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9684,13 +9684,13 @@
             "#라이더",
             "#기업·정책"
           ],
-          "viral_score": 27.6,
+          "viral_score": 22.2,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-05T08:12:24+09:00",
-          "processed_at": "2026-12-05T19:06:56.155625+09:00",
+          "processed_at": "2026-12-06T03:42:11.960546+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9712,13 +9712,13 @@
             "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 36.4,
+          "viral_score": 32.1,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-04T18:36:45+09:00",
-          "processed_at": "2026-12-05T19:07:08.060379+09:00",
+          "processed_at": "2026-12-06T03:42:26.100090+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9729,13 +9729,13 @@
         }
       ],
       "total": 5,
-      "avg_score": 37.5,
+      "avg_score": 30.1,
       "ratio": {
         "negative": 20,
         "positive": 40,
         "neutral": 40
       },
-      "mentions": 26
+      "mentions": 25
     }
   }
 }
