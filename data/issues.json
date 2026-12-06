@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:48:42.682505+09:00",
+  "updated_at": "2026-12-07T03:32:03.695314+09:00",
   "hot": [
     {
       "uid": "911a07b8e49f62fe5dd5242202a19b1f",
@@ -14,13 +14,142 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 65.1,
+      "viral_score": 55.4,
       "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-06T17:35:55+09:00",
-      "processed_at": "2026-12-06T18:46:57.120429+09:00",
+      "processed_at": "2026-12-07T03:30:51.786944+09:00",
+      "views": 0,
+      "comments": 1,
+      "matched_keywords": [
+        "쿠팡이츠",
+        "배달비"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "19175ce260e218b2a85b35523168f206",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612061912216378d0a8833aad_23",
+      "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대...11월 '도착보장' 관심도 66....새 창 열림",
+      "summary": "쿠팡이츠, '도착보장 프로그램' 전국 확대 11월 '도착보장' 관심도 66",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 54.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-06T19:38:30+09:00",
+      "processed_at": "2026-12-07T03:30:42.339087+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 8,
+      "duplicates": [
+        {
+          "title": "쿠팡이츠, 배달 1분만 늦어도 보상…'도착보장' 확대새 창 열림",
+          "url": "https://zdnet.co.kr/view/?no=20261206231913",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대…1분 늦어도 1000원 보상새 창 열림",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633868",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, 지연 시 쿠폰 보상하는 '도착보장 프로그램' 전국 순차 확대새 창 열림",
+          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55577",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, '도착 보장' 전국 확대...\"1분 늦으면 1천원, 15분 초과부터 ...새 창 열림",
+          "url": "https://www.livebiz.today/news/articleView.html?idxno=207293",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, 배달 1분만 늦어도 1000원 보상…'도착보장' 전국 확대새 창 열림",
+          "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141860",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, '도착보장' 전국 확대 ...배달 지연 시 최대 6천490원 보상새 창 열림",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=142935",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, ‘도착보장’ 전국 도입⋯ 1분만 늦어도 1000원 보상새 창 열림",
+          "url": "https://www.viva100.com/article/20261206500499",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "\"1분만 늦어도 최대 6,490원 보상\"…쿠팡이츠 '도착보장' 전국 상륙새 창 열림",
+          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96693",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "584ab77c34f2dbea31fb36c7d075509d",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2123537",
+      "title": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림",
+      "summary": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림 포쓰저널 김지수 기자 /쿠팡이츠 음식 배달 플랫폼의 경쟁이 무료배달과 할인 혜택 등 가격 중심에서 배달 시간",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 44.4,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-06T13:34:03+09:00",
+      "processed_at": "2026-12-07T03:30:58.874991+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "무료배달",
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "a01e711932fc2d7c091dbde2d64433b4",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261951",
+      "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림",
+      "summary": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림 이용자 증가세가 둔화한 데다 정부의 배달 수수료 인하 압박까지 이어졌다",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#라이더",
+        "#마케팅·광고"
+      ],
+      "viral_score": 38.7,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-12-05T12:09:57+09:00",
+      "processed_at": "2026-12-07T03:31:08.585343+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -30,97 +159,194 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
-          "url": "https://www.newspim.com/news/view/20261204001139",
+          "title": "쿠팡이츠 “배달 늦으면 최대 5000원 보상”새 창 열림",
+          "url": "https://www.donga.com/news/Economy/article/all/20261206/135151426/2",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "4986c0d69ad9e4078bf74e06fb7cb0f6",
-      "brand": "쿠팡이츠",
+      "uid": "67263981b8c524945b0357d7c4ca0375",
+      "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.techm.kr/news/articleView.html?idxno=158111",
-      "title": "무료배달 혜택은 그대로, 도착 시간 약속도...쿠팡이츠, 도착보장 프로...새 창 열림",
-      "summary": "무료배달 혜택은 그대로, 도착 시간 약속도 쿠팡이츠, 도착보장 프로",
+      "url": "https://www.munhwa.com/article/11636605?ref=naver",
+      "title": "속초시, 소상공인 ‘배달앱 수수료’ 낮춘다…‘땡겨요’ 업무협약새 창 열림",
+      "summary": "속초시, 소상공인 ‘배달앱 수수료’ 낮춘다…‘땡겨요’ 업무협약새 창 열림 속초=이성현 기자 속초시가 공공배달앱 ‘땡겨요’ 이용 활성화로 지역경제에 활력을 불어넣는다",
       "sentiment": "positive",
       "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
+        "#가격·수수료",
+        "#점주·자영업",
+        "#마케팅·광고"
       ],
-      "viral_score": 54.9,
-      "status": "Rising",
+      "viral_score": 35.9,
+      "status": "Stable",
       "stakeholders": [
-        "소비자"
+        "점주"
       ],
-      "published_at": "2026-12-06T16:48:53+09:00",
-      "processed_at": "2026-12-06T18:46:52.014594+09:00",
+      "published_at": "2026-12-06T13:05:32+09:00",
+      "processed_at": "2026-12-07T03:31:00.638768+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "쿠팡이츠",
-        "무료배달"
+        "배달앱"
       ],
-      "duplicate_count": 11,
+      "duplicate_count": 2,
       "duplicates": [
         {
-          "title": "\"1분만 늦어도 최대 6,490원 보상\"…쿠팡이츠 '도착보장' 전국 상륙새 창 열림",
-          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96693",
+          "title": "속초시, 신한은행과 공공배달앱 '땡겨요' 활성화 협약새 창 열림",
+          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319313",
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡이츠, 배달 1분만 늦어도 1000원 보상…'도착보장' 전국 확대새 창 열림",
-          "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141860",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, '도착보장' 전국 확대…15분 넘게 늦으면 5000원 보상새 창 열림",
-          "url": "https://www.thepowernews.co.kr/view.php?ud=202612061640207755de3f0aa1be_7",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, '도착보장' 전국 확대 ...배달 지연 시 최대 6천490원 보상새 창 열림",
-          "url": "http://www.popcornnews.net/news/articleView.html?idxno=142935",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "음식배달 늦어지면 최대 5000원... 쿠팡이츠 '도착 보장' 전국 확대새 창 열림",
-          "url": "https://www.fnnews.com/news/202612061811541704",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대…1분 지연시 1000원새 창 열림",
-          "url": "https://view.asiae.co.kr/article/2026120617362632705",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, ‘도착보장’ 전국 도입⋯ 1분만 늦어도 1000원 보상새 창 열림",
-          "url": "https://www.viva100.com/article/20261206500499",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2123537",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, ‘도착보장 프로그램’ 시범운영 전국으로 순차 확대…배달...새 창 열림",
-          "url": "https://www.socialvalue.kr/news/view/1065593535708224",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠 '도착보장 프로그램' 전국 확대, 배달 지연 때 최대 5천 원 쿠...새 창 열림",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453791",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "무료배달 그대로·한집배달은 다르게…쿠팡이츠의 배달비 개편, 왜?새 창 열림",
-          "url": "https://www.ddaily.co.kr/page/view/2026120421153965472",
+          "title": "속초시-신한은행 공공배달앱 '땡겨요' 이용 활성화 협약새 창 열림",
+          "url": "https://www.kado.net/news/articleView.html?idxno=2089356",
           "channel": "네이버뉴스"
         }
       ]
     },
+    {
+      "uid": "d64151c2b3d2b91f4b64a4620f9aa4de",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.newsis.com/view/NISX20261204_0003895733",
+      "title": "\"김밥 1만3000원·치킨 3만7000원\"…日 배달앱 가격에 '깜짝'새 창 열림",
+      "summary": "\"김밥 1만3000원·치킨 3만7000원\"…日 배달앱 가격에 '깜짝'새 창 열림 김성은 인턴 기자 = 일본 배달앱에서 판매되는 한국 음식 가격이 국내보다 크게 비싼 수준으로 나타나면서 그 ",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 31.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-07T00:00:00+09:00",
+      "processed_at": "2026-12-07T03:30:55.931871+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "bdbfc5002272e9f3d75854b777582c1f",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091589",
+      "title": "배달앱 광고 줄이고 단골 확보…덤브치킨 소형 창업모델 제시새 창 열림",
+      "summary": "배달앱 광고 줄이고 단골 확보…덤브치킨 소형 창업모델 제시새 창 열림 배달앱 광고비와 중개수수료 부담이 커지는 가운데 치킨 프랜차이즈 덤브치킨이 포장 판매와 생활상권 중심의 소형",
+      "sentiment": "neutral",
+      "tags": [
+        "#점주·자영업",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 24.6,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-06T12:10:00+09:00",
+      "processed_at": "2026-12-07T03:31:02.271552+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "6f2a774c1e515d2fd8ab9be98eac8648",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091583",
+      "title": "크리스마스 케이크 줄 서지 않고 받는다…배민, 5개 브랜드 사전예약새 창 열림",
+      "summary": "크리스마스 케이크 줄 서지 않고 받는다…배민, 5개 브랜드 사전예약새 창 열림 배달의민족(배민)이 크리스마스와 연말을 앞두고 베이커리·디저트 브랜드 5곳의 케이크 사전예약 서비스를 운영한",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 20.6,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-06T10:10:00+09:00",
+      "processed_at": "2026-12-07T03:30:44.020543+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "959933484d6c9647cd7815bb5fa3f082",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196829",
+      "title": "배민 배달로봇 '딜리', 자율주행률 99.2%… 월 7000㎞ 달린다새 창 열림",
+      "summary": "배민 배달로봇 '딜리', 자율주행률 99 2%… 월 7000㎞ 달린다새 창 열림",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 19.5,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-05T16:55:00+09:00",
+      "processed_at": "2026-12-07T03:31:31.193554+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "cfb4485c414a3123427a114e33921381",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595845106150",
+      "title": "배민, 라이더 축제 키운다…상생 행보 강화 속 현장 지원 시험대새 창 열림",
+      "summary": "배민, 라이더 축제 키운다…상생 행보 강화 속 현장 지원 시험대새 창 열림 지난해 처음 개최한 '배민라이더페스타'를 개편한 행사로, 내년 1월 오프라인 본행사를 진행한다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#마케팅·광고"
+      ],
+      "viral_score": 19.0,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-05T15:50:37+09:00",
+      "processed_at": "2026-12-07T03:31:32.747472+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    }
+  ],
+  "feed": [
     {
       "uid": "e38c6c02373970823ac956d81d574882",
       "brand": "쿠팡이츠",
@@ -149,236 +375,95 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "쿠팡이츠, 배달 지연 보상 프로그램 전국 주요 도시로 확대새 창 열림",
-          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212633",
+          "title": "쿠팡이츠 “배달 늦으면 최대 5000원 보상”새 창 열림",
+          "url": "https://www.donga.com/news/Economy/article/all/20261206/135151426/2",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "67263981b8c524945b0357d7c4ca0375",
+      "uid": "d64151c2b3d2b91f4b64a4620f9aa4de",
       "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.munhwa.com/article/11636605?ref=naver",
-      "title": "속초시, 소상공인 ‘배달앱 수수료’ 낮춘다…‘땡겨요’ 업무협약새 창 열림",
-      "summary": "속초시, 소상공인 ‘배달앱 수수료’ 낮춘다…‘땡겨요’ 업무협약새 창 열림 속초=이성현 기자 속초시가 공공배달앱 ‘땡겨요’ 이용 활성화로 지역경제에 활력을 불어넣는다",
-      "sentiment": "positive",
+      "url": "https://www.newsis.com/view/NISX20261204_0003895733",
+      "title": "\"김밥 1만3000원·치킨 3만7000원\"…日 배달앱 가격에 '깜짝'새 창 열림",
+      "summary": "\"김밥 1만3000원·치킨 3만7000원\"…日 배달앱 가격에 '깜짝'새 창 열림 김성은 인턴 기자 = 일본 배달앱에서 판매되는 한국 음식 가격이 국내보다 크게 비싼 수준으로 나타나면서 그 ",
+      "sentiment": "neutral",
       "tags": [
         "#가격·수수료",
-        "#점주·자영업",
+        "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 45.5,
+      "viral_score": 31.2,
       "status": "Stable",
       "stakeholders": [
-        "점주"
+        "소비자"
       ],
-      "published_at": "2026-12-06T13:05:32+09:00",
-      "processed_at": "2026-12-06T18:47:05.705654+09:00",
+      "published_at": "2026-12-07T00:00:00+09:00",
+      "processed_at": "2026-12-07T03:30:55.931871+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 3,
-      "duplicates": [
-        {
-          "title": "속초시, 신한은행과 공공배달앱 '땡겨요' 활성화 협약새 창 열림",
-          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319313",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "속초시 소상공인, 공공배달앱 수수료 부담 던다새 창 열림",
-          "url": "https://www.kwnews.co.kr/article/20261206500067",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "속초시-신한은행 공공배달앱 '땡겨요' 이용 활성화 협약새 창 열림",
-          "url": "https://www.kado.net/news/articleView.html?idxno=2089356",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
-      "uid": "a01e711932fc2d7c091dbde2d64433b4",
+      "uid": "4986c0d69ad9e4078bf74e06fb7cb0f6",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261951",
-      "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림",
-      "summary": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림 이용자 증가세가 둔화한 데다 정부의 배달 수수료 인하 압박까지 이어졌다",
-      "sentiment": "negative",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158111",
+      "title": "무료배달 혜택은 그대로, 도착 시간 약속도...쿠팡이츠, 도착보장 프로...새 창 열림",
+      "summary": "무료배달 혜택은 그대로, 도착 시간 약속도 쿠팡이츠, 도착보장 프로",
+      "sentiment": "positive",
       "tags": [
-        "#가격·수수료",
-        "#라이더",
-        "#마케팅·광고"
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 43.1,
-      "status": "Stable",
+      "viral_score": 54.9,
+      "status": "Rising",
       "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
+        "소비자"
       ],
-      "published_at": "2026-12-05T12:09:57+09:00",
-      "processed_at": "2026-12-06T18:47:20.112579+09:00",
+      "published_at": "2026-12-06T16:48:53+09:00",
+      "processed_at": "2026-12-06T18:46:52.014594+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "쿠팡이츠",
-        "배달비"
+        "무료배달"
       ],
-      "duplicate_count": 1,
+      "duplicate_count": 5,
       "duplicates": [
         {
-          "title": "쿠팡이츠, 한집배달 요금 차등화…지역별 890~1490원새 창 열림",
-          "url": "https://byline.network/?p=9004111222630679",
+          "title": "쿠팡이츠, 배달 1분만 늦어도 보상…'도착보장' 확대새 창 열림",
+          "url": "https://zdnet.co.kr/view/?no=20261206231913",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림",
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2123537",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, 지연 시 쿠폰 보상하는 '도착보장 프로그램' 전국 순차 확대새 창 열림",
+          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55577",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, ‘도착보장’ 전국 도입⋯ 1분만 늦어도 1000원 보상새 창 열림",
+          "url": "https://www.viva100.com/article/20261206500499",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "\"1분만 늦어도 최대 6,490원 보상\"…쿠팡이츠 '도착보장' 전국 상륙새 창 열림",
+          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96693",
           "channel": "네이버뉴스"
         }
       ]
     },
-    {
-      "uid": "bdbfc5002272e9f3d75854b777582c1f",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091589",
-      "title": "배달앱 광고 줄이고 단골 확보…덤브치킨 소형 창업모델 제시새 창 열림",
-      "summary": "배달앱 광고 줄이고 단골 확보…덤브치킨 소형 창업모델 제시새 창 열림 배달앱 광고비와 중개수수료 부담이 커지는 가운데 치킨 프랜차이즈 덤브치킨이 포장 판매와 생활상권 중심의 소형",
-      "sentiment": "neutral",
-      "tags": [
-        "#점주·자영업",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 31.1,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-06T12:10:00+09:00",
-      "processed_at": "2026-12-06T18:47:08.089517+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "dcbe672d39a5ec77ffce0f46b76e9c18",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "http://www.breaknews.com/1257153",
-      "title": "쿠팡이츠 \"1분만 늦어도 1000원 쿠폰\"..도착보장 전국 확대새 창 열림",
-      "summary": "쿠팡이츠 \"1분만 늦어도 1000원 쿠폰\" 도착보장 전국 확대새 창 열림",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#마케팅·광고"
-      ],
-      "viral_score": 29.5,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-06T13:31:00+09:00",
-      "processed_at": "2026-12-06T18:48:35.441856+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "6f2a774c1e515d2fd8ab9be98eac8648",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091583",
-      "title": "크리스마스 케이크 줄 서지 않고 받는다…배민, 5개 브랜드 사전예약새 창 열림",
-      "summary": "크리스마스 케이크 줄 서지 않고 받는다…배민, 5개 브랜드 사전예약새 창 열림 배달의민족(배민)이 크리스마스와 연말을 앞두고 베이커리·디저트 브랜드 5곳의 케이크 사전예약 서비스를 운영한",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 26.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-06T10:10:00+09:00",
-      "processed_at": "2026-12-06T18:46:33.745554+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "959933484d6c9647cd7815bb5fa3f082",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196829",
-      "title": "배민 배달로봇 '딜리', 자율주행률 99.2%… 월 7000㎞ 달린다새 창 열림",
-      "summary": "배민 배달로봇 '딜리', 자율주행률 99 2%… 월 7000㎞ 달린다새 창 열림",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 23.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-05T16:55:00+09:00",
-      "processed_at": "2026-12-06T18:46:36.090858+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "cfb4485c414a3123427a114e33921381",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595845106150",
-      "title": "배민, 라이더 축제 키운다…상생 행보 강화 속 현장 지원 시험대새 창 열림",
-      "summary": "배민, 라이더 축제 키운다…상생 행보 강화 속 현장 지원 시험대새 창 열림 지난해 처음 개최한 '배민라이더페스타'를 개편한 행사로, 내년 1월 오프라인 본행사를 진행한다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#마케팅·광고"
-      ],
-      "viral_score": 23.0,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-12-05T15:50:37+09:00",
-      "processed_at": "2026-12-06T18:47:55.589250+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    }
-  ],
-  "feed": [
     {
       "uid": "0f52fcf103a907030ea6d05495192746",
       "brand": "쿠팡이츠",
@@ -404,41 +489,31 @@
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 13,
+      "duplicate_count": 11,
       "duplicates": [
+        {
+          "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대...11월 '도착보장' 관심도 66....새 창 열림",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612061912216378d0a8833aad_23",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대…1분 늦어도 1000원 보상새 창 열림",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633868",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "쿠팡이츠, '도착 보장' 전국 확대...\"1분 늦으면 1천원, 15분 초과부터 ...새 창 열림",
+          "url": "https://www.livebiz.today/news/articleView.html?idxno=207293",
+          "channel": "네이버뉴스"
+        },
         {
           "title": "쿠팡이츠, 배달 1분만 늦어도 1000원 보상…'도착보장' 전국 확대새 창 열림",
           "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141860",
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡이츠, '도착보장' 전국 확대…15분 넘게 늦으면 5000원 보상새 창 열림",
-          "url": "https://www.thepowernews.co.kr/view.php?ud=202612061640207755de3f0aa1be_7",
-          "channel": "네이버뉴스"
-        },
-        {
           "title": "쿠팡이츠, '도착보장' 전국 확대 ...배달 지연 시 최대 6천490원 보상새 창 열림",
           "url": "http://www.popcornnews.net/news/articleView.html?idxno=142935",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "음식배달 늦어지면 최대 5000원... 쿠팡이츠 '도착 보장' 전국 확대새 창 열림",
-          "url": "https://www.fnnews.com/news/202612061811541704",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, 배달 지연 보상 프로그램 전국 주요 도시로 확대새 창 열림",
-          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212633",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대…1분 지연시 1000원새 창 열림",
-          "url": "https://view.asiae.co.kr/article/2026120617362632705",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠 '도착보장 프로그램' 전국 확대, 배달 지연 때 최대 5천 원 쿠...새 창 열림",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453791",
           "channel": "네이버뉴스"
         },
         {
@@ -474,84 +549,6 @@
       ]
     },
     {
-      "uid": "4986c0d69ad9e4078bf74e06fb7cb0f6",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.techm.kr/news/articleView.html?idxno=158111",
-      "title": "무료배달 혜택은 그대로, 도착 시간 약속도...쿠팡이츠, 도착보장 프로...새 창 열림",
-      "summary": "무료배달 혜택은 그대로, 도착 시간 약속도 쿠팡이츠, 도착보장 프로",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 54.9,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-06T16:48:53+09:00",
-      "processed_at": "2026-12-06T18:46:52.014594+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠",
-        "무료배달"
-      ],
-      "duplicate_count": 4,
-      "duplicates": [
-        {
-          "title": "\"1분만 늦어도 최대 6,490원 보상\"…쿠팡이츠 '도착보장' 전국 상륙새 창 열림",
-          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96693",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, ‘도착보장’ 전국 도입⋯ 1분만 늦어도 1000원 보상새 창 열림",
-          "url": "https://www.viva100.com/article/20261206500499",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2123537",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, ‘도착보장 프로그램’ 시범운영 전국으로 순차 확대…배달...새 창 열림",
-          "url": "https://www.socialvalue.kr/news/view/1065593535708224",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "e38c6c02373970823ac956d81d574882",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305225",
-      "title": "배달 늦으면 쿠팡이츠 책임진다…1분 지연도 보상새 창 열림",
-      "summary": "배달 늦으면 쿠팡이츠 책임진다…1분 지연도 보상새 창 열림 쿠팡이츠가 고객과의 배달 시간 약속을 지키기 위해 '도착보장 프로그램'을 전국으로 확대하며 배달 서비스 신뢰",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 48.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-06T17:55:54+09:00",
-      "processed_at": "2026-12-06T18:46:47.561020+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "911a07b8e49f62fe5dd5242202a19b1f",
       "brand": "쿠팡이츠",
       "channel": "클리앙",
@@ -564,26 +561,21 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 65.1,
+      "viral_score": 55.4,
       "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-06T17:35:55+09:00",
-      "processed_at": "2026-12-06T18:46:57.120429+09:00",
+      "processed_at": "2026-12-07T03:30:51.786944+09:00",
       "views": 0,
-      "comments": 0,
+      "comments": 1,
       "matched_keywords": [
         "쿠팡이츠",
         "배달비"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
-        {
-          "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
-          "url": "https://www.newspim.com/news/view/20261204001139",
-          "channel": "네이버뉴스"
-        },
         {
           "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림",
           "url": "https://www.hankyung.com/article/202612049790i",
@@ -632,13 +624,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 45.5,
+      "viral_score": 35.9,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-06T13:05:32+09:00",
-      "processed_at": "2026-12-06T18:47:05.705654+09:00",
+      "processed_at": "2026-12-07T03:31:00.638768+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -660,14 +652,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 31.1,
+      "viral_score": 24.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-06T12:10:00+09:00",
-      "processed_at": "2026-12-06T18:47:08.089517+09:00",
+      "processed_at": "2026-12-07T03:31:02.271552+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -750,41 +742,6 @@
       ]
     },
     {
-      "uid": "8918e49395bf9160085ff65c3e383de9",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.kmaeil.com/news/articleView.html?idxno=657552",
-      "title": "인천시의회 김광훈 의원, 소상공인 폐업 통계 부실·공공배달앱 실효성...새 창 열림",
-      "summary": "인천시의회 김광훈 의원, 소상공인 폐업 통계 부실·공공배달앱 실효성 김 의원은 \"중개수수료만 놓고 보면 일부 영세 가맹점은 공공배달앱을 이용해도 추가적인 절감 효과가 없을 수 ",
-      "sentiment": "negative",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 74.2,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-09T17:31:10+09:00",
-      "processed_at": "2026-11-09T18:06:18.949390+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "속초시 소상공인, 공공배달앱 수수료 부담 던다새 창 열림",
-          "url": "https://www.kwnews.co.kr/article/20261206500067",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "24752f47c69e9f61a9a2a52aa05967aa",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -830,13 +787,13 @@
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 23.0,
+      "viral_score": 19.0,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-05T15:50:37+09:00",
-      "processed_at": "2026-12-06T18:47:55.589250+09:00",
+      "processed_at": "2026-12-07T03:31:32.747472+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1022,6 +979,42 @@
       ]
     },
     {
+      "uid": "c4467450f3a2cb574d407966f10ceec5",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93058",
+      "title": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없...새 창 열림",
+      "summary": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없 와우회원에게는 매 주문 배달비 무료 혜택이 적용된다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 59.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-02T13:22:29+09:00",
+      "processed_at": "2026-12-02T14:43:05.193538+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠",
+        "배달비"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
+          "url": "https://www.newspim.com/news/view/20261204001139",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
       "uid": "5211b833654f8d383459a458a7e73327",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
@@ -1200,7 +1193,7 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 6,
+      "duplicate_count": 5,
       "duplicates": [
         {
           "title": "한국가맹점주協 \"1100억원은 혜택 아냐\"…배민에 통합할인 수수료 환급...새 창 열림",
@@ -1225,11 +1218,6 @@
         {
           "title": "영세 가맹점 선불 수수료, 배민 3%·카카오페이 0.37%…수수료 격차 커새 창 열림",
           "url": "http://www.dailypop.kr/news/articleView.html?idxno=105383",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "11번가·배민, 영세가맹점 선불 결제수수료 우대 '미흡'새 창 열림",
-          "url": "http://www.newsprime.co.kr/news/article.html?no=757763",
           "channel": "네이버뉴스"
         }
       ]
@@ -1711,13 +1699,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 11.3,
+      "viral_score": 10.9,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-03T09:17:15+09:00",
-      "processed_at": "2026-12-06T18:47:44.019866+09:00",
+      "processed_at": "2026-12-07T03:31:23.135541+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1770,10 +1758,10 @@
       "sentiment": "neutral",
       "tags": [
         "#라이더",
-        "#점주·자영업",
-        "#소비자반응"
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 7.4,
+      "viral_score": 7.3,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -1781,7 +1769,7 @@
         "라이더"
       ],
       "published_at": "2026-12-02T14:30:50+09:00",
-      "processed_at": "2026-12-06T18:47:48.748100+09:00",
+      "processed_at": "2026-12-07T03:31:26.354708+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1843,36 +1831,6 @@
       "comments": 0,
       "matched_keywords": [
         "배달의민족",
-        "배달비"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "c4467450f3a2cb574d407966f10ceec5",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93058",
-      "title": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없...새 창 열림",
-      "summary": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없 와우회원에게는 매 주문 배달비 무료 혜택이 적용된다",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 59.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-02T13:22:29+09:00",
-      "processed_at": "2026-12-02T14:43:05.193538+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠",
         "배달비"
       ],
       "duplicate_count": 0,
@@ -1982,7 +1940,7 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 7.4,
+      "viral_score": 7.3,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -1990,7 +1948,7 @@
         "라이더"
       ],
       "published_at": "2026-12-02T10:43:34+09:00",
-      "processed_at": "2026-12-06T18:47:53.390245+09:00",
+      "processed_at": "2026-12-07T03:31:29.668930+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -2013,13 +1971,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 19.1,
+      "viral_score": 19.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-02T09:58:11+09:00",
-      "processed_at": "2026-12-06T18:46:58.925386+09:00",
+      "processed_at": "2026-12-07T03:30:52.942007+09:00",
       "views": 0,
       "comments": 22,
       "matched_keywords": [
@@ -2202,13 +2160,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 11.1,
+      "viral_score": 11.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-01T13:09:17+09:00",
-      "processed_at": "2026-12-06T18:47:00.979063+09:00",
+      "processed_at": "2026-12-07T03:30:54.237251+09:00",
       "views": 0,
       "comments": 3,
       "matched_keywords": [
@@ -2836,14 +2794,8 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민B마트, ‘평균 30분 배송’ 내세운 새 광고 공개새 창 열림",
-          "url": "https://www.dailian.co.kr/news/view/1720430/?sc=Naver",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "54d433a5ad78e68f06bc23faf102a2f1",
@@ -8314,6 +8266,35 @@
       "duplicates": []
     },
     {
+      "uid": "8918e49395bf9160085ff65c3e383de9",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.kmaeil.com/news/articleView.html?idxno=657552",
+      "title": "인천시의회 김광훈 의원, 소상공인 폐업 통계 부실·공공배달앱 실효성...새 창 열림",
+      "summary": "인천시의회 김광훈 의원, 소상공인 폐업 통계 부실·공공배달앱 실효성 김 의원은 \"중개수수료만 놓고 보면 일부 영세 가맹점은 공공배달앱을 이용해도 추가적인 절감 효과가 없을 수 ",
+      "sentiment": "negative",
+      "tags": [
+        "#서비스·품질",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 74.2,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-11-09T17:31:10+09:00",
+      "processed_at": "2026-11-09T18:06:18.949390+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "11a540a0b98b1418a243aa09b6a88575",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
@@ -9229,70 +9210,11 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "c936430b0568fd38d852c45c9b0811c7",
-      "brand": "배달앱 일반",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261106155717127",
-      "title": "“자영업자 살리려다 주문까지 줄어들라”…배달앱 상한제에 쏟아진 경고",
-      "summary": "“자영업자 살리려다 주문까지 줄어들라”…배달앱 상한제에 쏟아진 경고 법학전문대학원 교수는 중개 수수료와 배달에 드는 비용을 구분해야 한다고 강조했다",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#점주·자영업"
-      ],
-      "viral_score": 14.3,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-11-06T15:57:00+09:00",
-      "processed_at": "2026-11-09T10:32:05.964717+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
-        {
-          "uid": "584ab77c34f2dbea31fb36c7d075509d",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2123537",
-          "title": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림",
-          "summary": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림 배달업계 1위인 배달의민족도 지난해 5~6월 도착보장 서비스의 실효성을 검증하기 위한 시범 운영을 거쳐 올해",
-          "sentiment": "neutral",
-          "tags": [
-            "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 32.3,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-06T13:34:03+09:00",
-          "processed_at": "2026-12-06T18:46:38.462549+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "무료배달",
-            "배달앱"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
         {
           "uid": "6f2a774c1e515d2fd8ab9be98eac8648",
           "brand": "배달의민족",
@@ -9303,16 +9225,16 @@
           "sentiment": "neutral",
           "tags": [
             "#서비스·품질",
-            "#소비자반응",
+            "#점주·자영업",
             "#마케팅·광고"
           ],
-          "viral_score": 26.6,
+          "viral_score": 20.6,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-06T10:10:00+09:00",
-          "processed_at": "2026-12-06T18:46:33.745554+09:00",
+          "processed_at": "2026-12-07T03:30:44.020543+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9331,16 +9253,16 @@
           "sentiment": "positive",
           "tags": [
             "#서비스·품질",
-            "#마케팅·광고",
+            "#라이더",
             "#기업·정책"
           ],
-          "viral_score": 23.6,
+          "viral_score": 19.5,
           "status": "Stable",
           "stakeholders": [
-            "소비자"
+            "라이더"
           ],
           "published_at": "2026-12-05T16:55:00+09:00",
-          "processed_at": "2026-12-06T18:46:36.090858+09:00",
+          "processed_at": "2026-12-07T03:31:31.193554+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9362,13 +9284,13 @@
             "#라이더",
             "#마케팅·광고"
           ],
-          "viral_score": 23.0,
+          "viral_score": 19.0,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-05T15:50:37+09:00",
-          "processed_at": "2026-12-06T18:47:55.589250+09:00",
+          "processed_at": "2026-12-07T03:31:32.747472+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9378,48 +9300,99 @@
           "duplicates": []
         }
       ],
-      "total": 4,
-      "avg_score": 26.4,
+      "total": 3,
+      "avg_score": 19.7,
       "ratio": {
         "negative": 0,
-        "positive": 50,
-        "neutral": 50
+        "positive": 67,
+        "neutral": 33
       },
-      "mentions": 5
+      "mentions": 3
     },
     "coupang": {
       "issues": [
         {
-          "uid": "4986c0d69ad9e4078bf74e06fb7cb0f6",
+          "uid": "a01e711932fc2d7c091dbde2d64433b4",
           "brand": "쿠팡이츠",
           "channel": "네이버뉴스",
-          "url": "https://www.techm.kr/news/articleView.html?idxno=158111",
-          "title": "무료배달 혜택은 그대로, 도착 시간 약속도...쿠팡이츠, 도착보장 프로...새 창 열림",
-          "summary": "무료배달 혜택은 그대로, 도착 시간 약속도 쿠팡이츠, 도착보장 프로",
-          "sentiment": "positive",
+          "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261951",
+          "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림",
+          "summary": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림 이용자 증가세가 둔화한 데다 정부의 배달 수수료 인하 압박까지 이어졌다",
+          "sentiment": "negative",
           "tags": [
-            "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
+            "#가격·수수료",
+            "#라이더",
+            "#마케팅·광고"
           ],
-          "viral_score": 54.9,
-          "status": "Rising",
+          "viral_score": 38.7,
+          "status": "Stable",
           "stakeholders": [
-            "소비자"
+            "소비자",
+            "점주",
+            "라이더"
           ],
-          "published_at": "2026-12-06T16:48:53+09:00",
-          "processed_at": "2026-12-06T18:46:52.014594+09:00",
+          "published_at": "2026-12-05T12:09:57+09:00",
+          "processed_at": "2026-12-07T03:31:08.585343+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "쿠팡이츠",
-            "무료배달"
+            "배달비"
           ],
-          "duplicate_count": 10,
+          "duplicate_count": 1,
           "duplicates": [
             {
-              "title": "\"1분만 늦어도 최대 6,490원 보상\"…쿠팡이츠 '도착보장' 전국 상륙새 창 열림",
-              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96693",
+              "title": "쿠팡이츠 “배달 늦으면 최대 5000원 보상”새 창 열림",
+              "url": "https://www.donga.com/news/Economy/article/all/20261206/135151426/2",
+              "channel": "네이버뉴스"
+            }
+          ]
+        },
+        {
+          "uid": "19175ce260e218b2a85b35523168f206",
+          "brand": "쿠팡이츠",
+          "channel": "네이버뉴스",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=202612061912216378d0a8833aad_23",
+          "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대...11월 '도착보장' 관심도 66....새 창 열림",
+          "summary": "쿠팡이츠, '도착보장 프로그램' 전국 확대 11월 '도착보장' 관심도 66",
+          "sentiment": "positive",
+          "tags": [
+            "#서비스·품질",
+            "#소비자반응",
+            "#마케팅·광고"
+          ],
+          "viral_score": 54.8,
+          "status": "Rising",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-12-06T19:38:30+09:00",
+          "processed_at": "2026-12-07T03:30:42.339087+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "쿠팡이츠"
+          ],
+          "duplicate_count": 8,
+          "duplicates": [
+            {
+              "title": "쿠팡이츠, 배달 1분만 늦어도 보상…'도착보장' 확대새 창 열림",
+              "url": "https://zdnet.co.kr/view/?no=20261206231913",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대…1분 늦어도 1000원 보상새 창 열림",
+              "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633868",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "쿠팡이츠, 지연 시 쿠폰 보상하는 '도착보장 프로그램' 전국 순차 확대새 창 열림",
+              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55577",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "쿠팡이츠, '도착 보장' 전국 확대...\"1분 늦으면 1천원, 15분 초과부터 ...새 창 열림",
+              "url": "https://www.livebiz.today/news/articleView.html?idxno=207293",
               "channel": "네이버뉴스"
             },
             {
@@ -9428,23 +9401,8 @@
               "channel": "네이버뉴스"
             },
             {
-              "title": "쿠팡이츠, '도착보장' 전국 확대…15분 넘게 늦으면 5000원 보상새 창 열림",
-              "url": "https://www.thepowernews.co.kr/view.php?ud=202612061640207755de3f0aa1be_7",
-              "channel": "네이버뉴스"
-            },
-            {
               "title": "쿠팡이츠, '도착보장' 전국 확대 ...배달 지연 시 최대 6천490원 보상새 창 열림",
               "url": "http://www.popcornnews.net/news/articleView.html?idxno=142935",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "음식배달 늦어지면 최대 5000원... 쿠팡이츠 '도착 보장' 전국 확대새 창 열림",
-              "url": "https://www.fnnews.com/news/202612061811541704",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠, '도착보장 프로그램' 전국 확대…1분 지연시 1000원새 창 열림",
-              "url": "https://view.asiae.co.kr/article/2026120617362632705",
               "channel": "네이버뉴스"
             },
             {
@@ -9453,52 +9411,8 @@
               "channel": "네이버뉴스"
             },
             {
-              "title": "쿠팡이츠, ‘도착보장 프로그램’ 시범운영 전국으로 순차 확대…배달...새 창 열림",
-              "url": "https://www.socialvalue.kr/news/view/1065593535708224",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠 '도착보장 프로그램' 전국 확대, 배달 지연 때 최대 5천 원 쿠...새 창 열림",
-              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453791",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "무료배달 그대로·한집배달은 다르게…쿠팡이츠의 배달비 개편, 왜?새 창 열림",
-              "url": "https://www.ddaily.co.kr/page/view/2026120421153965472",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
-        {
-          "uid": "e38c6c02373970823ac956d81d574882",
-          "brand": "쿠팡이츠",
-          "channel": "네이버뉴스",
-          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305225",
-          "title": "배달 늦으면 쿠팡이츠 책임진다…1분 지연도 보상새 창 열림",
-          "summary": "배달 늦으면 쿠팡이츠 책임진다…1분 지연도 보상새 창 열림 쿠팡이츠가 고객과의 배달 시간 약속을 지키기 위해 '도착보장 프로그램'을 전국으로 확대하며 배달 서비스 신뢰",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 48.6,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-06T17:55:54+09:00",
-          "processed_at": "2026-12-06T18:46:47.561020+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "쿠팡이츠"
-          ],
-          "duplicate_count": 1,
-          "duplicates": [
-            {
-              "title": "쿠팡이츠, 배달 지연 보상 프로그램 전국 주요 도시로 확대새 창 열림",
-              "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212633",
+              "title": "\"1분만 늦어도 최대 6,490원 보상\"…쿠팡이츠 '도착보장' 전국 상륙새 창 열림",
+              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96693",
               "channel": "네이버뉴스"
             }
           ]
@@ -9516,102 +9430,60 @@
             "#서비스·품질",
             "#마케팅·광고"
           ],
-          "viral_score": 65.1,
+          "viral_score": 55.4,
           "status": "Rising",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-06T17:35:55+09:00",
-          "processed_at": "2026-12-06T18:46:57.120429+09:00",
+          "processed_at": "2026-12-07T03:30:51.786944+09:00",
           "views": 0,
-          "comments": 0,
+          "comments": 1,
           "matched_keywords": [
             "쿠팡이츠",
             "배달비"
-          ],
-          "duplicate_count": 1,
-          "duplicates": [
-            {
-              "title": "쿠팡이츠, 3년 만에 배달비 올렸다새 창 열림",
-              "url": "https://www.newspim.com/news/view/20261204001139",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
-        {
-          "uid": "dcbe672d39a5ec77ffce0f46b76e9c18",
-          "brand": "쿠팡이츠",
-          "channel": "네이버뉴스",
-          "url": "http://www.breaknews.com/1257153",
-          "title": "쿠팡이츠 \"1분만 늦어도 1000원 쿠폰\"..도착보장 전국 확대새 창 열림",
-          "summary": "쿠팡이츠 \"1분만 늦어도 1000원 쿠폰\" 도착보장 전국 확대새 창 열림",
-          "sentiment": "neutral",
-          "tags": [
-            "#가격·수수료",
-            "#서비스·품질",
-            "#마케팅·광고"
-          ],
-          "viral_score": 29.5,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-06T13:31:00+09:00",
-          "processed_at": "2026-12-06T18:48:35.441856+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "쿠팡이츠"
           ],
           "duplicate_count": 0,
           "duplicates": []
         },
         {
-          "uid": "a01e711932fc2d7c091dbde2d64433b4",
+          "uid": "584ab77c34f2dbea31fb36c7d075509d",
           "brand": "쿠팡이츠",
           "channel": "네이버뉴스",
-          "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261951",
-          "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림",
-          "summary": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림 이용자 증가세가 둔화한 데다 정부의 배달 수수료 인하 압박까지 이어졌다",
-          "sentiment": "negative",
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2123537",
+          "title": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림",
+          "summary": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림 포쓰저널 김지수 기자 /쿠팡이츠 음식 배달 플랫폼의 경쟁이 무료배달과 할인 혜택 등 가격 중심에서 배달 시간",
+          "sentiment": "positive",
           "tags": [
-            "#가격·수수료",
-            "#라이더",
+            "#서비스·품질",
+            "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 43.1,
+          "viral_score": 44.4,
           "status": "Stable",
           "stakeholders": [
-            "소비자",
-            "점주",
-            "라이더"
+            "소비자"
           ],
-          "published_at": "2026-12-05T12:09:57+09:00",
-          "processed_at": "2026-12-06T18:47:20.112579+09:00",
+          "published_at": "2026-12-06T13:34:03+09:00",
+          "processed_at": "2026-12-07T03:30:58.874991+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
-            "쿠팡이츠",
-            "배달비"
+            "무료배달",
+            "배달앱"
           ],
-          "duplicate_count": 1,
-          "duplicates": [
-            {
-              "title": "쿠팡이츠, 한집배달 요금 차등화…지역별 890~1490원새 창 열림",
-              "url": "https://byline.network/?p=9004111222630679",
-              "channel": "네이버뉴스"
-            }
-          ]
+          "duplicate_count": 0,
+          "duplicates": []
         }
       ],
-      "total": 5,
-      "avg_score": 48.2,
+      "total": 4,
+      "avg_score": 48.3,
       "ratio": {
-        "negative": 40,
-        "positive": 40,
-        "neutral": 20
+        "negative": 50,
+        "positive": 50,
+        "neutral": 0
       },
-      "mentions": 18
+      "mentions": 13
     }
   }
 }
