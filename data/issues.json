@@ -1,6 +1,397 @@
 {
-  "updated_at": "2026-12-10T14:01:09.025184+09:00",
+  "updated_at": "2026-12-11T06:43:55.940715+09:00",
   "hot": [
+    {
+      "uid": "5db83e40ab39e26104c404b3b33a663d",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.factin.co.kr/news/articleView.html?idxno=7538",
+      "title": "신한은행, 대구시와 공공배달앱 협약…소상공인 상생 지원 확대새 창 열림",
+      "summary": "신한은행, 대구시와 공공배달앱 협약…소상공인 상생 지원 확대새 창 열림 신한은행(은행장 정상혁)은 10일 대구광역시와 민관협력형 공공배달앱 운영을 위한 업무협약을 체결했다고 밝혔다",
+      "sentiment": "positive",
+      "tags": [
+        "#점주·자영업",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 40.5,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-10T20:48:08+09:00",
+      "processed_at": "2026-12-11T06:42:58.324235+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 6,
+      "duplicates": [
+        {
+          "title": "신한은행 땡겨요, 대구시와 공공배달앱 운영 협력새 창 열림",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612102109415865204ead0791_12",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "신한은행 땡겨요, 대구광역시와 협약…배달앱 이용 부담 낮춘다새 창 열림",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154776",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "대구시, 다음 달부터 공공배달앱 '땡겨요' 서비스 시작새 창 열림",
+          "url": "https://news.tf.co.kr/read/national/2399750.htm",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "대구 공공배달앱 새 운영사에 신한은행 '땡겨요'…내년 1월 출범새 창 열림",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=564050",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "대구 공공배달앱 새판…신한은행 ‘땡겨요’ 내년 출범새 창 열림",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=633099",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "대구시-신한은행, 공공 배달앱 ‘땡겨요’ 운영 협약새 창 열림",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735887&ref=A",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "81fe90a27f430067dd11ddef1cba9c88",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612101959221767204ead0791_12",
+      "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원 확대새 창 열림",
+      "summary": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원 확대새 창 열림 쿠팡이츠서비스가 겨울철 배달파트너의 안전사고 예방을 위해 전국 단위 휴게 공간과 방한용품 지원, 이륜차 점검",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 39.6,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-10T19:59:49+09:00",
+      "processed_at": "2026-12-11T06:42:47.209989+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "쿠팡이츠, 겨울철 배달 안전망 강화…혹한기 라이더 보호 나선다새 창 열림",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599854877704",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "a0a0fb18027f898a8a80ab2e3b3159a2",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612102245488769204ead0791_12",
+      "title": "배달의민족, 라이더 시민점검단 도로 위험요인 9653건 제보새 창 열림",
+      "summary": "배달의민족, 라이더 시민점검단 도로 위험요인 9653건 제보새 창 열림 광주에서는 이탈한 배수구 덮개가 복구됐다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 38.7,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-10T22:46:11+09:00",
+      "processed_at": "2026-12-11T06:42:38.953361+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "배달의민족 '라이더 도로안전 시민점검단' 표창...11월 '도로' 관심도↑새 창 열림",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=2026121016225296d0a8833aad_23",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "0cc95823ed79c3964ac5276c42ba7bb4",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.mt.co.kr/tech/2026/12/11/2026120914292833725",
+      "title": "배민·쿠팡이츠 \"AI 주문 안받아요\"…카카오 연동도 넉달째 '검토 중'새 창 열림",
+      "summary": "배민·쿠팡이츠 \"AI 주문 안받아요\"…카카오 연동도 넉달째 '검토 중'새 창 열림 AI가 음식을 시켜 주는 서비스가 늘고 있지만 배달앱 1·2위는 AI의 주문을 받지 않는다",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 34.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-11T06:00:00+09:00",
+      "processed_at": "2026-12-11T06:42:36.749141+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "1ba10e948fd5c7ff269d112523b2f07b",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065605931770294",
+      "title": "배민, 롯데슈퍼까지 품었다…SSM 4사 입점 완료, 장보기 플랫폼 경쟁 격...새 창 열림",
+      "summary": "배민, 롯데슈퍼까지 품었다…SSM 4사 입점 완료, 장보기 플랫폼 경쟁 격 ▲ [사진=우아한형제들] 고객이 배민 앱에서 상품을 주문하면 인근 롯데슈퍼 매장에서 상품을 준비하고 배민라이",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#점주·자영업"
+      ],
+      "viral_score": 34.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-12-10T18:38:45+09:00",
+      "processed_at": "2026-12-11T06:43:30.474092+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "배민 퀵커머스에 롯데슈퍼 입점… 국내 SSM 4사 모두 한 앱에새 창 열림",
+          "url": "https://www.tournews21.com/news/articleView.html?idxno=150212",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민 장보기·쇼핑에 롯데슈퍼 입점…주요 SSM 4사 모두 확보새 창 열림",
+          "url": "https://byline.network/?p=9004111222631530",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "2f0424cc946278162eb466907700268a",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://view.asiae.co.kr/article/2026120917102187033",
+      "title": "\"15분 안에 주문하시면 할인해 드릴게요, 제발 한 명이라도 더\"…배달앱...새 창 열림",
+      "summary": "\"15분 안에 주문하시면 할인해 드릴게요, 제발 한 명이라도 더\"…배달앱 입점업체들이 매출 증가 효과가 큰 배달비 할인을 수수료 부담 없이 활용할 수 있게 돼서다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 33.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-10T07:31:00+09:00",
+      "processed_at": "2026-12-11T06:43:11.390592+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "e7007f015c85739b7c388aca363990c8",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216037",
+      "title": "롯데슈퍼, 배민 퀵커머스 입점…근거리 점포망으로 온라인 장보기 공략새 창 열림",
+      "summary": "롯데슈퍼, 배민 퀵커머스 입점…근거리 점포망으로 온라인 장보기 공략새 창 열림 다만 퀵커머스의 수익성을 확보하려면 배송비와 플랫폼 수수료, 점포 내 상품 선별·포장 인건비 등을 고려해야 ",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#점주·자영업"
+      ],
+      "viral_score": 29.7,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-10T14:33:12+09:00",
+      "processed_at": "2026-12-11T06:43:08.671089+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "57eed3cbbc14a1f7b492bf8559d679a1",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.ddaily.co.kr/page/view/2026121017360671227",
+      "title": "수수료 낮추면 점주 이익 늘어날까…배달앱 상생요금제 검증 목소리새 창 열림",
+      "summary": "수수료 낮추면 점주 이익 늘어날까…배달앱 상생요금제 검증 목소리새 창 열림 ◆배달비 포함 15% 상한제…현장 비용구조 반영할 수 있나 주제발표를 맡은 조춘한 경기과학기술대 교수는 주문",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#기업·정책"
+      ],
+      "viral_score": 29.1,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-10T18:01:03+09:00",
+      "processed_at": "2026-12-11T06:43:41.540993+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "“수수료 낮추려다 주문 줄어들라”…배달앱 상한제에 학계 신중론새 창 열림",
+          "url": "https://www.mydaily.co.kr/page/view/2026121017465700335",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "b6ad17787dcb2cffdc06cdfc111f9360",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.socialvalue.kr/news/view/1065598711633835",
+      "title": "공공배달앱에 1240억원 쏟는 정부…배민·쿠팡이츠 '아성' 넘어 경쟁력 ...새 창 열림",
+      "summary": "공공배달앱에 1240억원 쏟는 정부…배민·쿠팡이츠 '아성' 넘어 경쟁력 하지만 주요 공공배달앱과 민간 배달앱 간 이용자 규모 격차가 여전히 큰 데다 배민과 쿠팡이츠가 입점업체의 수",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 18.4,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-09T16:50:18+09:00",
+      "processed_at": "2026-12-11T06:43:14.217146+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠",
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    }
+  ],
+  "feed": [
+    {
+      "uid": "0cc95823ed79c3964ac5276c42ba7bb4",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.mt.co.kr/tech/2026/12/11/2026120914292833725",
+      "title": "배민·쿠팡이츠 \"AI 주문 안받아요\"…카카오 연동도 넉달째 '검토 중'새 창 열림",
+      "summary": "배민·쿠팡이츠 \"AI 주문 안받아요\"…카카오 연동도 넉달째 '검토 중'새 창 열림 AI가 음식을 시켜 주는 서비스가 늘고 있지만 배달앱 1·2위는 AI의 주문을 받지 않는다",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 34.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-11T06:00:00+09:00",
+      "processed_at": "2026-12-11T06:42:36.749141+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "b4b7358738cf23d4fe966e175cbd86d3",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323627",
+      "title": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림",
+      "summary": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림 올겨울에는 눈과 한파에 대비할 수 있도록 배달의민족 라이더 전용 브랜드인 배민라이더웨어 제품을 지원한다",
+      "sentiment": "positive",
+      "tags": [
+        "#라이더",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 48.7,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-11-20T10:26:50+09:00",
+      "processed_at": "2026-11-20T13:52:24.524502+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "배달의민족, 라이더 시민점검단 도로 위험요인 9653건 제보새 창 열림",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612102245488769204ead0791_12",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배달의민족 '라이더 도로안전 시민점검단' 표창...11월 '도로' 관심도↑새 창 열림",
+          "url": "https://www.thebigdata.co.kr/view.php?ud=2026121016225296d0a8833aad_23",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
     {
       "uid": "fa96178e50538a2a1c4c7af12d3f3024",
       "brand": "배달의민족, 쿠팡이츠",
@@ -28,371 +419,64 @@
         "배달의민족",
         "쿠팡이츠"
       ],
-      "duplicate_count": 6,
+      "duplicate_count": 3,
       "duplicates": [
         {
-          "title": "배민에 롯데슈퍼 150곳 입점…SSM 4사 '한 앱에'새 창 열림",
-          "url": "http://www.newsprime.co.kr/news/article.html?no=758641",
+          "title": "롯데슈퍼, 배민 퀵커머스 입점…근거리 점포망으로 온라인 장보기 공략새 창 열림",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216037",
           "channel": "네이버뉴스"
         },
         {
-          "title": "\"쿠팡이츠 이어 배민까지\" 롯데슈퍼, 150개점서 1시간장보기 배달새 창 열림",
-          "url": "https://www.catchnews.kr/news/articleView.html?idxno=131505",
+          "title": "배민, 뷰티도 직접 사들여 판다…퀵커머스 직매입 확대새 창 열림",
+          "url": "https://www.sentv.co.kr/article/view/sentv202611050148",
           "channel": "네이버뉴스"
         },
         {
-          "title": "롯데슈퍼 배민 입점…배민, 3년 만에 SSM4사 상품 모두 취급새 창 열림",
-          "url": "https://sateconomy.co.kr/news/view/1065578131273009",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "롯데슈퍼, 배민서도 퀵커머스..평균 1시간 내 배달새 창 열림",
-          "url": "http://www.breaknews.com/1258574",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 롯데슈퍼 입점···기업형 슈퍼마켓 4사 확보새 창 열림",
-          "url": "http://www.finomy.com/news/articleView.html?idxno=269481",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "롯데슈퍼, 배민 타고 '집밥 장보기' 공략새 창 열림",
-          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093504",
+          "title": "배민 퀵커머스에 롯데슈퍼 입점… 국내 SSM 4사 모두 한 앱에새 창 열림",
+          "url": "https://www.tournews21.com/news/articleView.html?idxno=150212",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "9e989120cfe4ded9735553dcdc1f66b8",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242716",
-      "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원…전국 140곳 쉼터 운영새 창 열림",
-      "summary": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원…전국 140곳 쉼터 운영새 창 열림 쿠팡이츠서비스(CES)가 겨울철 한파와 대설에 따른 배달파트너의 안전사고를 예방하기 위해 전국 단위 안전 지",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 53.0,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-10T13:22:00+09:00",
-      "processed_at": "2026-12-10T13:58:20.839571+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 4,
-      "duplicates": [
-        {
-          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원...소비자 관심도 상승새 창 열림",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=20261210115533124df3c2a17b7_23",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 운영...한랭질환 예방 교육 실...새 창 열림",
-          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244303",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠서비스, 겨울철 라이더 안전 운행 지원…쉼터·방한용품 무상 ...새 창 열림",
-          "url": "https://www.inthenews.co.kr/news/article.html?no=95726",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "겨울 한파에 배달라이더 쉼터 확대 … 배민·쿠팡이츠, 안전 지원 강화새 창 열림",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050037.html",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "c28903f2c28a11e3270541b75f75b9f9",
+      "uid": "66ea18ca86598b9aea208d6d376cabe4",
       "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63701",
-      "title": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드...새 창 열림",
-      "summary": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드 더피알=홍정욱 기자｜신한은행은 10일 대구광역시와 민관협력형 공공배달앱 운영을 위한 업무협약을 맺었다고 밝혔",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000078109",
+      "title": "화순군, 매주 수요일 공공배달앱 '먹깨비 데이' 운영새 창 열림",
+      "summary": "화순군, 매주 수요일 공공배달앱 '먹깨비 데이' 운영새 창 열림 전남광주통합특별시 화순군은 지역 소상공인 지원과 공공배달앱 활성화를 위해 '먹깨비 데이' 할인 이벤트를 오는",
       "sentiment": "positive",
       "tags": [
-        "#마케팅·광고",
-        "#기업·정책"
+        "#가격·수수료",
+        "#서비스·품질",
+        "#점주·자영업"
       ],
-      "viral_score": 52.3,
+      "viral_score": 59.5,
       "status": "Rising",
       "stakeholders": [
-        "소비자"
+        "점주"
       ],
-      "published_at": "2026-12-10T12:56:18+09:00",
-      "processed_at": "2026-12-10T13:58:41.081659+09:00",
+      "published_at": "2026-11-02T01:00:00+09:00",
+      "processed_at": "2026-11-02T02:31:32.469991+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 6,
+      "duplicate_count": 2,
       "duplicates": [
         {
-          "title": "신한은행, 대구시와 공공배달앱 운영 협력…소상공인 지원 강화새 창 열림",
-          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244307",
+          "title": "신한은행 땡겨요, 대구시와 공공배달앱 운영 협력새 창 열림",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612102109415865204ead0791_12",
           "channel": "네이버뉴스"
         },
         {
-          "title": "신한은행, 대구 공공배달앱 사업 참여 나선다새 창 열림",
-          "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211228",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "신한은행 '땡겨요', 대구 진출…공공 배달앱 업무협약새 창 열림",
-          "url": "http://www.newscape.co.kr/news/articleView.html?idxno=126447",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "대구 공공배달앱 ‘땡겨요’로 바뀐다…중개수수료 2% 적용새 창 열림",
-          "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/10/2026121050187.html",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "운영사 교체 대구시 공공배달앱 기존 서비스 상당수 종료새 창 열림",
-          "url": "https://www.kmib.co.kr/article/20261210500352",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "대구시 공공배달앱 '대구로'에서 '땡겨요'로 바뀐다…2027년 1월 서비스...새 창 열림",
-          "url": "https://www.eroun.net/news/articleView.html?idxno=98515",
+          "title": "대구시-신한은행, 공공 배달앱 ‘땡겨요’ 운영 협약새 창 열림",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735887&ref=A",
           "channel": "네이버뉴스"
         }
       ]
     },
-    {
-      "uid": "e84f849ee888a4ae1df47310b3b49401",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.globalepic.co.kr/view.php?ud=2026121013160019384ee4ea3d05_29",
-      "title": "우아한형제들 배민, 롯데슈퍼 합류로 SSM 4사 모두 입점새 창 열림",
-      "summary": "우아한형제들 배민, 롯데슈퍼 합류로 SSM 4사 모두 입점새 창 열림 배달의민족(이하 배민)에서 롯데슈퍼의 식재료와 생필품을 주문하면 평균 1시간 안에 받아 볼 수 있게 됐다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 48.9,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-10T13:16:55+09:00",
-      "processed_at": "2026-12-10T13:58:09.276796+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 4,
-      "duplicates": [
-        {
-          "title": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635094",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 롯데슈퍼 상품도 1시간 내 배송…주요 SSM 4사 확보새 창 열림",
-          "url": "https://www.sedaily.com/article/20125087?ref=naver",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민에 롯데슈퍼 150여곳 입점…기업형 슈퍼마켓 4사 모두 합류새 창 열림",
-          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91229",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "롯데슈퍼도 배민으로…'동네 슈퍼' 4사 한 앱에새 창 열림",
-          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102959",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "393b521e87ed03ed0a12a32651356d6e",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294378",
-      "title": "[굿모닝! 10일 유통가 소식] 아웃백·롯데하이마트·배민·GS25·KT&G·롯데...새 창 열림",
-      "summary": "10일 유통가 소식] 아웃백·롯데하이마트·배민·GS25·KT&G·롯데 고객이 배민으로 주문하면 가까운 롯데슈퍼 매장에서 상품을 모아 포장하고 배민라이더가 평균 1시간 이내에 배달",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#점주·자영업"
-      ],
-      "viral_score": 35.5,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "라이더"
-      ],
-      "published_at": "2026-12-10T11:56:32+09:00",
-      "processed_at": "2026-12-10T13:59:26.286251+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "0f1903de839058a13dd46a9890cdb0ee",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212883",
-      "title": "배민, 동네 슈퍼 배송망 연결…롯데슈퍼 150곳서 주문받는다새 창 열림",
-      "summary": "배민, 동네 슈퍼 배송망 연결…롯데슈퍼 150곳서 주문받는다새 창 열림 지난 9월에는 롯데슈퍼가 쿠팡이츠에서 서비스를 시작하면서 주요 SSM 4사가 해당 플랫폼에서도 모두 상품을 ",
-      "sentiment": "neutral",
-      "tags": [
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 34.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-10T13:07:58+09:00",
-      "processed_at": "2026-12-10T13:58:24.415746+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "2f0424cc946278162eb466907700268a",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://view.asiae.co.kr/article/2026120917102187033",
-      "title": "\"15분 안에 주문하시면 할인해 드릴게요, 제발 한 명이라도 더\"…배달앱...새 창 열림",
-      "summary": "\"15분 안에 주문하시면 할인해 드릴게요, 제발 한 명이라도 더\"…배달앱 입점업체들이 매출 증가 효과가 큰 배달비 할인을 수수료 부담 없이 활용할 수 있게 돼서다",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#마케팅·광고"
-      ],
-      "viral_score": 34.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-10T07:31:00+09:00",
-      "processed_at": "2026-12-10T13:58:57.013470+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "118c2658ce8bdabbed7ee823d074ef29",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "http://www.kdfnews.com/news/articleView.html?idxno=192090",
-      "title": "[리테일 인사이드] 무신사·11번가·SSG닷컴·배민·쿠팡이츠...\"팬덤 캠...새 창 열림",
-      "summary": "[리테일 인사이드] 무신사·11번가·SSG닷컴·배민·쿠팡이츠 가까운 매장에서 상품을 포장하면 배민라이더가 평균 1시간 이내에 배달한다",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#점주·자영업"
-      ],
-      "viral_score": 32.6,
-      "status": "Stable",
-      "stakeholders": [
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-12-10T11:53:14+09:00",
-      "processed_at": "2026-12-10T13:59:30.419460+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "4c44deb098c66d7027fa6260ecbe839d",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.mydaily.co.kr/page/view/2026120818193889781",
-      "title": "KFC, 자사 앱 배달비 2000원 없던 일로…도입 9일 만에 철회새 창 열림",
-      "summary": "KFC, 자사 앱 배달비 2000원 없던 일로…도입 9일 만에 철회새 창 열림 최근 쿠팡이츠가 와우회원 한집배달 이용료를 1000원에서 1490원으로 올리고 주요 외식 브랜드의 이중가격제",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 26.7,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-08T18:23:07+09:00",
-      "processed_at": "2026-12-10T14:00:08.430277+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달비"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "18e90596c6a11a2f844fa3a32cefc2ac",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.etnews.com/20261209000465",
-      "title": "요기요도 동반성장 평가 합류…배달앱 4사 모두 참여새 창 열림",
-      "summary": "요기요도 동반성장 평가 합류…배달앱 4사 모두 참여새 창 열림 이로써 배달의민족·쿠팡이츠·땡겨요에 이어 국내 주요 배달앱 4사가 모두 평가에 참여하게 됐다",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#기업·정책"
-      ],
-      "viral_score": 24.4,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-09T17:14:09+09:00",
-      "processed_at": "2026-12-10T13:59:54.710112+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    }
-  ],
-  "feed": [
     {
       "uid": "8918e49395bf9160085ff65c3e383de9",
       "brand": "배달앱 일반",
@@ -422,74 +506,107 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "신한은행, 대구시와 공공배달앱 운영 협력…소상공인 지원 강화새 창 열림",
-          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244307",
+          "title": "신한은행, 대구시와 공공배달앱 협약…소상공인 상생 지원 확대새 창 열림",
+          "url": "https://www.factin.co.kr/news/articleView.html?idxno=7538",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "fa96178e50538a2a1c4c7af12d3f3024",
-      "brand": "배달의민족, 쿠팡이츠",
+      "uid": "c28903f2c28a11e3270541b75f75b9f9",
+      "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "http://www.srtimes.kr/news/articleView.html?idxno=219956",
-      "title": "롯데슈퍼, 쿠팡이츠 이어 배민 입점…퀵커머스 확대새 창 열림",
-      "summary": "롯데슈퍼, 쿠팡이츠 이어 배민 입점…퀵커머스 확대새 창 열림 주요 슈퍼마켓 대부분을 배민에서 만날 수 있게 됐다\"며 \"신선식품부터 바로 먹을 수 있는 델리까지, 필요한 ",
+      "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63701",
+      "title": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드...새 창 열림",
+      "summary": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드 더피알=홍정욱 기자｜신한은행은 10일 대구광역시와 민관협력형 공공배달앱 운영을 위한 업무협약을 맺었다고 밝혔",
       "sentiment": "positive",
       "tags": [
-        "#서비스·품질",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 54.5,
+      "viral_score": 52.3,
       "status": "Rising",
       "stakeholders": [
-        "소비자",
-        "점주"
+        "소비자"
       ],
-      "published_at": "2026-12-10T11:47:37+09:00",
-      "processed_at": "2026-12-10T14:00:51.224693+09:00",
+      "published_at": "2026-12-10T12:56:18+09:00",
+      "processed_at": "2026-12-10T13:58:41.081659+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
+        "배달앱"
       ],
-      "duplicate_count": 7,
+      "duplicate_count": 6,
       "duplicates": [
         {
-          "title": "배민에 롯데슈퍼 150곳 입점…SSM 4사 '한 앱에'새 창 열림",
-          "url": "http://www.newsprime.co.kr/news/article.html?no=758641",
+          "title": "\"수수료 와 이리 착하노!\"...부산 서구, 신한은행과 손잡고 공공배달앱...새 창 열림",
+          "url": "https://www.pennmike.com/news/articleView.html?idxno=130402",
           "channel": "네이버뉴스"
         },
         {
-          "title": "\"쿠팡이츠 이어 배민까지\" 롯데슈퍼, 150개점서 1시간장보기 배달새 창 열림",
-          "url": "https://www.catchnews.kr/news/articleView.html?idxno=131505",
+          "title": "신한은행 땡겨요, 대구광역시와 협약…배달앱 이용 부담 낮춘다새 창 열림",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154776",
           "channel": "네이버뉴스"
         },
         {
-          "title": "롯데슈퍼 배민 입점…배민, 3년 만에 SSM4사 상품 모두 취급새 창 열림",
-          "url": "https://sateconomy.co.kr/news/view/1065578131273009",
+          "title": "대구시, 다음 달부터 공공배달앱 '땡겨요' 서비스 시작새 창 열림",
+          "url": "https://news.tf.co.kr/read/national/2399750.htm",
           "channel": "네이버뉴스"
         },
         {
-          "title": "롯데슈퍼, 배민서도 퀵커머스..평균 1시간 내 배달새 창 열림",
-          "url": "http://www.breaknews.com/1258574",
+          "title": "대구 공공배달앱 새 운영사에 신한은행 '땡겨요'…내년 1월 출범새 창 열림",
+          "url": "https://www.dkilbo.com/news/articleView.html?idxno=564050",
           "channel": "네이버뉴스"
         },
         {
-          "title": "배민, 롯데슈퍼 입점···기업형 슈퍼마켓 4사 확보새 창 열림",
-          "url": "http://www.finomy.com/news/articleView.html?idxno=269481",
+          "title": "대구시, 공공배달앱 운영사 우선협상자 선정 평가과정 부실 논란새 창 열림",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=565701",
           "channel": "네이버뉴스"
         },
         {
-          "title": "롯데슈퍼, 배민 타고 '집밥 장보기' 공략새 창 열림",
-          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093504",
+          "title": "공공 배달앱 성공 모델 ‘대구로’ 어쩌다가…결국 ‘땡겨요’가 맡는...새 창 열림",
+          "url": "https://www.hani.co.kr/arti/area/yeongnam/1289106.html",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "4422b7e4d64c4e85271d79d6cc45fcf4",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635094",
+      "title": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림",
+      "summary": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림 고객이 배민으로 주문하면 가까운 롯데슈퍼 매장에서 상품을 골라 포장하고 배민라이더가 평균 1시간 이내에 배달",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#점주·자영업"
+      ],
+      "viral_score": 46.0,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-12-10T11:25:53+09:00",
+      "processed_at": "2026-12-10T13:59:38.563098+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "배민, 롯데슈퍼까지 품었다…SSM 4사 입점 완료, 장보기 플랫폼 경쟁 격...새 창 열림",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065605931770294",
           "channel": "네이버뉴스"
         },
         {
-          "title": "배민, 뷰티도 직접 사들여 판다…퀵커머스 직매입 확대새 창 열림",
-          "url": "https://www.sentv.co.kr/article/view/sentv202611050148",
+          "title": "배민 장보기·쇼핑에 롯데슈퍼 입점…주요 SSM 4사 모두 확보새 창 열림",
+          "url": "https://byline.network/?p=9004111222631530",
           "channel": "네이버뉴스"
         }
       ]
@@ -519,133 +636,85 @@
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 4,
+      "duplicate_count": 2,
       "duplicates": [
         {
-          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원…전국 140곳 쉼터 운영새 창 열림",
-          "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242716",
+          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원 확대새 창 열림",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612101959221767204ead0791_12",
           "channel": "네이버뉴스"
         },
         {
-          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원...소비자 관심도 상승새 창 열림",
-          "url": "https://www.thebigdata.co.kr/view.php?ud=20261210115533124df3c2a17b7_23",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 운영...한랭질환 예방 교육 실...새 창 열림",
-          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244303",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠서비스, 겨울철 라이더 안전 운행 지원…쉼터·방한용품 무상 ...새 창 열림",
-          "url": "https://www.inthenews.co.kr/news/article.html?no=95726",
+          "title": "쿠팡이츠, 겨울철 배달 안전망 강화…혹한기 라이더 보호 나선다새 창 열림",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599854877704",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "c28903f2c28a11e3270541b75f75b9f9",
+      "uid": "57eed3cbbc14a1f7b492bf8559d679a1",
       "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63701",
-      "title": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드...새 창 열림",
-      "summary": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드 더피알=홍정욱 기자｜신한은행은 10일 대구광역시와 민관협력형 공공배달앱 운영을 위한 업무협약을 맺었다고 밝혔",
-      "sentiment": "positive",
+      "url": "https://www.ddaily.co.kr/page/view/2026121017360671227",
+      "title": "수수료 낮추면 점주 이익 늘어날까…배달앱 상생요금제 검증 목소리새 창 열림",
+      "summary": "수수료 낮추면 점주 이익 늘어날까…배달앱 상생요금제 검증 목소리새 창 열림 ◆배달비 포함 15% 상한제…현장 비용구조 반영할 수 있나 주제발표를 맡은 조춘한 경기과학기술대 교수는 주문",
+      "sentiment": "neutral",
       "tags": [
-        "#마케팅·광고",
+        "#가격·수수료",
+        "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 52.3,
-      "status": "Rising",
+      "viral_score": 29.1,
+      "status": "Stable",
       "stakeholders": [
-        "소비자"
+        "소비자",
+        "점주"
       ],
-      "published_at": "2026-12-10T12:56:18+09:00",
-      "processed_at": "2026-12-10T13:58:41.081659+09:00",
+      "published_at": "2026-12-10T18:01:03+09:00",
+      "processed_at": "2026-12-11T06:43:41.540993+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 8,
+      "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "\"수수료 와 이리 착하노!\"...부산 서구, 신한은행과 손잡고 공공배달앱...새 창 열림",
-          "url": "https://www.pennmike.com/news/articleView.html?idxno=130402",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "신한은행, 대구 공공배달앱 사업 참여 나선다새 창 열림",
-          "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211228",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "신한은행 '땡겨요', 대구 진출…공공 배달앱 업무협약새 창 열림",
-          "url": "http://www.newscape.co.kr/news/articleView.html?idxno=126447",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "대구 공공배달앱 ‘땡겨요’로 바뀐다…중개수수료 2% 적용새 창 열림",
-          "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/10/2026121050187.html",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "운영사 교체 대구시 공공배달앱 기존 서비스 상당수 종료새 창 열림",
-          "url": "https://www.kmib.co.kr/article/20261210500352",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "대구시 공공배달앱 '대구로'에서 '땡겨요'로 바뀐다…2027년 1월 서비스...새 창 열림",
-          "url": "https://www.eroun.net/news/articleView.html?idxno=98515",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "대구시, 공공배달앱 운영사 우선협상자 선정 평가과정 부실 논란새 창 열림",
-          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=565701",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "공공 배달앱 성공 모델 ‘대구로’ 어쩌다가…결국 ‘땡겨요’가 맡는...새 창 열림",
-          "url": "https://www.hani.co.kr/arti/area/yeongnam/1289106.html",
+          "title": "“수수료 낮추려다 주문 줄어들라”…배달앱 상한제에 학계 신중론새 창 열림",
+          "url": "https://www.mydaily.co.kr/page/view/2026121017465700335",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "5679be4b042727b0d8e76e29d78e1bab",
-      "brand": "배달의민족",
+      "uid": "9af28625f212660ada6623a4217bedc5",
+      "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=143025",
-      "title": "우아한형제들 '배민영수증 프로젝트', 대한민국광고대상 온라인영상 부...새 창 열림",
-      "summary": "우아한형제들 '배민영수증 프로젝트', 대한민국광고대상 온라인영상 부 배달의민족 운영사 ㈜우아한형제들은 '배민영수증 프로젝트' 캠페인 영상 '요청하신 하루가 배달되었습니다'가 '",
-      "sentiment": "positive",
+      "url": "https://www.joongang.co.kr/article/25481018",
+      "title": "100억 쏟은 ‘대구로’ 문 닫는다…줄줄이 퇴장하는 공공배달앱새 창 열림",
+      "summary": "100억 쏟은 ‘대구로’ 문 닫는다…줄줄이 퇴장하는 공공배달앱새 창 열림 대구시 관계자는 “대구로 배달시장 점유율은 8% 수준으로, 예산을 투입해 할인쿠폰을 발급할 때만 점유율이 소",
+      "sentiment": "negative",
       "tags": [
+        "#가격·수수료",
         "#마케팅·광고",
-        "#기업·정책",
-        "#감동·긍정"
+        "#기업·정책"
       ],
-      "viral_score": 49.7,
-      "status": "Stable",
+      "viral_score": 70.7,
+      "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-07T10:32:31+09:00",
-      "processed_at": "2026-12-07T10:43:34.326610+09:00",
+      "published_at": "2026-11-23T11:25:32+09:00",
+      "processed_at": "2026-11-23T13:40:49.353922+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달의민족"
+        "배달앱"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "우아한형제들 배민, 롯데슈퍼 합류로 SSM 4사 모두 입점새 창 열림",
-          "url": "https://www.globalepic.co.kr/view.php?ud=2026121013160019384ee4ea3d05_29",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "고객 일상 담은 '배민영수증' 프로젝트···대한민국광고대상 금상새 창 열림",
-          "url": "https://www.ziksir.com/news/articleView.html?idxno=155964",
+          "title": "대구 공공배달앱 새판…신한은행 ‘땡겨요’ 내년 출범새 창 열림",
+          "url": "https://www.ksmnews.co.kr/news/view.php?idx=633099",
           "channel": "네이버뉴스"
         }
       ]
@@ -676,40 +745,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "bc4b839258cb0488efbb819716355e01",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=293192",
-      "title": "[굿모닝! 6일 유통가 소식] 롯데하이마트·홈앤쇼핑·배민·LG생활건강·...새 창 열림",
-      "summary": "6일 유통가 소식] 롯데하이마트·홈앤쇼핑·배민·LG생활건강· 롯데하이마트는 블랙프라이데이 시즌을 맞아 연중 최대 규모의 가전 쇼핑행사인 '하이마트 블프'를 한다",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 59.5,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-06T11:32:13+09:00",
-      "processed_at": "2026-11-06T13:06:08.102507+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "[굿모닝! 10일 유통가 소식] 아웃백·롯데하이마트·배민·GS25·KT&G·롯데...새 창 열림",
-          "url": "https://www.goodkyung.com/news/articleView.html?idxno=294378",
-          "channel": "네이버뉴스"
-        }
-      ]
     },
     {
       "uid": "118c2658ce8bdabbed7ee823d074ef29",
@@ -748,106 +783,26 @@
       ]
     },
     {
-      "uid": "4422b7e4d64c4e85271d79d6cc45fcf4",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635094",
-      "title": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림",
-      "summary": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림 고객이 배민으로 주문하면 가까운 롯데슈퍼 매장에서 상품을 골라 포장하고 배민라이더가 평균 1시간 이내에 배달",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#점주·자영업"
-      ],
-      "viral_score": 46.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-12-10T11:25:53+09:00",
-      "processed_at": "2026-12-10T13:59:38.563098+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 3,
-      "duplicates": [
-        {
-          "title": "배민, 롯데슈퍼 상품도 1시간 내 배송…주요 SSM 4사 확보새 창 열림",
-          "url": "https://www.sedaily.com/article/20125087?ref=naver",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민에 롯데슈퍼 150여곳 입점…기업형 슈퍼마켓 4사 모두 합류새 창 열림",
-          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91229",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "롯데슈퍼도 배민으로…'동네 슈퍼' 4사 한 앱에새 창 열림",
-          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102959",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "4a0a3a552a4165ccdd550036d0c81f94",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634462",
-      "title": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원새 창 열림",
-      "summary": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원새 창 열림 지원 대상은 서울에서 활동하는 배민커넥트 라이더 중 안전교육을 이수했거나 안전캠페인에 참여한 2000명이다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 46.7,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-12-08T16:52:07+09:00",
-      "processed_at": "2026-12-08T21:42:52.538568+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "겨울 한파에 배달라이더 쉼터 확대 … 배민·쿠팡이츠, 안전 지원 강화새 창 열림",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050037.html",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "2f0424cc946278162eb466907700268a",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
       "url": "https://view.asiae.co.kr/article/2026120917102187033",
       "title": "\"15분 안에 주문하시면 할인해 드릴게요, 제발 한 명이라도 더\"…배달앱...새 창 열림",
       "summary": "\"15분 안에 주문하시면 할인해 드릴게요, 제발 한 명이라도 더\"…배달앱 입점업체들이 매출 증가 효과가 큰 배달비 할인을 수수료 부담 없이 활용할 수 있게 돼서다",
-      "sentiment": "neutral",
+      "sentiment": "positive",
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 34.0,
+      "viral_score": 33.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-10T07:31:00+09:00",
-      "processed_at": "2026-12-10T13:58:57.013470+09:00",
+      "processed_at": "2026-12-11T06:43:11.390592+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -978,18 +933,18 @@
       "summary": "공공배달앱에 1240억원 쏟는 정부…배민·쿠팡이츠 '아성' 넘어 경쟁력 하지만 주요 공공배달앱과 민간 배달앱 간 이용자 규모 격차가 여전히 큰 데다 배민과 쿠팡이츠가 입점업체의 수",
       "sentiment": "neutral",
       "tags": [
-        "#소비자반응",
+        "#서비스·품질",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 24.2,
+      "viral_score": 18.4,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-09T16:50:18+09:00",
-      "processed_at": "2026-12-10T13:59:02.355333+09:00",
+      "processed_at": "2026-12-11T06:43:14.217146+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1198,25 +1153,25 @@
       "duplicates": []
     },
     {
-      "uid": "5328bf5d51c11103c2f0598db9dd976b",
-      "brand": "배달앱 일반",
+      "uid": "4c44deb098c66d7027fa6260ecbe839d",
+      "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://view.asiae.co.kr/article/2026111909223845586",
-      "title": "'배달비 0원' 사라진다…최소 주문금액 맞춰도 '2000원' 받는다는 KFC새 창 열림",
-      "summary": "'배달비 0원' 사라진다…최소 주문금액 맞춰도 '2000원' 받는다는 KFC새 창 열림 고객에게도 배달비 2000원을 부과한다고 밝혔다",
+      "url": "https://www.mydaily.co.kr/page/view/2026120818193889781",
+      "title": "KFC, 자사 앱 배달비 2000원 없던 일로…도입 9일 만에 철회새 창 열림",
+      "summary": "KFC, 자사 앱 배달비 2000원 없던 일로…도입 9일 만에 철회새 창 열림 최근 쿠팡이츠가 와우회원 한집배달 이용료를 1000원에서 1490원으로 올리고 주요 외식 브랜드의 이중가격제",
       "sentiment": "negative",
       "tags": [
-        "#가격·수수료",
         "#서비스·품질",
+        "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 62.8,
+      "viral_score": 63.5,
       "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-11-19T10:01:04+09:00",
-      "processed_at": "2026-11-20T00:03:48.966767+09:00",
+      "published_at": "2026-12-08T18:23:07+09:00",
+      "processed_at": "2026-12-08T21:42:04.601782+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1225,42 +1180,8 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "KFC, 자사 앱 배달비 2000원 없던 일로…도입 9일 만에 철회새 창 열림",
-          "url": "https://www.mydaily.co.kr/page/view/2026120818193889781",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "66ea18ca86598b9aea208d6d376cabe4",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000078109",
-      "title": "화순군, 매주 수요일 공공배달앱 '먹깨비 데이' 운영새 창 열림",
-      "summary": "화순군, 매주 수요일 공공배달앱 '먹깨비 데이' 운영새 창 열림 전남광주통합특별시 화순군은 지역 소상공인 지원과 공공배달앱 활성화를 위해 '먹깨비 데이' 할인 이벤트를 오는",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#점주·자영업"
-      ],
-      "viral_score": 59.5,
-      "status": "Rising",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-11-02T01:00:00+09:00",
-      "processed_at": "2026-11-02T02:31:32.469991+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "하나카드, 공공배달앱 '먹깨비' 제휴카드 출시…배달 결제 20% 적립새 창 열림",
-          "url": "https://www.cnbizm.com/news/articleView.html?idxno=324144",
+          "title": "'배달비 0원' 사라진다…최소 주문금액 맞춰도 '2000원' 받는다는 KFC새 창 열림",
+          "url": "https://view.asiae.co.kr/article/2026111909223845586",
           "channel": "네이버뉴스"
         }
       ]
@@ -1300,6 +1221,34 @@
       ]
     },
     {
+      "uid": "4a0a3a552a4165ccdd550036d0c81f94",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634462",
+      "title": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원새 창 열림",
+      "summary": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원새 창 열림 지원 대상은 서울에서 활동하는 배민커넥트 라이더 중 안전교육을 이수했거나 안전캠페인에 참여한 2000명이다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 46.7,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-08T16:52:07+09:00",
+      "processed_at": "2026-12-08T21:42:52.538568+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "2d1c2a0f9c5f35a160a11dcf2f147a12",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
@@ -1312,13 +1261,13 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 19.7,
+      "viral_score": 17.5,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-08T16:51:46+09:00",
-      "processed_at": "2026-12-10T13:58:49.226154+09:00",
+      "processed_at": "2026-12-11T06:43:03.569957+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1326,41 +1275,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "bc1993de4a999f625f27bfc281390be0",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371446",
-      "title": "전북은행, 쏙뱅크에 배달앱 '땡겨요' 연계…외국인 플랫폼도 확대새 창 열림",
-      "summary": "전북은행, 쏙뱅크에 배달앱 '땡겨요' 연계…외국인 플랫폼도 확대새 창 열림 땡겨요는 가맹점 수수료 부담을 낮추고 소비자 혜택을 제공하는 상생형 공공배달앱이다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 53.0,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-07T16:40:23+09:00",
-      "processed_at": "2026-12-07T19:51:09.461460+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "전북은행 '쏙뱅크'서 음식 주문…상생배달앱 '땡겨요' 연계새 창 열림",
-          "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451835",
-          "channel": "네이버뉴스"
-        }
-      ]
     },
     {
       "uid": "15fe865de2bf3d63b6747455728f0d00",
@@ -1375,13 +1289,13 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 19.2,
+      "viral_score": 16.6,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-08T13:02:09+09:00",
-      "processed_at": "2026-12-10T13:59:10.469129+09:00",
+      "processed_at": "2026-12-11T06:43:19.708774+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1586,6 +1500,35 @@
       "duplicates": []
     },
     {
+      "uid": "bc1993de4a999f625f27bfc281390be0",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371446",
+      "title": "전북은행, 쏙뱅크에 배달앱 '땡겨요' 연계…외국인 플랫폼도 확대새 창 열림",
+      "summary": "전북은행, 쏙뱅크에 배달앱 '땡겨요' 연계…외국인 플랫폼도 확대새 창 열림 땡겨요는 가맹점 수수료 부담을 낮추고 소비자 혜택을 제공하는 상생형 공공배달앱이다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 53.0,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-07T16:40:23+09:00",
+      "processed_at": "2026-12-07T19:51:09.461460+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "97b57184e8b539a51beec907304201bc",
       "brand": "배달앱 일반",
       "channel": "네이버뉴스",
@@ -1615,6 +1558,40 @@
         {
           "title": "\"사장님들 위한 배달플랫폼\"…수수료 비판 속 배달앱의 속사정새 창 열림",
           "url": "https://www.mt.co.kr/tech/2026/11/22/2026111815474540985",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "5679be4b042727b0d8e76e29d78e1bab",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=143025",
+      "title": "우아한형제들 '배민영수증 프로젝트', 대한민국광고대상 온라인영상 부...새 창 열림",
+      "summary": "우아한형제들 '배민영수증 프로젝트', 대한민국광고대상 온라인영상 부 배달의민족 운영사 ㈜우아한형제들은 '배민영수증 프로젝트' 캠페인 영상 '요청하신 하루가 배달되었습니다'가 '",
+      "sentiment": "positive",
+      "tags": [
+        "#마케팅·광고",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 49.7,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-07T10:32:31+09:00",
+      "processed_at": "2026-12-07T10:43:34.326610+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "고객 일상 담은 '배민영수증' 프로젝트···대한민국광고대상 금상새 창 열림",
+          "url": "https://www.ziksir.com/news/articleView.html?idxno=155964",
           "channel": "네이버뉴스"
         }
       ]
@@ -1656,17 +1633,17 @@
       "summary": "배민 고객 요청사항 한 줄로 광고대상 금상새 창 열림 AI로 만든 광고가 늘어나며 진정성을 둘러싼 논란도 함께 불거졌기 때문이다",
       "sentiment": "neutral",
       "tags": [
-        "#서비스·품질",
         "#소비자반응",
-        "#마케팅·광고"
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 16.5,
+      "viral_score": 16.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-07T08:40:20+09:00",
-      "processed_at": "2026-12-10T13:58:53.025531+09:00",
+      "processed_at": "2026-12-11T06:43:06.041345+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1733,46 +1710,6 @@
       "duplicates": []
     },
     {
-      "uid": "4986c0d69ad9e4078bf74e06fb7cb0f6",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.techm.kr/news/articleView.html?idxno=158111",
-      "title": "무료배달 혜택은 그대로, 도착 시간 약속도...쿠팡이츠, 도착보장 프로...새 창 열림",
-      "summary": "무료배달 혜택은 그대로, 도착 시간 약속도 쿠팡이츠, 도착보장 프로",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 54.9,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-06T16:48:53+09:00",
-      "processed_at": "2026-12-06T18:46:52.014594+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠",
-        "무료배달"
-      ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "\"1분만 늦어도 최대 6,490원 보상\"…쿠팡이츠 '도착보장' 전국 상륙새 창 열림",
-          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96693",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "무료배달 넘어 정시배달…배달앱, 시간 약속 경쟁새 창 열림",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2123537",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "e38c6c02373970823ac956d81d574882",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
@@ -1801,39 +1738,62 @@
       "duplicates": []
     },
     {
-      "uid": "8a139ffec1788d42574e2658d2498550",
+      "uid": "911a07b8e49f62fe5dd5242202a19b1f",
       "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.hankyung.com/article/202612049790i",
-      "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림",
-      "summary": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림 기본 혜택인 묶음배달 무료는 유지하지만, 수도권 이용자를 중심으로 추가 요금을 내고 이용하는 한집배달(단건배",
+      "channel": "클리앙",
+      "url": "https://www.clien.net/service/board/news/19303281",
+      "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나",
+      "summary": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나 한집배달 이용료 1490원까지 배달 지연 보상제도 강화 쿠팡이츠가 유료회원 대상 무료배달 서비스를 시작한 지",
       "sentiment": "negative",
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 23.5,
+      "viral_score": 21.6,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-04T16:27:06+09:00",
-      "processed_at": "2026-12-10T14:01:04.707052+09:00",
+      "published_at": "2026-12-06T17:35:55+09:00",
+      "processed_at": "2026-12-11T06:42:50.258593+09:00",
       "views": 0,
-      "comments": 0,
+      "comments": 1,
       "matched_keywords": [
         "쿠팡이츠",
         "배달비"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나",
-          "url": "https://www.clien.net/service/board/news/19303281",
-          "channel": "클리앙"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "4986c0d69ad9e4078bf74e06fb7cb0f6",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158111",
+      "title": "무료배달 혜택은 그대로, 도착 시간 약속도...쿠팡이츠, 도착보장 프로...새 창 열림",
+      "summary": "무료배달 혜택은 그대로, 도착 시간 약속도 쿠팡이츠, 도착보장 프로",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 54.9,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-06T16:48:53+09:00",
+      "processed_at": "2026-12-06T18:46:52.014594+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠",
+        "무료배달"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "dcbe672d39a5ec77ffce0f46b76e9c18",
@@ -1988,36 +1948,42 @@
       "duplicates": []
     },
     {
-      "uid": "18b2633bc6b1bc1ad1c0d3690c557878",
+      "uid": "a01e711932fc2d7c091dbde2d64433b4",
       "brand": "쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.newsis.com/view/NISX20261204_0003896783",
-      "title": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림",
-      "summary": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림 쿠팡이츠가 한집배달비 할인 프로모션을 종료하고 지역별 배달 환경에 따라 요금을 달리 책정하는 탄력형 배달비를",
+      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261951",
+      "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림",
+      "summary": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림 여성경제신문 서은정 기자 sej@seoulmedia",
       "sentiment": "negative",
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
-        "#소비자반응"
+        "#라이더"
       ],
-      "viral_score": 48.4,
-      "status": "Stable",
+      "viral_score": 51.9,
+      "status": "Rising",
       "stakeholders": [
-        "소비자"
+        "소비자",
+        "라이더"
       ],
-      "published_at": "2026-12-04T20:29:36+09:00",
-      "processed_at": "2026-12-05T09:30:09.039221+09:00",
+      "published_at": "2026-12-05T12:09:57+09:00",
+      "processed_at": "2026-12-05T19:06:36.813996+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "쿠팡이츠",
         "배달비"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 3,
       "duplicates": [
         {
-          "title": "사는 곳 따라 다른 배달비···쿠팡이츠, 한집배달 최대 49% 인상새 창 열림",
-          "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261951",
+          "title": "쿠팡이츠, 한집배달비 탄력요금제…지역 따라 최대 1490원 적용새 창 열림",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896783",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'출혈경쟁' 막 내리나새 창 열림",
+          "url": "https://www.hankyung.com/article/202612049790i",
           "channel": "네이버뉴스"
         },
         {
@@ -2109,16 +2075,11 @@
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
         {
           "title": "쿠팡·쿠팡이츠, 청주 육거리시장·서원대와 협력…전통시장 디지털 전...새 창 열림",
           "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133668",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡·쿠팡이츠, 전통시장 소상공인 이끌고 일본서 K-푸드 행사 성료새 창 열림",
-          "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117235",
           "channel": "네이버뉴스"
         }
       ]
@@ -2212,14 +2173,8 @@
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "우리銀, 쿠팡이츠와 협약 체결 外새 창 열림",
-          "url": "https://www.rcast.co.kr/news/articleView.html?idxno=32183",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "6ff08403bacf25671c45fc73f6f70fe9",
@@ -2308,43 +2263,6 @@
         {
           "title": "배달의민족, 라이더 축제 'B:SAFE' 개막새 창 열림",
           "url": "https://www.slist.kr/news/articleView.html?idxno=787123",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "68a0853ba3e14609ea1657cb48b49fe8",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.ngetnews.com/news/articleView.html?idxno=555764",
-      "title": "배민·쿠팡이츠 '가격 족쇄'에 제동…땡겨요, 배달앱 판 흔들까 [이슈 더...새 창 열림",
-      "summary": "배민·쿠팡이츠 '가격 족쇄'에 제동…땡겨요, 배달앱 판 흔들까 [이슈 더 쉽게 말해 음식점이 수수료가 저렴한 배달앱에서 음식을 더 싸게 팔고 싶어도 배민과 쿠팡이츠의 눈치를 봐야 하",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 66.2,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-11T09:54:54+09:00",
-      "processed_at": "2026-11-11T17:41:12.900595+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠",
-        "배달앱"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "[기획] 김혜정號 요기요, '배민·쿠팡이츠' 사이 재기 노리나새 창 열림",
-          "url": "https://www.tleaves.co.kr/news/articleView.html?idxno=10244",
           "channel": "네이버뉴스"
         }
       ]
@@ -4911,34 +4829,6 @@
       "duplicates": []
     },
     {
-      "uid": "9af28625f212660ada6623a4217bedc5",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.joongang.co.kr/article/25481018",
-      "title": "100억 쏟은 ‘대구로’ 문 닫는다…줄줄이 퇴장하는 공공배달앱새 창 열림",
-      "summary": "100억 쏟은 ‘대구로’ 문 닫는다…줄줄이 퇴장하는 공공배달앱새 창 열림 대구시 관계자는 “대구로 배달시장 점유율은 8% 수준으로, 예산을 투입해 할인쿠폰을 발급할 때만 점유율이 소",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 70.7,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-23T11:25:32+09:00",
-      "processed_at": "2026-11-23T13:40:49.353922+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "ffb2f9a2f5996aa25967a11c4ed761dd",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -5640,34 +5530,6 @@
       ],
       "published_at": "2026-11-20T10:55:12+09:00",
       "processed_at": "2026-11-20T23:42:48.944681+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "b4b7358738cf23d4fe966e175cbd86d3",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323627",
-      "title": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림",
-      "summary": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림 올겨울에는 눈과 한파에 대비할 수 있도록 배달의민족 라이더 전용 브랜드인 배민라이더웨어 제품을 지원한다",
-      "sentiment": "positive",
-      "tags": [
-        "#라이더",
-        "#기업·정책",
-        "#감동·긍정"
-      ],
-      "viral_score": 48.7,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-11-20T10:26:50+09:00",
-      "processed_at": "2026-11-20T13:52:24.524502+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -7718,6 +7580,37 @@
       "duplicates": []
     },
     {
+      "uid": "68a0853ba3e14609ea1657cb48b49fe8",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.ngetnews.com/news/articleView.html?idxno=555764",
+      "title": "배민·쿠팡이츠 '가격 족쇄'에 제동…땡겨요, 배달앱 판 흔들까 [이슈 더...새 창 열림",
+      "summary": "배민·쿠팡이츠 '가격 족쇄'에 제동…땡겨요, 배달앱 판 흔들까 [이슈 더 쉽게 말해 음식점이 수수료가 저렴한 배달앱에서 음식을 더 싸게 팔고 싶어도 배민과 쿠팡이츠의 눈치를 봐야 하",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 66.2,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-11-11T09:54:54+09:00",
+      "processed_at": "2026-11-11T17:41:12.900595+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠",
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "534c892c7e6dcdfc02f38ac323d53500",
       "brand": "배달의민족",
       "channel": "다음뉴스",
@@ -9146,125 +9039,31 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "ee17b246668e5663b98364d2a3eed6fe",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261109163707838",
-      "title": "배민·쿠팡이츠 ‘최혜대우’ 요구로 배달 음식값 오르고 최소주문금액도 올랐다",
-      "summary": "배민·쿠팡이츠 ‘최혜대우’ 요구로 배달 음식값 오르고 최소주문금액도 올랐다 자영업자들이 배달앱의 요구를 거부하기 어려웠던 건 매출 급감 우려 때문이다",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#점주·자영업",
-        "#기업·정책"
-      ],
-      "viral_score": 72.3,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-09T16:37:00+09:00",
-      "processed_at": "2026-11-09T18:06:47.346735+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
         {
-          "uid": "e84f849ee888a4ae1df47310b3b49401",
+          "uid": "a0a0fb18027f898a8a80ab2e3b3159a2",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.globalepic.co.kr/view.php?ud=2026121013160019384ee4ea3d05_29",
-          "title": "우아한형제들 배민, 롯데슈퍼 합류로 SSM 4사 모두 입점새 창 열림",
-          "summary": "우아한형제들 배민, 롯데슈퍼 합류로 SSM 4사 모두 입점새 창 열림 배달의민족(이하 배민)에서 롯데슈퍼의 식재료와 생필품을 주문하면 평균 1시간 안에 받아 볼 수 있게 됐다",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612102245488769204ead0791_12",
+          "title": "배달의민족, 라이더 시민점검단 도로 위험요인 9653건 제보새 창 열림",
+          "summary": "배달의민족, 라이더 시민점검단 도로 위험요인 9653건 제보새 창 열림 광주에서는 이탈한 배수구 덮개가 복구됐다",
           "sentiment": "positive",
           "tags": [
             "#서비스·품질",
-            "#마케팅·광고",
+            "#라이더",
             "#기업·정책"
           ],
-          "viral_score": 48.9,
+          "viral_score": 38.7,
           "status": "Stable",
           "stakeholders": [
-            "소비자",
-            "점주"
+            "라이더"
           ],
-          "published_at": "2026-12-10T13:16:55+09:00",
-          "processed_at": "2026-12-10T13:58:09.276796+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 7,
-          "duplicates": [
-            {
-              "title": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림",
-              "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635094",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민에 롯데슈퍼 150곳 입점…SSM 4사 '한 앱에'새 창 열림",
-              "url": "http://www.newsprime.co.kr/news/article.html?no=758641",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민, 롯데슈퍼 상품도 1시간 내 배송…주요 SSM 4사 확보새 창 열림",
-              "url": "https://www.sedaily.com/article/20125087?ref=naver",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "롯데슈퍼 배민 입점…배민, 3년 만에 SSM4사 상품 모두 취급새 창 열림",
-              "url": "https://sateconomy.co.kr/news/view/1065578131273009",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민에 롯데슈퍼 150여곳 입점…기업형 슈퍼마켓 4사 모두 합류새 창 열림",
-              "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91229",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민, 롯데슈퍼 입점···기업형 슈퍼마켓 4사 확보새 창 열림",
-              "url": "http://www.finomy.com/news/articleView.html?idxno=269481",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "롯데슈퍼도 배민으로…'동네 슈퍼' 4사 한 앱에새 창 열림",
-              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102959",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
-        {
-          "uid": "0f1903de839058a13dd46a9890cdb0ee",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212883",
-          "title": "배민, 동네 슈퍼 배송망 연결…롯데슈퍼 150곳서 주문받는다새 창 열림",
-          "summary": "배민, 동네 슈퍼 배송망 연결…롯데슈퍼 150곳서 주문받는다새 창 열림 지난 9월에는 롯데슈퍼가 쿠팡이츠에서 서비스를 시작하면서 주요 SSM 4사가 해당 플랫폼에서도 모두 상품을 ",
-          "sentiment": "neutral",
-          "tags": [
-            "#점주·자영업",
-            "#마케팅·광고"
-          ],
-          "viral_score": 34.0,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-10T13:07:58+09:00",
-          "processed_at": "2026-12-10T13:58:24.415746+09:00",
+          "published_at": "2026-12-10T22:46:11+09:00",
+          "processed_at": "2026-12-11T06:42:38.953361+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9273,191 +9072,137 @@
           "duplicate_count": 1,
           "duplicates": [
             {
-              "title": "롯데슈퍼, 배민 타고 '집밥 장보기' 공략새 창 열림",
-              "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093504",
+              "title": "배달의민족 '라이더 도로안전 시민점검단' 표창...11월 '도로' 관심도↑새 창 열림",
+              "url": "https://www.thebigdata.co.kr/view.php?ud=2026121016225296d0a8833aad_23",
               "channel": "네이버뉴스"
             }
           ]
         },
         {
-          "uid": "393b521e87ed03ed0a12a32651356d6e",
+          "uid": "1ba10e948fd5c7ff269d112523b2f07b",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.goodkyung.com/news/articleView.html?idxno=294378",
-          "title": "[굿모닝! 10일 유통가 소식] 아웃백·롯데하이마트·배민·GS25·KT&G·롯데...새 창 열림",
-          "summary": "10일 유통가 소식] 아웃백·롯데하이마트·배민·GS25·KT&G·롯데 고객이 배민으로 주문하면 가까운 롯데슈퍼 매장에서 상품을 모아 포장하고 배민라이더가 평균 1시간 이내에 배달",
-          "sentiment": "neutral",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065605931770294",
+          "title": "배민, 롯데슈퍼까지 품었다…SSM 4사 입점 완료, 장보기 플랫폼 경쟁 격...새 창 열림",
+          "summary": "배민, 롯데슈퍼까지 품었다…SSM 4사 입점 완료, 장보기 플랫폼 경쟁 격 ▲ [사진=우아한형제들] 고객이 배민 앱에서 상품을 주문하면 인근 롯데슈퍼 매장에서 상품을 준비하고 배민라이",
+          "sentiment": "positive",
           "tags": [
             "#서비스·품질",
             "#라이더",
             "#점주·자영업"
           ],
-          "viral_score": 35.5,
+          "viral_score": 34.2,
           "status": "Stable",
           "stakeholders": [
             "소비자",
+            "점주",
             "라이더"
           ],
-          "published_at": "2026-12-10T11:56:32+09:00",
-          "processed_at": "2026-12-10T13:59:26.286251+09:00",
+          "published_at": "2026-12-10T18:38:45+09:00",
+          "processed_at": "2026-12-11T06:43:30.474092+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달의민족"
           ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "244c0f9d22178a0a6014ad7c2da54f1c",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "http://www.breaknews.com/1258574",
-          "title": "롯데슈퍼, 배민서도 퀵커머스..평균 1시간 내 배달새 창 열림",
-          "summary": "롯데슈퍼, 배민서도 퀵커머스 평균 1시간 내 배달새 창 열림",
-          "sentiment": "neutral",
-          "tags": [
-            "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 32.5,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-10T11:41:00+09:00",
-          "processed_at": "2026-12-10T13:58:05.216076+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        }
-      ],
-      "total": 4,
-      "avg_score": 37.7,
-      "ratio": {
-        "negative": 0,
-        "positive": 25,
-        "neutral": 75
-      },
-      "mentions": 22
-    },
-    "coupang": {
-      "issues": [
-        {
-          "uid": "9e989120cfe4ded9735553dcdc1f66b8",
-          "brand": "쿠팡이츠",
-          "channel": "네이버뉴스",
-          "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242716",
-          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원…전국 140곳 쉼터 운영새 창 열림",
-          "summary": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원…전국 140곳 쉼터 운영새 창 열림 쿠팡이츠서비스(CES)가 겨울철 한파와 대설에 따른 배달파트너의 안전사고를 예방하기 위해 전국 단위 안전 지",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#라이더",
-            "#기업·정책"
-          ],
-          "viral_score": 53.0,
-          "status": "Rising",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-10T13:22:00+09:00",
-          "processed_at": "2026-12-10T13:58:20.839571+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "쿠팡이츠"
-          ],
-          "duplicate_count": 3,
+          "duplicate_count": 2,
           "duplicates": [
             {
-              "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원...소비자 관심도 상승새 창 열림",
-              "url": "https://www.thebigdata.co.kr/view.php?ud=20261210115533124df3c2a17b7_23",
+              "title": "배민 퀵커머스에 롯데슈퍼 입점… 국내 SSM 4사 모두 한 앱에새 창 열림",
+              "url": "https://www.tournews21.com/news/articleView.html?idxno=150212",
               "channel": "네이버뉴스"
             },
             {
-              "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 운영...한랭질환 예방 교육 실...새 창 열림",
-              "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244303",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠서비스, 겨울철 라이더 안전 운행 지원…쉼터·방한용품 무상 ...새 창 열림",
-              "url": "https://www.inthenews.co.kr/news/article.html?no=95726",
+              "title": "배민 장보기·쇼핑에 롯데슈퍼 입점…주요 SSM 4사 모두 확보새 창 열림",
+              "url": "https://byline.network/?p=9004111222631530",
               "channel": "네이버뉴스"
             }
           ]
         },
         {
-          "uid": "4c44deb098c66d7027fa6260ecbe839d",
-          "brand": "쿠팡이츠",
+          "uid": "e7007f015c85739b7c388aca363990c8",
+          "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.mydaily.co.kr/page/view/2026120818193889781",
-          "title": "KFC, 자사 앱 배달비 2000원 없던 일로…도입 9일 만에 철회새 창 열림",
-          "summary": "KFC, 자사 앱 배달비 2000원 없던 일로…도입 9일 만에 철회새 창 열림 최근 쿠팡이츠가 와우회원 한집배달 이용료를 1000원에서 1490원으로 올리고 주요 외식 브랜드의 이중가격제",
-          "sentiment": "negative",
-          "tags": [
-            "#가격·수수료",
-            "#소비자반응",
-            "#마케팅·광고"
-          ],
-          "viral_score": 26.7,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-08T18:23:07+09:00",
-          "processed_at": "2026-12-10T14:00:08.430277+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달비"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "53587ddeb37c634aa437dcb9d6b5a4ca",
-          "brand": "쿠팡이츠",
-          "channel": "네이버뉴스",
-          "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312532",
-          "title": "옆동네 맛집 배달한다는데… 쿠팡이츠 '실험' 괜찮을까새 창 열림",
-          "summary": "옆동네 맛집 배달한다는데… 쿠팡이츠 '실험' 괜찮을까새 창 열림 배달앱 업계 1위인 '배달의민족'은 그해 9월 매 주문 무료로 배달하는 유료 멤버십(배민클럽)을 론칭했다",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216037",
+          "title": "롯데슈퍼, 배민 퀵커머스 입점…근거리 점포망으로 온라인 장보기 공략새 창 열림",
+          "summary": "롯데슈퍼, 배민 퀵커머스 입점…근거리 점포망으로 온라인 장보기 공략새 창 열림 다만 퀵커머스의 수익성을 확보하려면 배송비와 플랫폼 수수료, 점포 내 상품 선별·포장 인건비 등을 고려해야 ",
           "sentiment": "neutral",
           "tags": [
             "#가격·수수료",
-            "#점주·자영업",
-            "#기업·정책"
+            "#서비스·품질",
+            "#점주·자영업"
           ],
-          "viral_score": 16.9,
+          "viral_score": 29.7,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
-          "published_at": "2026-12-08T17:07:26+09:00",
-          "processed_at": "2026-12-10T13:59:06.574944+09:00",
+          "published_at": "2026-12-10T14:33:12+09:00",
+          "processed_at": "2026-12-11T06:43:08.671089+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
-            "쿠팡이츠"
+            "배달의민족"
           ],
           "duplicate_count": 0,
           "duplicates": []
         }
       ],
       "total": 3,
-      "avg_score": 32.2,
+      "avg_score": 34.2,
       "ratio": {
-        "negative": 33,
-        "positive": 33,
+        "negative": 0,
+        "positive": 67,
         "neutral": 33
       },
-      "mentions": 17
+      "mentions": 9
+    },
+    "coupang": {
+      "issues": [
+        {
+          "uid": "81fe90a27f430067dd11ddef1cba9c88",
+          "brand": "쿠팡이츠",
+          "channel": "네이버뉴스",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612101959221767204ead0791_12",
+          "title": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원 확대새 창 열림",
+          "summary": "쿠팡이츠서비스, 배달파트너 겨울철 안전 지원 확대새 창 열림 쿠팡이츠서비스가 겨울철 배달파트너의 안전사고 예방을 위해 전국 단위 휴게 공간과 방한용품 지원, 이륜차 점검",
+          "sentiment": "positive",
+          "tags": [
+            "#서비스·품질",
+            "#라이더",
+            "#기업·정책"
+          ],
+          "viral_score": 39.6,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-12-10T19:59:49+09:00",
+          "processed_at": "2026-12-11T06:42:47.209989+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "쿠팡이츠"
+          ],
+          "duplicate_count": 1,
+          "duplicates": [
+            {
+              "title": "쿠팡이츠, 겨울철 배달 안전망 강화…혹한기 라이더 보호 나선다새 창 열림",
+              "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599854877704",
+              "channel": "네이버뉴스"
+            }
+          ]
+        }
+      ],
+      "total": 1,
+      "avg_score": 39.6,
+      "ratio": {
+        "negative": 0,
+        "positive": 100,
+        "neutral": 0
+      },
+      "mentions": 6
     }
   }
 }
