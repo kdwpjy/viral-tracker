@@ -1,26 +1,27 @@
 {
-  "updated_at": "2026-12-12T13:53:04.530073+09:00",
+  "updated_at": "2026-12-13T06:23:59.360034+09:00",
   "hot": [
     {
-      "uid": "a47747d6be04362185039754d0f52f61",
-      "brand": "배달의민족, 쿠팡이츠",
+      "uid": "a5ea4b9c5a133c9a0cc16a68cf9b4b4f",
+      "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.joongang.co.kr/article/25486934",
-      "title": "연예인 광고 안 부럽다…이삭토스트 배달앱 멈춘 4년차 알바생새 창 열림",
-      "summary": "연예인 광고 안 부럽다…이삭토스트 배달앱 멈춘 4년차 알바생새 창 열림 11일 외식업계에 따르면 이삭토스트는 배달의민족·쿠팡이츠 등 주요 배달 앱에서 주문을 일시 중단했다",
-      "sentiment": "negative",
+      "url": "https://www.yna.co.kr/view/AKR20261212026100030?input=1195m",
+      "title": "배달앱 수수료 규제법 연내 입법 무산…'15% 상한제' 이해 충돌새 창 열림",
+      "summary": "배달앱 수수료 규제법 연내 입법 무산…'15% 상한제' 이해 충돌새 창 열림 여야, 규제 실효성·부작용 놓고 이견…내년 임시국회도 불투명 \"규제 신중해야\" 신중론도 부상 배달앱 수수료 ",
+      "sentiment": "neutral",
       "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#소비자반응"
+        "#가격·수수료",
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 55.7,
-      "status": "Rising",
+      "viral_score": 37.4,
+      "status": "Stable",
       "stakeholders": [
-        "소비자"
+        "소비자",
+        "점주"
       ],
-      "published_at": "2026-12-12T06:00:01+09:00",
-      "processed_at": "2026-12-12T13:52:18.605776+09:00",
+      "published_at": "2026-12-13T06:00:00+09:00",
+      "processed_at": "2026-12-13T06:23:00.903779+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -28,6 +29,50 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
+    },
+    {
+      "uid": "b0529508b841460bf4693a6708183f3c",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154919",
+      "title": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안...새 창 열림",
+      "summary": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안 지난 2021년부터 시작된 '사계절 안전지원 캠페인'으로 지금까지 7만여 개의 계절별 배달용품을 지원해왔으며",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 35.5,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-12T19:31:00+09:00",
+      "processed_at": "2026-12-13T06:22:18.871160+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 3,
+      "duplicates": [
+        {
+          "title": "배민, 혹한기 라이더 찾아 '온기충전 커피트럭'…따뜻한 음료·방한용품...새 창 열림",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635473",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배달의민족, 혹한기 라이더 지원 '온기충전 커피트럭' 운영새 창 열림",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=888938",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 혹한기 라이더 위해 '온기충전 커피트럭'… \"안전 운행·휴식 지원...새 창 열림",
+          "url": "https://www.hankookilbo.com/news/article/A2026121111330004290?did=NA",
+          "channel": "네이버뉴스"
+        }
+      ]
     },
     {
       "uid": "4de73ae74a8103947ee929ff392bdfce",
@@ -42,13 +87,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 52.6,
-      "status": "Rising",
+      "viral_score": 33.4,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-12T13:00:00+09:00",
-      "processed_at": "2026-12-12T13:52:05.503035+09:00",
+      "processed_at": "2026-12-13T06:22:23.412145+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -76,13 +121,13 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 43.6,
+      "viral_score": 26.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-12T09:40:47+09:00",
-      "processed_at": "2026-12-12T13:52:15.845778+09:00",
+      "processed_at": "2026-12-13T06:22:43.684594+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -92,43 +137,60 @@
       "duplicates": []
     },
     {
-      "uid": "d355169370dfa5833e83f84cd923c69b",
-      "brand": "배달의민족",
+      "uid": "09fac85bffaf6fa5bf7c45f9a2cb7a6e",
+      "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635473",
-      "title": "배민, 혹한기 라이더 찾아 '온기충전 커피트럭'…따뜻한 음료·방한용품...새 창 열림",
-      "summary": "배민, 혹한기 라이더 찾아 '온기충전 커피트럭'…따뜻한 음료·방한용품 방한복·패딩·우의·핸들토시 등 겨울 배달용품을 주는 이벤트 부스, 겨울철 안전운행 수칙 퀴즈 이벤트를 여는 ",
-      "sentiment": "positive",
+      "url": "https://www.mydaily.co.kr/page/view/2026121216524476462",
+      "title": "이삭토스트, 주문 폭주에 배달앱 ‘준비 중’ 속출…“조리 한계 넘어”새 창 열림",
+      "summary": "이삭토스트, 주문 폭주에 배달앱 ‘준비 중’ 속출…“조리 한계 넘어”새 창 열림 12일 외식업계에 따르면 배달의민족과 쿠팡이츠 등 주요 배달 앱에서 전국 900여개 이삭토스트 매장 상당수가",
+      "sentiment": "neutral",
       "tags": [
         "#서비스·품질",
-        "#라이더",
+        "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 36.4,
+      "viral_score": 25.8,
       "status": "Stable",
       "stakeholders": [
-        "라이더"
+        "소비자"
       ],
-      "published_at": "2026-12-11T13:25:43+09:00",
-      "processed_at": "2026-12-12T13:52:55.925962+09:00",
+      "published_at": "2026-12-12T16:52:51+09:00",
+      "processed_at": "2026-12-13T06:22:39.820782+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달의민족"
+        "배달앱"
       ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "배달의민족, 혹한기 라이더 지원 '온기충전 커피트럭' 운영새 창 열림",
-          "url": "https://www.gokorea.kr/news/articleView.html?idxno=888938",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 혹한기 라이더 위해 '온기충전 커피트럭'… \"안전 운행·휴식 지원...새 창 열림",
-          "url": "https://www.hankookilbo.com/news/article/A2026121111330004290?did=NA",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "a47747d6be04362185039754d0f52f61",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.joongang.co.kr/article/25486934",
+      "title": "연예인 광고 안 부럽다…이삭토스트 배달앱 멈춘 4년차 알바생새 창 열림",
+      "summary": "연예인 광고 안 부럽다…이삭토스트 배달앱 멈춘 4년차 알바생새 창 열림 11일 외식업계에 따르면 이삭토스트는 배달의민족·쿠팡이츠 등 주요 배달 앱에서 주문을 일시 중단했다",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#점주·자영업",
+        "#소비자반응"
+      ],
+      "viral_score": 19.9,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-12T06:00:01+09:00",
+      "processed_at": "2026-12-13T06:22:47.754762+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "2afb06173c48e9c077a44beb7add8026",
@@ -143,47 +205,18 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 30.8,
+      "viral_score": 19.0,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "직원"
       ],
       "published_at": "2026-12-12T09:56:53+09:00",
-      "processed_at": "2026-12-12T13:52:08.130944+09:00",
+      "processed_at": "2026-12-13T06:22:27.471513+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "35af36bf977ca14e7282c53d8dbc1113",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.ceoscoredaily.com/page/view/2026120915594023928",
-      "title": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인...새 창 열림",
-      "summary": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인 9일 플랫폼 업계에 따르면 배달의민족(배민), 쿠팡이츠, 요기요 등 주요 배달앱 3사는 최근 AI 기반 주문",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 28.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-12T07:00:00+09:00",
-      "processed_at": "2026-12-12T13:52:10.761511+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달비",
-        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -201,13 +234,13 @@
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 25.8,
+      "viral_score": 18.0,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-11T15:38:54+09:00",
-      "processed_at": "2026-12-12T13:52:47.986259+09:00",
+      "processed_at": "2026-12-13T06:23:33.794792+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -225,17 +258,17 @@
       "summary": "대구 공공배달앱, 내년 1월 1일 '땡겨요'로 전환새 창 열림 대구로페이와 아동급식카드는 1월 4일부터 '땡겨요'에서 결제할 수 있으며, 아동급식카드 이용자의 배달비 지원",
       "sentiment": "positive",
       "tags": [
-        "#가격·수수료",
         "#서비스·품질",
-        "#마케팅·광고"
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 25.7,
+      "viral_score": 17.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-11T15:27:55+09:00",
-      "processed_at": "2026-12-12T13:53:04.526617+09:00",
+      "processed_at": "2026-12-13T06:23:59.354564+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -245,65 +278,139 @@
       "duplicates": []
     },
     {
-      "uid": "0cc95823ed79c3964ac5276c42ba7bb4",
+      "uid": "35af36bf977ca14e7282c53d8dbc1113",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.mt.co.kr/tech/2026/12/11/2026120914292833725",
-      "title": "배민·쿠팡이츠 \"AI 주문 안받아요\"…카카오 연동도 넉달째 '검토 중'새 창 열림",
-      "summary": "배민·쿠팡이츠 \"AI 주문 안받아요\"…카카오 연동도 넉달째 '검토 중'새 창 열림 카카오는 AI가 상품 구매나 식당 예약을 대신 처리하면서 거래 수수료를 받거나 AI 추천 과정에 광고를 접목",
+      "url": "https://www.ceoscoredaily.com/page/view/2026120915594023928",
+      "title": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인...새 창 열림",
+      "summary": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인 9일 플랫폼 업계에 따르면 배달의민족(배민), 쿠팡이츠, 요기요 등 주요 배달앱 3사는 최근 AI 기반 주문",
       "sentiment": "neutral",
       "tags": [
-        "#가격·수수료",
+        "#서비스·품질",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 22.8,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-11T06:00:00+09:00",
-      "processed_at": "2026-12-12T13:52:34.691763+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "6ac58bec45afa9b081dcae1ebf1ab2a5",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=420227",
-      "title": "12월 11일 카카오뱅크 AI 이모지 퀴즈, 낮 12시 정답은 ‘배달비’새 창 열림",
-      "summary": "12월 11일 카카오뱅크 AI 이모지 퀴즈, 낮 12시 정답은 ‘배달비’새 창 열림 11일 낮 12시에 나온 카카오뱅크 ‘AI 이모지 퀴즈’ 정답은 ‘배달비’다",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#마케팅·광고"
-      ],
-      "viral_score": 21.6,
+      "viral_score": 17.6,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-11T17:13:18+09:00",
-      "processed_at": "2026-12-12T13:53:01.670295+09:00",
+      "published_at": "2026-12-12T07:00:00+09:00",
+      "processed_at": "2026-12-13T06:22:31.525932+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달비"
+        "배달비",
+        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
     }
   ],
   "feed": [
+    {
+      "uid": "a8b7d9728a9777b56bd43b60c00da489",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.ceoscoredaily.com/page/view/2026091616513276662",
+      "title": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부...새 창 열림",
+      "summary": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부 중소벤처기업부는 저렴한 수수료를 내세운 공공·상생배달앱에 1200억원대 예산을 편성했고, 국회에서는 민간 배",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 84.3,
+      "status": "Hot",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-09-16T17:22:18+09:00",
+      "processed_at": "2026-09-16T18:05:28.339759+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "배달앱 수수료 규제법 연내 입법 무산…'15% 상한제' 이해 충돌새 창 열림",
+          "url": "https://www.yna.co.kr/view/AKR20261212026100030?input=1195m",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "b4b7358738cf23d4fe966e175cbd86d3",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323627",
+      "title": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림",
+      "summary": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림 올겨울에는 눈과 한파에 대비할 수 있도록 배달의민족 라이더 전용 브랜드인 배민라이더웨어 제품을 지원한다",
+      "sentiment": "positive",
+      "tags": [
+        "#라이더",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 48.7,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-11-20T10:26:50+09:00",
+      "processed_at": "2026-11-20T13:52:24.524502+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안...새 창 열림",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154919",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배달의민족, 혹한기 라이더 지원 '온기충전 커피트럭' 운영새 창 열림",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=888938",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "09fac85bffaf6fa5bf7c45f9a2cb7a6e",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.mydaily.co.kr/page/view/2026121216524476462",
+      "title": "이삭토스트, 주문 폭주에 배달앱 ‘준비 중’ 속출…“조리 한계 넘어”새 창 열림",
+      "summary": "이삭토스트, 주문 폭주에 배달앱 ‘준비 중’ 속출…“조리 한계 넘어”새 창 열림 12일 외식업계에 따르면 배달의민족과 쿠팡이츠 등 주요 배달 앱에서 전국 900여개 이삭토스트 매장 상당수가",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 25.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-12T16:52:51+09:00",
+      "processed_at": "2026-12-13T06:22:39.820782+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
     {
       "uid": "4de73ae74a8103947ee929ff392bdfce",
       "brand": "배달의민족",
@@ -317,13 +424,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 52.6,
-      "status": "Rising",
+      "viral_score": 33.4,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-12T13:00:00+09:00",
-      "processed_at": "2026-12-12T13:52:05.503035+09:00",
+      "processed_at": "2026-12-13T06:22:23.412145+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -351,14 +458,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 30.8,
+      "viral_score": 19.0,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "직원"
       ],
       "published_at": "2026-12-12T09:56:53+09:00",
-      "processed_at": "2026-12-12T13:52:08.130944+09:00",
+      "processed_at": "2026-12-13T06:22:27.471513+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -414,13 +521,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 28.0,
+      "viral_score": 17.6,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-12T07:00:00+09:00",
-      "processed_at": "2026-12-12T13:52:10.761511+09:00",
+      "processed_at": "2026-12-13T06:22:31.525932+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -437,19 +544,19 @@
       "url": "https://www.joongang.co.kr/article/25486934",
       "title": "연예인 광고 안 부럽다…이삭토스트 배달앱 멈춘 4년차 알바생새 창 열림",
       "summary": "연예인 광고 안 부럽다…이삭토스트 배달앱 멈춘 4년차 알바생새 창 열림 11일 외식업계에 따르면 이삭토스트는 배달의민족·쿠팡이츠 등 주요 배달 앱에서 주문을 일시 중단했다",
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "tags": [
         "#서비스·품질",
         "#점주·자영업",
         "#소비자반응"
       ],
-      "viral_score": 55.7,
-      "status": "Rising",
+      "viral_score": 19.9,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-12T06:00:01+09:00",
-      "processed_at": "2026-12-12T13:52:18.605776+09:00",
+      "processed_at": "2026-12-13T06:22:47.754762+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -502,16 +609,16 @@
       "sentiment": "neutral",
       "tags": [
         "#가격·수수료",
-        "#서비스·품질",
+        "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 21.6,
+      "viral_score": 15.7,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-11T17:13:18+09:00",
-      "processed_at": "2026-12-12T13:53:01.670295+09:00",
+      "processed_at": "2026-12-13T06:23:55.271794+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -615,13 +722,13 @@
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 36.4,
+      "viral_score": 29.3,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-11T13:25:43+09:00",
-      "processed_at": "2026-12-12T13:52:55.925962+09:00",
+      "processed_at": "2026-12-13T06:23:46.351197+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -663,40 +770,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "b4b7358738cf23d4fe966e175cbd86d3",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323627",
-      "title": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림",
-      "summary": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림 올겨울에는 눈과 한파에 대비할 수 있도록 배달의민족 라이더 전용 브랜드인 배민라이더웨어 제품을 지원한다",
-      "sentiment": "positive",
-      "tags": [
-        "#라이더",
-        "#기업·정책",
-        "#감동·긍정"
-      ],
-      "viral_score": 48.7,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-11-20T10:26:50+09:00",
-      "processed_at": "2026-11-20T13:52:24.524502+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배달의민족, 혹한기 라이더 지원 '온기충전 커피트럭' 운영새 창 열림",
-          "url": "https://www.gokorea.kr/news/articleView.html?idxno=888938",
-          "channel": "네이버뉴스"
-        }
-      ]
     },
     {
       "uid": "25427282050752063a51a3818fef3225",
@@ -767,14 +840,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 22.8,
+      "viral_score": 19.1,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-11T06:00:00+09:00",
-      "processed_at": "2026-12-12T13:52:34.691763+09:00",
+      "processed_at": "2026-12-13T06:23:12.846660+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -955,20 +1028,20 @@
       "url": "https://view.asiae.co.kr/article/2026120917102187033",
       "title": "\"15분 안에 주문하시면 할인해 드릴게요, 제발 한 명이라도 더\"…배달앱...새 창 열림",
       "summary": "\"15분 안에 주문하시면 할인해 드릴게요, 제발 한 명이라도 더\"…배달앱 입점업체들이 매출 증가 효과가 큰 배달비 할인을 수수료 부담 없이 활용할 수 있게 돼서다",
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "tags": [
         "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
+        "#서비스·품질",
+        "#마케팅·광고"
       ],
-      "viral_score": 22.1,
+      "viral_score": 14.1,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-10T07:31:00+09:00",
-      "processed_at": "2026-12-12T13:52:39.833148+09:00",
+      "processed_at": "2026-12-13T06:23:21.503439+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1371,13 +1444,13 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 16.0,
+      "viral_score": 15.7,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-08T16:51:46+09:00",
-      "processed_at": "2026-12-12T13:52:29.630499+09:00",
+      "processed_at": "2026-12-13T06:23:04.929671+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1743,17 +1816,17 @@
       "summary": "배민 고객 요청사항 한 줄로 광고대상 금상새 창 열림 AI로 만든 광고가 늘어나며 진정성을 둘러싼 논란도 함께 불거졌기 때문이다",
       "sentiment": "neutral",
       "tags": [
+        "#서비스·품질",
         "#소비자반응",
-        "#마케팅·광고",
-        "#기업·정책"
+        "#마케팅·광고"
       ],
-      "viral_score": 15.6,
+      "viral_score": 15.5,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-07T08:40:20+09:00",
-      "processed_at": "2026-12-12T13:52:32.097500+09:00",
+      "processed_at": "2026-12-13T06:23:08.871197+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1860,13 +1933,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 21.2,
+      "viral_score": 21.1,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-06T17:35:55+09:00",
-      "processed_at": "2026-12-12T13:52:24.258033+09:00",
+      "processed_at": "2026-12-13T06:22:56.395040+09:00",
       "views": 0,
       "comments": 1,
       "matched_keywords": [
@@ -2180,14 +2253,8 @@
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "쿠팡·쿠팡이츠, 청주 육거리시장·서원대와 협력…전통시장 디지털 전...새 창 열림",
-          "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133668",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "49b25e1ecc35f2849a365128c87bdee0",
@@ -8900,69 +8967,55 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "57f0b49f2a185f3aefde362905bf3068",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=151377",
-      "title": "배민, \"위법성 없어…의결서 내용을 면밀히 검토하겠다\"새 창 열림",
-      "summary": "배민, \"위법성 없어…의결서 내용을 면밀히 검토하겠다\"새 창 열림 또 주문 중개부터 배달, 고객 응대, 사고 보상까지 플랫폼이 직접 책임지는 서비스인 자체배달과 가게배달 등 ",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#점주·자영업"
-      ],
-      "viral_score": 27.2,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-11-09T18:08:00+09:00",
-      "processed_at": "2026-11-10T05:31:22.787086+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "d166856134be07852d2b5eb83e6135f7",
-      "brand": "배달앱 일반",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261109174517074",
-      "title": "[단독] 집밥이 귀찮다는 어르신 많아졌다…배달앱 사용, 60대서 30% 급증",
-      "summary": "[단독] 집밥이 귀찮다는 어르신 많아졌다…배달앱 사용, 60대서 30% 급증 배달 서비스 이용으로 이어지고 있다",
-      "sentiment": "neutral",
-      "tags": [
-        "#소비자반응",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 34.7,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-09T17:45:00+09:00",
-      "processed_at": "2026-11-09T17:59:27.688352+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
+        {
+          "uid": "b0529508b841460bf4693a6708183f3c",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154919",
+          "title": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안...새 창 열림",
+          "summary": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안 지난 2021년부터 시작된 '사계절 안전지원 캠페인'으로 지금까지 7만여 개의 계절별 배달용품을 지원해왔으며",
+          "sentiment": "positive",
+          "tags": [
+            "#서비스·품질",
+            "#기업·정책",
+            "#감동·긍정"
+          ],
+          "viral_score": 35.5,
+          "status": "Stable",
+          "stakeholders": [
+            "라이더"
+          ],
+          "published_at": "2026-12-12T19:31:00+09:00",
+          "processed_at": "2026-12-13T06:22:18.871160+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 3,
+          "duplicates": [
+            {
+              "title": "배민, 혹한기 라이더 찾아 '온기충전 커피트럭'…따뜻한 음료·방한용품...새 창 열림",
+              "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635473",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "배달의민족, 혹한기 라이더 지원 '온기충전 커피트럭' 운영새 창 열림",
+              "url": "https://www.gokorea.kr/news/articleView.html?idxno=888938",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "배민, 혹한기 라이더 위해 '온기충전 커피트럭'… \"안전 운행·휴식 지원...새 창 열림",
+              "url": "https://www.hankookilbo.com/news/article/A2026121111330004290?did=NA",
+              "channel": "네이버뉴스"
+            }
+          ]
+        },
         {
           "uid": "4de73ae74a8103947ee929ff392bdfce",
           "brand": "배달의민족",
@@ -8976,13 +9029,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 52.6,
-          "status": "Rising",
+          "viral_score": 33.4,
+          "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-12T13:00:00+09:00",
-          "processed_at": "2026-12-12T13:52:05.503035+09:00",
+          "processed_at": "2026-12-13T06:22:23.412145+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9010,14 +9063,14 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 30.8,
+          "viral_score": 19.0,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "직원"
           ],
           "published_at": "2026-12-12T09:56:53+09:00",
-          "processed_at": "2026-12-12T13:52:08.130944+09:00",
+          "processed_at": "2026-12-13T06:22:27.471513+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9039,109 +9092,13 @@
             "#라이더",
             "#마케팅·광고"
           ],
-          "viral_score": 25.8,
+          "viral_score": 18.0,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-11T15:38:54+09:00",
-          "processed_at": "2026-12-12T13:52:47.986259+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "d355169370dfa5833e83f84cd923c69b",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635473",
-          "title": "배민, 혹한기 라이더 찾아 '온기충전 커피트럭'…따뜻한 음료·방한용품...새 창 열림",
-          "summary": "배민, 혹한기 라이더 찾아 '온기충전 커피트럭'…따뜻한 음료·방한용품 방한복·패딩·우의·핸들토시 등 겨울 배달용품을 주는 이벤트 부스, 겨울철 안전운행 수칙 퀴즈 이벤트를 여는 ",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#라이더",
-            "#마케팅·광고"
-          ],
-          "viral_score": 36.4,
-          "status": "Stable",
-          "stakeholders": [
-            "라이더"
-          ],
-          "published_at": "2026-12-11T13:25:43+09:00",
-          "processed_at": "2026-12-12T13:52:55.925962+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 2,
-          "duplicates": [
-            {
-              "title": "배달의민족, 혹한기 라이더 지원 '온기충전 커피트럭' 운영새 창 열림",
-              "url": "https://www.gokorea.kr/news/articleView.html?idxno=888938",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민, 혹한기 라이더 위해 '온기충전 커피트럭'… \"안전 운행·휴식 지원...새 창 열림",
-              "url": "https://www.hankookilbo.com/news/article/A2026121111330004290?did=NA",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
-        {
-          "uid": "fc7f97a15890aef1f5a4c0c7d2f99176",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2030029",
-          "title": "배민 손잡은 우리카드·3관왕 KB국민카드…포인트 쏘는 신한·캐시백 쏘...새 창 열림",
-          "summary": "배민 손잡은 우리카드·3관왕 KB국민카드…포인트 쏘는 신한·캐시백 쏘 매일일보 = 기영미 기자 | 배달앱과 손을 잡고 연극 무대로 상을 휩쓸고 청소년 교통카드에 포인트를 얹고 해",
-          "sentiment": "neutral",
-          "tags": [
-            "#가격·수수료",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 20.3,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-11T14:20:44+09:00",
-          "processed_at": "2026-12-12T13:52:27.045393+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "e7007f015c85739b7c388aca363990c8",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216037",
-          "title": "롯데슈퍼, 배민 퀵커머스 입점…근거리 점포망으로 온라인 장보기 공략새 창 열림",
-          "summary": "롯데슈퍼, 배민 퀵커머스 입점…근거리 점포망으로 온라인 장보기 공략새 창 열림 다만 퀵커머스의 수익성을 확보하려면 배송비와 플랫폼 수수료, 점포 내 상품 선별·포장 인건비 등을 고려해야 ",
-          "sentiment": "neutral",
-          "tags": [
-            "#가격·수수료",
-            "#서비스·품질",
-            "#점주·자영업"
-          ],
-          "viral_score": 19.3,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자",
-            "점주"
-          ],
-          "published_at": "2026-12-10T14:33:12+09:00",
-          "processed_at": "2026-12-12T13:52:37.253991+09:00",
+          "processed_at": "2026-12-13T06:23:33.794792+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9151,14 +9108,14 @@
           "duplicates": []
         }
       ],
-      "total": 6,
-      "avg_score": 30.9,
+      "total": 4,
+      "avg_score": 26.5,
       "ratio": {
         "negative": 0,
-        "positive": 50,
-        "neutral": 50
+        "positive": 75,
+        "neutral": 25
       },
-      "mentions": 14
+      "mentions": 12
     },
     "coupang": {
       "issues": [
@@ -9175,13 +9132,13 @@
             "#라이더",
             "#기업·정책"
           ],
-          "viral_score": 43.6,
+          "viral_score": 26.9,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-12T09:40:47+09:00",
-          "processed_at": "2026-12-12T13:52:15.845778+09:00",
+          "processed_at": "2026-12-13T06:22:43.684594+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9192,13 +9149,13 @@
         }
       ],
       "total": 1,
-      "avg_score": 43.6,
+      "avg_score": 26.9,
       "ratio": {
         "negative": 0,
         "positive": 100,
         "neutral": 0
       },
-      "mentions": 6
+      "mentions": 5
     }
   }
 }
