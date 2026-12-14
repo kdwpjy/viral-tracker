@@ -1,67 +1,326 @@
 {
-  "updated_at": "2026-12-13T18:31:51.257957+09:00",
+  "updated_at": "2026-12-14T10:40:58.712994+09:00",
   "hot": [
     {
-      "uid": "26dd63a737b8f662d5c31d8102e5150d",
+      "uid": "517b6af68e11660a4e6c7f8f6fd9aed0",
       "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "http://www.segyebiz.com/newsView/20261213507872?OutUrl=naver",
-      "title": "배달앱 수수료 15% 상한제 평행선…연내 입법 결국 무산새 창 열림",
-      "summary": "배달앱 수수료 15% 상한제 평행선…연내 입법 결국 무산새 창 열림 뉴시스 배달앱의 중개수수료·광고비 등을 주문 매출액의 15% 이내로 제한하는 수수료 규제 법안의 연내 입법이",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364289",
+      "title": "배달앱 수수료 15% 상한제 연내 입법 무산…이해관계자 충돌에 국회 '제...새 창 열림",
+      "summary": "배달앱 수수료 15% 상한제 연내 입법 무산…이해관계자 충돌에 국회 '제 배달앱 수수료 15%상한제 연내 입법 무산에 대한 AI이미지 배달앱 수수료 부담을 주문 매출액의 15% 이내",
       "sentiment": "negative",
       "tags": [
         "#가격·수수료",
-        "#점주·자영업",
+        "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 65.7,
+      "viral_score": 65.6,
       "status": "Rising",
       "stakeholders": [
         "소비자",
-        "점주"
+        "점주",
+        "라이더"
       ],
-      "published_at": "2026-12-13T16:20:10+09:00",
-      "processed_at": "2026-12-13T18:31:02.918359+09:00",
+      "published_at": "2026-12-14T08:27:58+09:00",
+      "processed_at": "2026-12-14T10:40:27.556850+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 7,
+      "duplicate_count": 2,
       "duplicates": [
-        {
-          "title": "자영업자 부담 완화 난항..배달앱 수수료 규제법 연내 처리 불투명새 창 열림",
-          "url": "https://kpenews.com/View.aspx?No=4355809",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "‘배달앱 수수료 규제’ 연내 무산…내년 입법도 안갯속새 창 열림",
-          "url": "https://www.news2day.co.kr/article/20261213500046",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "갈등 커진 배달앱 수수료 15% 상한제 연내입법 무산새 창 열림",
-          "url": "https://www.mk.co.kr/article/12233050",
-          "channel": "네이버뉴스"
-        },
         {
           "title": "'배달앱 수수료 15% 제한' 연내 입법 무산…이해관계자 의견 충돌새 창 열림",
           "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236112",
           "channel": "네이버뉴스"
         },
         {
-          "title": "배달앱 수수료 규제법 연내 입법 무산…‘15% 상한제’ 이해충돌새 창 열림",
-          "url": "https://www.dt.co.kr/article/12100289?ref=naver",
+          "title": "배달앱 수수료 15% 상한제 평행선…연내 입법 결국 무산새 창 열림",
+          "url": "http://www.segyebiz.com/newsView/20261213507872?OutUrl=naver",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "7a682ec23ae4a6045068580046ca3134",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.sportsseoul.com/news/read/1656200?ref=naver",
+      "title": "배민 품에 안긴 SSM 4사…‘1시간 장보기’ 승부수의 달콤한 독(毒) [SS데...새 창 열림",
+      "summary": "배민 품에 안긴 SSM 4사…‘1시간 장보기’ 승부수의 달콤한 독(毒) [SS데 최근 롯데슈퍼가 배달의민족(배민) ‘장보기·쇼핑’ 서비스에 본격 입점하면서 홈플러스익스프레스, 이마트에브리데",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#기업·정책"
+      ],
+      "viral_score": 64.7,
+      "status": "Rising",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-14T08:00:00+09:00",
+      "processed_at": "2026-12-14T10:40:31.953467+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "453dab5e9197302d9dda0d6144f57ecc",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094587",
+      "title": "양구군, 공공배달앱 '먹깨비' 연말 할인 행사…4000원 쿠폰 제공새 창 열림",
+      "summary": "양구군, 공공배달앱 '먹깨비' 연말 할인 행사…4000원 쿠폰 제공새 창 열림 양구군은 공공배달앱 먹깨비 이용자를 대상으로 두 차례에 걸쳐 할인쿠폰을 제공한다고 14일 밝혔다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 59.2,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-14T08:57:36+09:00",
+      "processed_at": "2026-12-14T10:40:25.214715+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "배달의민족 연말 다회용기 주문 할인행사 진행, 최대 1만 원 쿠폰 지급새 창 열림",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454376",
           "channel": "네이버뉴스"
         },
         {
-          "title": "배달앱 수수료 규제법 연내 입법 무산...15% 상한제 방식 놓고는 이견 분...새 창 열림",
-          "url": "https://www.chosun.com/economy/economy_general/2026/12/13/2BRZ7HUWP5D5PPBGJMYCLUSURQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "title": "하나카드, 공공배달앱 제휴 '먹깨비 하나카드' 출시새 창 열림",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407252",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "71ed547cc1ce568d696d696ea8ca3704",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.mk.co.kr/article/12233406",
+      "title": "“다회용기로 음식 배달 시키면 최대 1만원 할인”…배민 연말 맞아 프...새 창 열림",
+      "summary": "“다회용기로 음식 배달 시키면 최대 1만원 할인”…배민 연말 맞아 프 27일까지 선착순 7천원 쿠폰 광명·천안 주문엔 혜택 늘려 계정당 최대 3회까지 지급 배달의민족(배민)이 연",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 57.7,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-14T10:30:37+09:00",
+      "processed_at": "2026-12-14T10:39:56.459923+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "다회용기 주문 시 최대 1만원 할인…배민, 연말 행사새 창 열림",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306596",
           "channel": "네이버뉴스"
         },
         {
-          "title": "민생 갈등 커지는데 국회는 뒷짐⋯배달앱 수수료법 연내 무산새 창 열림",
-          "url": "https://www.etoday.co.kr/news/view/2660087",
+          "title": "배달음식 즐기고 환경도 지킨다… 배민, 다회용기 주문 최대 1만원 할인새 창 열림",
+          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6783",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "25489315e274b500bd83f9939dd08892",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890573",
+      "title": "[유통단신] 배민, 다회용기 주문 시 7000원 할인 쿠폰 제공 外 스타벅스...새 창 열림",
+      "summary": "[유통단신] 배민, 다회용기 주문 시 7000원 할인 쿠폰 제공 外 스타벅스 ■배달의민족이 오는 27일까지 다회용기로 음식을 주문하는 고객에게 선착순으로 7000원 할인 쿠폰을 제공한다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 57.6,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-14T10:24:36+09:00",
+      "processed_at": "2026-12-14T10:40:01.280671+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "35ae78de96f6e60c71846120408e9746",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.ekn.kr/web/view.php?key=20261214021202714",
+      "title": "[똑똑한소비] 유한클로락스, G마켓, 11번가, 깨끗한나라, 배민, 이연에프...새 창 열림",
+      "summary": "[똑똑한소비] 유한클로락스, G마켓, 11번가, 깨끗한나라, 배민, 이연에프 ◇ 우아한형제들 배민, 다회용기 주문 고객에 최대 1만원 할인 배달의민족(배민) 운영사 우아한형제들은 오는 ",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 53.7,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-14T10:30:00+09:00",
+      "processed_at": "2026-12-14T10:39:58.930409+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "7209e28eb4dcd7125e378f92cd1705ad",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323983",
+      "title": "배민, 세스코와 배달통 위생 관리 나선다…라이더에 키트 무상 지원새 창 열림",
+      "summary": "배민, 세스코와 배달통 위생 관리 나선다…라이더에 키트 무상 지원새 창 열림 배민커넥트를 이용하는 라이더라면 누구나 지원할 수 있다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#마케팅·광고"
+      ],
+      "viral_score": 53.5,
+      "status": "Rising",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-14T10:22:10+09:00",
+      "processed_at": "2026-12-14T10:40:05.404292+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 6,
+      "duplicates": [
+        {
+          "title": "배달통 위생관리도 전문화… 배민·세스코, 업계 최초 위생케어 키트 개...새 창 열림",
+          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6787",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배달의민족, 세스코와 손잡고 배달통 위생 키트…안심배달 요원 500명새 창 열림",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889123",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 세스코와 손잡았다…음식 담는 배달통도 살균·탈취새 창 열림",
+          "url": "https://www.etnews.com/20261214000048",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 세스코와 협력해 '라이더 위생케어 키트' 선보여새 창 열림",
+          "url": "https://view.asiae.co.kr/article/2026121410250406134",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 세스코와 배달통 위생 키트 개발…라이더 500명에 무상 지급새 창 열림",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=570833",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 세스코 손잡고 배달통 위생 지킨다새 창 열림",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450038.html",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "56f2f50d38c8b169998d75bd11b32ba5",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://kpenews.com/View.aspx?No=4355809",
+      "title": "자영업자 부담 완화 난항..배달앱 수수료 규제법 연내 처리 불투명새 창 열림",
+      "summary": "자영업자 부담 완화 난항 배달앱 수수료 규제법 연내 처리 불투명새 창 열림",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#기업·정책"
+      ],
+      "viral_score": 43.1,
+      "status": "Stable",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-13T11:23:52+09:00",
+      "processed_at": "2026-12-14T10:40:45.178208+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "7e678f8cafebca90c4bde6b28f9c10d5",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027921",
+      "title": "대구 공공배달앱, 내년부터 '땡겨요'로 바뀐다새 창 열림",
+      "summary": "대구 공공배달앱, 내년부터 '땡겨요'로 바뀐다새 창 열림 시는 2023년 '대구로'에 비대면 아동급식 지원 서비스를 도입했다",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 33.7,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-14T09:31:28+09:00",
+      "processed_at": "2026-12-14T10:40:51.820610+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "‘소상공인 상생’ 공공배달앱에 금융권 ‘눈독’새 창 열림",
+          "url": "https://www.sedaily.com/article/20126074?ref=naver",
           "channel": "네이버뉴스"
         }
       ]
@@ -75,198 +334,20 @@
       "summary": "롯데슈퍼, 배달앱으로 성장 돌파구…퀵커머스 강화새 창 열림 점포 절반 배민에 연결…SSM 4사 모두 배민·쿠팡이츠 입점 롯데마트와 4년 만에 독립경영…상품기획·영업 조",
       "sentiment": "positive",
       "tags": [
-        "#점주·자영업",
+        "#서비스·품질",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 45.6,
+      "viral_score": 28.1,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-13T15:42:22+09:00",
-      "processed_at": "2026-12-13T18:30:37.625101+09:00",
+      "processed_at": "2026-12-14T10:40:22.991984+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "69d7c51f41b480beb7b6355c5f6b045e",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.sportsseoul.com/news/read/1656216?ref=naver",
-      "title": "배민 주문할 때마다 포인트 적립…우리카드와 전용 카드 출시새 창 열림",
-      "summary": "배민 주문할 때마다 포인트 적립…우리카드와 전용 카드 출시새 창 열림 배달의민족이 우리카드와 손잡고 전월 실적 조건 없이 배민포인트를 적립할 수 있는 상업자 표시 신용카드(PLC",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 45.3,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "직원"
-      ],
-      "published_at": "2026-12-13T15:30:27+09:00",
-      "processed_at": "2026-12-13T18:30:40.431159+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "우리카드·배민 맞손…전월 실적 없는 전용 카드 선보인다새 창 열림",
-          "url": "https://www.thepublic.kr/news/articleView.html?idxno=331160",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "c80d7e52df1a988ccb233b0c207d403b",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.sedaily.com/article/20126074?ref=naver",
-      "title": "‘소상공인 상생’ 공공배달앱에 금융권 ‘눈독’새 창 열림",
-      "summary": "‘소상공인 상생’ 공공배달앱에 금융권 ‘눈독’새 창 열림 할인쿠폰을 계기로 배달앱 시장에 새로 들어온 소비자들이 지원 종료 후 배달의민족이나 쿠팡이츠 같은 대형 플랫",
-      "sentiment": "neutral",
-      "tags": [
-        "#소비자반응",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 42.5,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-13T17:44:13+09:00",
-      "processed_at": "2026-12-13T18:30:51.229948+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "4de73ae74a8103947ee929ff392bdfce",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681173",
-      "title": "우리카드, 배민 품고 PLCC 라인업 강화…일상 결제 수요 '공략'새 창 열림",
-      "summary": "우리카드, 배민 품고 PLCC 라인업 강화…일상 결제 수요 '공략'새 창 열림 우리카드가 상업자표시신용카드(PLCC) 시장 내 우량 브랜드로 꼽히는 배달의민족(배민)을 새 파트너로 확보했",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 25.7,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-12T13:00:00+09:00",
-      "processed_at": "2026-12-13T18:30:48.697479+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "b0529508b841460bf4693a6708183f3c",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154919",
-      "title": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안...새 창 열림",
-      "summary": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안 지난 2021년부터 시작된 '사계절 안전지원 캠페인'으로 지금까지 7만여 개의 계절별 배달용품을 지원해왔으며",
-      "sentiment": "positive",
-      "tags": [
-        "#마케팅·광고",
-        "#기업·정책",
-        "#감동·긍정"
-      ],
-      "viral_score": 25.3,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-12-12T19:31:00+09:00",
-      "processed_at": "2026-12-13T18:30:46.061155+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "a47747d6be04362185039754d0f52f61",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.joongang.co.kr/article/25486934",
-      "title": "연예인 광고 안 부럽다…이삭토스트 배달앱 멈춘 4년차 알바생새 창 열림",
-      "summary": "연예인 광고 안 부럽다…이삭토스트 배달앱 멈춘 4년차 알바생새 창 열림 11일 외식업계에 따르면 이삭토스트는 배달의민족·쿠팡이츠 등 주요 배달 앱에서 주문을 일시 중단했다",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#기업·정책"
-      ],
-      "viral_score": 15.9,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-12T06:00:01+09:00",
-      "processed_at": "2026-12-13T18:31:35.863092+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "35af36bf977ca14e7282c53d8dbc1113",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.ceoscoredaily.com/page/view/2026120915594023928",
-      "title": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인...새 창 열림",
-      "summary": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인 특히 배민은 지난 10월 가게배달 영역에 58종의 배달 현황 데이터를 종합 분석하는 ‘AI 배달 시간 예측 ",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 13.4,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-12T07:00:00+09:00",
-      "processed_at": "2026-12-13T18:31:13.451704+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달비",
         "배달앱"
       ],
       "duplicate_count": 0,
@@ -274,6 +355,257 @@
     }
   ],
   "feed": [
+    {
+      "uid": "71ed547cc1ce568d696d696ea8ca3704",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.mk.co.kr/article/12233406",
+      "title": "“다회용기로 음식 배달 시키면 최대 1만원 할인”…배민 연말 맞아 프...새 창 열림",
+      "summary": "“다회용기로 음식 배달 시키면 최대 1만원 할인”…배민 연말 맞아 프 27일까지 선착순 7천원 쿠폰 광명·천안 주문엔 혜택 늘려 계정당 최대 3회까지 지급 배달의민족(배민)이 연",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 57.7,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-14T10:30:37+09:00",
+      "processed_at": "2026-12-14T10:39:56.459923+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 4,
+      "duplicates": [
+        {
+          "title": "\"배달의민족서 완미족발 시키면 1만 원 할인\"…연말 대목 잡는다새 창 열림",
+          "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69099",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배달의민족 연말 다회용기 주문 할인행사 진행, 최대 1만 원 쿠폰 지급새 창 열림",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454376",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "다회용기 주문 시 최대 1만원 할인…배민, 연말 행사새 창 열림",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306596",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배달음식 즐기고 환경도 지킨다… 배민, 다회용기 주문 최대 1만원 할인새 창 열림",
+          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6783",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "35ae78de96f6e60c71846120408e9746",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.ekn.kr/web/view.php?key=20261214021202714",
+      "title": "[똑똑한소비] 유한클로락스, G마켓, 11번가, 깨끗한나라, 배민, 이연에프...새 창 열림",
+      "summary": "[똑똑한소비] 유한클로락스, G마켓, 11번가, 깨끗한나라, 배민, 이연에프 ◇ 우아한형제들 배민, 다회용기 주문 고객에 최대 1만원 할인 배달의민족(배민) 운영사 우아한형제들은 오는 ",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#점주·자영업",
+        "#마케팅·광고"
+      ],
+      "viral_score": 53.7,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-14T10:30:00+09:00",
+      "processed_at": "2026-12-14T10:39:58.930409+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "7209e28eb4dcd7125e378f92cd1705ad",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323983",
+      "title": "배민, 세스코와 배달통 위생 관리 나선다…라이더에 키트 무상 지원새 창 열림",
+      "summary": "배민, 세스코와 배달통 위생 관리 나선다…라이더에 키트 무상 지원새 창 열림 배민커넥트를 이용하는 라이더라면 누구나 지원할 수 있다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#마케팅·광고"
+      ],
+      "viral_score": 53.5,
+      "status": "Rising",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-14T10:22:10+09:00",
+      "processed_at": "2026-12-14T10:40:05.404292+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 6,
+      "duplicates": [
+        {
+          "title": "배달통 위생관리도 전문화… 배민·세스코, 업계 최초 위생케어 키트 개...새 창 열림",
+          "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6787",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배달의민족, 세스코와 손잡고 배달통 위생 키트…안심배달 요원 500명새 창 열림",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889123",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 세스코와 손잡았다…음식 담는 배달통도 살균·탈취새 창 열림",
+          "url": "https://www.etnews.com/20261214000048",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 세스코와 협력해 '라이더 위생케어 키트' 선보여새 창 열림",
+          "url": "https://view.asiae.co.kr/article/2026121410250406134",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 세스코와 배달통 위생 키트 개발…라이더 500명에 무상 지급새 창 열림",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=570833",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 세스코 손잡고 배달통 위생 지킨다새 창 열림",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450038.html",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "25489315e274b500bd83f9939dd08892",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890573",
+      "title": "[유통단신] 배민, 다회용기 주문 시 7000원 할인 쿠폰 제공 外 스타벅스...새 창 열림",
+      "summary": "[유통단신] 배민, 다회용기 주문 시 7000원 할인 쿠폰 제공 外 스타벅스 ■배달의민족이 오는 27일까지 다회용기로 음식을 주문하는 고객에게 선착순으로 7000원 할인 쿠폰을 제공한다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 57.6,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-14T10:24:36+09:00",
+      "processed_at": "2026-12-14T10:40:01.280671+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "c28903f2c28a11e3270541b75f75b9f9",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63701",
+      "title": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드...새 창 열림",
+      "summary": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드 더피알=홍정욱 기자｜신한은행은 10일 대구광역시와 민관협력형 공공배달앱 운영을 위한 업무협약을 맺었다고 밝혔",
+      "sentiment": "positive",
+      "tags": [
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 52.3,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-10T12:56:18+09:00",
+      "processed_at": "2026-12-10T13:58:41.081659+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 4,
+      "duplicates": [
+        {
+          "title": "\"수수료 와 이리 착하노!\"...부산 서구, 신한은행과 손잡고 공공배달앱...새 창 열림",
+          "url": "https://www.pennmike.com/news/articleView.html?idxno=130402",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "대구 공공배달앱, 내년부터 '땡겨요'로 바뀐다새 창 열림",
+          "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027921",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "대구시, 공공배달앱 운영사 우선협상자 선정 평가과정 부실 논란새 창 열림",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=565701",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "공공 배달앱 성공 모델 ‘대구로’ 어쩌다가…결국 ‘땡겨요’가 맡는...새 창 열림",
+          "url": "https://www.hani.co.kr/arti/area/yeongnam/1289106.html",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "66ea18ca86598b9aea208d6d376cabe4",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000078109",
+      "title": "화순군, 매주 수요일 공공배달앱 '먹깨비 데이' 운영새 창 열림",
+      "summary": "화순군, 매주 수요일 공공배달앱 '먹깨비 데이' 운영새 창 열림 전남광주통합특별시 화순군은 지역 소상공인 지원과 공공배달앱 활성화를 위해 '먹깨비 데이' 할인 이벤트를 오는",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#점주·자영업"
+      ],
+      "viral_score": 59.5,
+      "status": "Rising",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-11-02T01:00:00+09:00",
+      "processed_at": "2026-11-02T02:31:32.469991+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "양구군, 공공배달앱 '먹깨비' 연말 할인 행사…4000원 쿠폰 제공새 창 열림",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094587",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "하나카드, 공공배달앱 제휴 '먹깨비 하나카드' 출시새 창 열림",
+          "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407252",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
     {
       "uid": "a8b7d9728a9777b56bd43b60c00da489",
       "brand": "배달앱 일반",
@@ -301,21 +633,11 @@
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 6,
+      "duplicate_count": 3,
       "duplicates": [
         {
-          "title": "배달앱 수수료 15% 상한제 평행선…연내 입법 결국 무산새 창 열림",
-          "url": "http://www.segyebiz.com/newsView/20261213507872?OutUrl=naver",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "‘배달앱 수수료 규제’ 연내 무산…내년 입법도 안갯속새 창 열림",
-          "url": "https://www.news2day.co.kr/article/20261213500046",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "갈등 커진 배달앱 수수료 15% 상한제 연내입법 무산새 창 열림",
-          "url": "https://www.mk.co.kr/article/12233050",
+          "title": "배달앱 수수료 15% 상한제 연내 입법 무산…이해관계자 충돌에 국회 '제...새 창 열림",
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364289",
           "channel": "네이버뉴스"
         },
         {
@@ -324,13 +646,42 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "배달앱 수수료 규제법 연내 입법 무산…‘15% 상한제’ 이해충돌새 창 열림",
-          "url": "https://www.dt.co.kr/article/12100289?ref=naver",
+          "title": "배달앱 수수료 15% 상한제 평행선…연내 입법 결국 무산새 창 열림",
+          "url": "http://www.segyebiz.com/newsView/20261213507872?OutUrl=naver",
           "channel": "네이버뉴스"
-        },
+        }
+      ]
+    },
+    {
+      "uid": "7a682ec23ae4a6045068580046ca3134",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.sportsseoul.com/news/read/1656200?ref=naver",
+      "title": "배민 품에 안긴 SSM 4사…‘1시간 장보기’ 승부수의 달콤한 독(毒) [SS데...새 창 열림",
+      "summary": "배민 품에 안긴 SSM 4사…‘1시간 장보기’ 승부수의 달콤한 독(毒) [SS데 최근 롯데슈퍼가 배달의민족(배민) ‘장보기·쇼핑’ 서비스에 본격 입점하면서 홈플러스익스프레스, 이마트에브리데",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#기업·정책"
+      ],
+      "viral_score": 64.7,
+      "status": "Rising",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-14T08:00:00+09:00",
+      "processed_at": "2026-12-14T10:40:31.953467+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
         {
-          "title": "배달앱 수수료 규제법 연내 입법 무산...15% 상한제 방식 놓고는 이견 분...새 창 열림",
-          "url": "https://www.chosun.com/economy/economy_general/2026/12/13/2BRZ7HUWP5D5PPBGJMYCLUSURQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "title": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635094",
           "channel": "네이버뉴스"
         }
       ]
@@ -432,16 +783,11 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 3,
+      "duplicate_count": 2,
       "duplicates": [
         {
           "title": "배민-우리카드 맞손…실적 조건 없는 '배민 PLCC' 내년 초 출시새 창 열림",
           "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906474",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "우리카드·배민 맞손…전월 실적 없는 전용 카드 선보인다새 창 열림",
-          "url": "https://www.thepublic.kr/news/articleView.html?idxno=331160",
           "channel": "네이버뉴스"
         },
         {
@@ -453,7 +799,7 @@
     },
     {
       "uid": "56f2f50d38c8b169998d75bd11b32ba5",
-      "brand": "배달의민족, 쿠팡이츠",
+      "brand": "배달의민족",
       "channel": "네이버뉴스",
       "url": "https://kpenews.com/View.aspx?No=4355809",
       "title": "자영업자 부담 완화 난항..배달앱 수수료 규제법 연내 처리 불투명새 창 열림",
@@ -461,69 +807,23 @@
       "sentiment": "negative",
       "tags": [
         "#가격·수수료",
-        "#마케팅·광고",
+        "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 56.9,
-      "status": "Rising",
+      "viral_score": 43.1,
+      "status": "Stable",
       "stakeholders": [
-        "소비자",
         "점주"
       ],
       "published_at": "2026-12-13T11:23:52+09:00",
-      "processed_at": "2026-12-13T18:30:54.226134+09:00",
+      "processed_at": "2026-12-14T10:40:45.178208+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "민생 갈등 커지는데 국회는 뒷짐⋯배달앱 수수료법 연내 무산새 창 열림",
-          "url": "https://www.etoday.co.kr/news/view/2660087",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "b4b7358738cf23d4fe966e175cbd86d3",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323627",
-      "title": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림",
-      "summary": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림 올겨울에는 눈과 한파에 대비할 수 있도록 배달의민족 라이더 전용 브랜드인 배민라이더웨어 제품을 지원한다",
-      "sentiment": "positive",
-      "tags": [
-        "#라이더",
-        "#기업·정책",
-        "#감동·긍정"
-      ],
-      "viral_score": 48.7,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-11-20T10:26:50+09:00",
-      "processed_at": "2026-11-20T13:52:24.524502+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안...새 창 열림",
-          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154919",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배달의민족, 혹한기 라이더 지원 '온기충전 커피트럭' 운영새 창 열림",
-          "url": "https://www.gokorea.kr/news/articleView.html?idxno=888938",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "09fac85bffaf6fa5bf7c45f9a2cb7a6e",
@@ -623,14 +923,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 13.4,
+      "viral_score": 10.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-12T07:00:00+09:00",
-      "processed_at": "2026-12-13T18:31:13.451704+09:00",
+      "processed_at": "2026-12-14T10:40:34.124588+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -653,14 +953,14 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 15.9,
+      "viral_score": 12.9,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-12T06:00:01+09:00",
-      "processed_at": "2026-12-13T18:31:35.863092+09:00",
+      "processed_at": "2026-12-14T10:40:47.407316+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -732,38 +1032,32 @@
       "duplicates": []
     },
     {
-      "uid": "4a0a3a552a4165ccdd550036d0c81f94",
+      "uid": "fc7f97a15890aef1f5a4c0c7d2f99176",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634462",
-      "title": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원새 창 열림",
-      "summary": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원새 창 열림 지원 대상은 서울에서 활동하는 배민커넥트 라이더 중 안전교육을 이수했거나 안전캠페인에 참여한 2000명이다",
-      "sentiment": "positive",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030029",
+      "title": "배민 손잡은 우리카드·3관왕 KB국민카드…포인트 쏘는 신한·캐시백 쏘...새 창 열림",
+      "summary": "배민 손잡은 우리카드·3관왕 KB국민카드…포인트 쏘는 신한·캐시백 쏘 매일일보 = 기영미 기자 | 배달앱과 손을 잡고 연극 무대로 상을 휩쓸고 청소년 교통카드에 포인트를 얹고 해",
+      "sentiment": "neutral",
       "tags": [
-        "#서비스·품질",
-        "#라이더",
+        "#가격·수수료",
+        "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 46.7,
+      "viral_score": 20.3,
       "status": "Stable",
       "stakeholders": [
-        "라이더"
+        "소비자"
       ],
-      "published_at": "2026-12-08T16:52:07+09:00",
-      "processed_at": "2026-12-08T21:42:52.538568+09:00",
+      "published_at": "2026-12-11T14:20:44+09:00",
+      "processed_at": "2026-12-12T13:52:27.045393+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민, 겨울철 라이더 안전 챙긴다…현장 휴식 지원부터 방한용품 전달까...새 창 열림",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216236",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "d355169370dfa5833e83f84cd923c69b",
@@ -785,40 +1079,6 @@
       ],
       "published_at": "2026-12-11T13:25:43+09:00",
       "processed_at": "2026-12-13T18:31:33.003179+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민, 혹한기 라이더 위해 '온기충전 커피트럭'… \"안전 운행·휴식 지원...새 창 열림",
-          "url": "https://www.hankookilbo.com/news/article/A2026121111330004290?did=NA",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "fc7f97a15890aef1f5a4c0c7d2f99176",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030029",
-      "title": "배민 손잡은 우리카드·3관왕 KB국민카드…포인트 쏘는 신한·캐시백 쏘...새 창 열림",
-      "summary": "배민 손잡은 우리카드·3관왕 KB국민카드…포인트 쏘는 신한·캐시백 쏘 매일일보 = 기영미 기자 | 배달앱과 손을 잡고 연극 무대로 상을 휩쓸고 청소년 교통카드에 포인트를 얹고 해",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 20.3,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-11T14:20:44+09:00",
-      "processed_at": "2026-12-12T13:52:27.045393+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -948,49 +1208,6 @@
       "duplicates": []
     },
     {
-      "uid": "c28903f2c28a11e3270541b75f75b9f9",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63701",
-      "title": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드...새 창 열림",
-      "summary": "신한은행 '땡겨요', 대구시 공공배달앱 된다…대구로페이·아동급식카드 더피알=홍정욱 기자｜신한은행은 10일 대구광역시와 민관협력형 공공배달앱 운영을 위한 업무협약을 맺었다고 밝혔",
-      "sentiment": "positive",
-      "tags": [
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 52.3,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-10T12:56:18+09:00",
-      "processed_at": "2026-12-10T13:58:41.081659+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 3,
-      "duplicates": [
-        {
-          "title": "\"수수료 와 이리 착하노!\"...부산 서구, 신한은행과 손잡고 공공배달앱...새 창 열림",
-          "url": "https://www.pennmike.com/news/articleView.html?idxno=130402",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "대구시, 공공배달앱 운영사 우선협상자 선정 평가과정 부실 논란새 창 열림",
-          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=565701",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "공공 배달앱 성공 모델 ‘대구로’ 어쩌다가…결국 ‘땡겨요’가 맡는...새 창 열림",
-          "url": "https://www.hani.co.kr/arti/area/yeongnam/1289106.html",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "118c2658ce8bdabbed7ee823d074ef29",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
@@ -1025,36 +1242,6 @@
           "channel": "네이버뉴스"
         }
       ]
-    },
-    {
-      "uid": "4422b7e4d64c4e85271d79d6cc45fcf4",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635094",
-      "title": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림",
-      "summary": "배민 장보기에 롯데슈퍼 입점…SSM 4사 모두 배민서 만난다새 창 열림 고객이 배민으로 주문하면 가까운 롯데슈퍼 매장에서 상품을 골라 포장하고 배민라이더가 평균 1시간 이내에 배달",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#점주·자영업"
-      ],
-      "viral_score": 46.0,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-12-10T11:25:53+09:00",
-      "processed_at": "2026-12-10T13:59:38.563098+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     },
     {
       "uid": "2f0424cc946278162eb466907700268a",
@@ -1467,6 +1654,34 @@
       ]
     },
     {
+      "uid": "4a0a3a552a4165ccdd550036d0c81f94",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634462",
+      "title": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원새 창 열림",
+      "summary": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원새 창 열림 지원 대상은 서울에서 활동하는 배민커넥트 라이더 중 안전교육을 이수했거나 안전캠페인에 참여한 2000명이다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 46.7,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-08T16:52:07+09:00",
+      "processed_at": "2026-12-08T21:42:52.538568+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "2d1c2a0f9c5f35a160a11dcf2f147a12",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
@@ -1479,13 +1694,13 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 15.6,
+      "viral_score": 15.5,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-08T16:51:46+09:00",
-      "processed_at": "2026-12-13T18:31:05.673971+09:00",
+      "processed_at": "2026-12-14T10:40:29.765146+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1542,34 +1757,6 @@
       ],
       "published_at": "2026-12-08T09:52:43+09:00",
       "processed_at": "2026-12-08T10:05:27.645220+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "1089e4173606b37680a8f537a83ef15c",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69099",
-      "title": "\"배달의민족서 완미족발 시키면 1만 원 할인\"…연말 대목 잡는다새 창 열림",
-      "summary": "\"배달의민족서 완미족발 시키면 1만 원 할인\"…연말 대목 잡는다새 창 열림 배달 애플리케이션 '배달의민족'을 통해 완미족발 메뉴를 주문하는 고객에게 1만 원의 할인 혜택을 제공하는 방",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#마케팅·광고"
-      ],
-      "viral_score": 57.4,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-08T09:45:09+09:00",
-      "processed_at": "2026-12-08T10:05:51.576670+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1771,14 +1958,8 @@
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "\"사장님들 위한 배달플랫폼\"…수수료 비판 속 배달앱의 속사정새 창 열림",
-          "url": "https://www.mt.co.kr/tech/2026/11/22/2026111815474540985",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "5679be4b042727b0d8e76e29d78e1bab",
@@ -1805,14 +1986,8 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "고객 일상 담은 '배민영수증' 프로젝트···대한민국광고대상 금상새 창 열림",
-          "url": "https://www.ziksir.com/news/articleView.html?idxno=155964",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "e165cf32652bb3689868628e3858e904",
@@ -2099,45 +2274,6 @@
       "duplicates": []
     },
     {
-      "uid": "16d92f502738c642e29ba5441e13a8ea",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.etnews.com/20261204000202",
-      "title": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림",
-      "summary": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림 비세이프는 지난해 처음 열린 라이더 전용 축제 '배민라이더페스타'가 두 번째 행사를 맞아 변경한 이름이다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#마케팅·광고"
-      ],
-      "viral_score": 27.5,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-12-04T13:39:27+09:00",
-      "processed_at": "2026-12-05T09:29:34.507986+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "배민, 라이더 축제 키운다…상생 행보 강화 속 현장 지원 시험대새 창 열림",
-          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595845106150",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민 라이더 축제 'B:SAFE'로 새 단장…내년 1월 13일 본행사새 창 열림",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=633375",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "577facf792dac8fdefe8d0de1655f730",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -2344,6 +2480,34 @@
       "comments": 0,
       "matched_keywords": [
         "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "16d92f502738c642e29ba5441e13a8ea",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.etnews.com/20261204000202",
+      "title": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림",
+      "summary": "배민, 라이더 축제 '비세이프' 개최…550명 초청새 창 열림 비세이프는 지난해 처음 열린 라이더 전용 축제 '배민라이더페스타'가 두 번째 행사를 맞아 변경한 이름이다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#마케팅·광고"
+      ],
+      "viral_score": 27.5,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-04T13:39:27+09:00",
+      "processed_at": "2026-12-05T09:29:34.507986+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -5761,6 +5925,34 @@
       "duplicates": []
     },
     {
+      "uid": "b4b7358738cf23d4fe966e175cbd86d3",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323627",
+      "title": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림",
+      "summary": "배달의민족, 라이더에 1억6000만 원 상당 방한용품 지원새 창 열림 올겨울에는 눈과 한파에 대비할 수 있도록 배달의민족 라이더 전용 브랜드인 배민라이더웨어 제품을 지원한다",
+      "sentiment": "positive",
+      "tags": [
+        "#라이더",
+        "#기업·정책",
+        "#감동·긍정"
+      ],
+      "viral_score": 48.7,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-11-20T10:26:50+09:00",
+      "processed_at": "2026-11-20T13:52:24.524502+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "ffb6d459ee8faa8ff6a931bf60d63d1b",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -8855,211 +9047,75 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "e7ab0812973e123036c41961d3408c71",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261110060501778",
-      "title": "쿠팡이츠·배민, 6300억대 과징금에 반발… “소비자 혜택·시장 경쟁 노력 외면”",
-      "summary": "쿠팡이츠·배민, 6300억대 과징금에 반발… “소비자 혜택·시장 경쟁 노력 외면” 강제 전환했다는 지적도 부인했다",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#기업·정책"
-      ],
-      "viral_score": 39.9,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-11-10T06:05:00+09:00",
-      "processed_at": "2026-11-11T09:33:12.939427+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "28c959dd77b35fbaa86005f01cf64937",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.donga.com/news/Economy/article/all/20261110/134995528/2",
-      "title": "입점업체에 갑질 의혹, 배민-쿠팡 6319억 과징금새 창 열림",
-      "summary": "입점업체에 갑질 의혹, 배민-쿠팡 6319억 과징금새 창 열림 1월, 배민은 2024년 5월∼2025년 10월 입점업체에 거래 조건을 경쟁사와 같거나 더 유리하게 적용하는",
-      "sentiment": "negative",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 78.7,
-      "status": "Hot",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-10T04:30:00+09:00",
-      "processed_at": "2026-11-10T05:22:54.931843+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "58f4b7c214691db004363a67615132f1",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=81402",
-      "title": "[뉴스이슈&비즈] '시장지배적 지위 남용' 배민 3,311억원-쿠팡 3,008억 과...새 창 열림",
-      "summary": "[뉴스이슈&비즈] '시장지배적 지위 남용' 배민 3,311억원-쿠팡 3,008억 과 배민·쿠팡이츠 \"위법성 없다\" 반발 공정거래위원회는 배달의민족 운영사 우아한형제들과 쿠팡이츠 운영사 쿠팡에 ",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 59.1,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-10T02:30:00+09:00",
-      "processed_at": "2026-11-10T05:23:06.687950+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "9444845535150f8f77ee21488a1b8f90",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261109232947797",
-      "title": "“다른 앱에서 싸게 팔지마” 배달앱 부당행위에 수천억 과징금",
-      "summary": "“다른 앱에서 싸게 팔지마” 배달앱 부당행위에 수천억 과징금 [앵커] 배달의민족과 쿠팡이츠, 양대 배달앱이 입점업체에 부당한 요구를 한 혐의 등으로 각각 3천억 원대 과",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 53.6,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-09T23:29:00+09:00",
-      "processed_at": "2026-11-10T05:25:48.784135+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
         {
-          "uid": "69d7c51f41b480beb7b6355c5f6b045e",
+          "uid": "71ed547cc1ce568d696d696ea8ca3704",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.sportsseoul.com/news/read/1656216?ref=naver",
-          "title": "배민 주문할 때마다 포인트 적립…우리카드와 전용 카드 출시새 창 열림",
-          "summary": "배민 주문할 때마다 포인트 적립…우리카드와 전용 카드 출시새 창 열림 배달의민족이 우리카드와 손잡고 전월 실적 조건 없이 배민포인트를 적립할 수 있는 상업자 표시 신용카드(PLC",
+          "url": "https://www.mk.co.kr/article/12233406",
+          "title": "“다회용기로 음식 배달 시키면 최대 1만원 할인”…배민 연말 맞아 프...새 창 열림",
+          "summary": "“다회용기로 음식 배달 시키면 최대 1만원 할인”…배민 연말 맞아 프 27일까지 선착순 7천원 쿠폰 광명·천안 주문엔 혜택 늘려 계정당 최대 3회까지 지급 배달의민족(배민)이 연",
           "sentiment": "positive",
           "tags": [
             "#가격·수수료",
-            "#마케팅·광고",
-            "#기업·정책"
+            "#서비스·품질",
+            "#마케팅·광고"
           ],
-          "viral_score": 45.3,
-          "status": "Stable",
+          "viral_score": 57.7,
+          "status": "Rising",
           "stakeholders": [
-            "소비자",
-            "직원"
+            "소비자"
           ],
-          "published_at": "2026-12-13T15:30:27+09:00",
-          "processed_at": "2026-12-13T18:30:40.431159+09:00",
+          "published_at": "2026-12-14T10:30:37+09:00",
+          "processed_at": "2026-12-14T10:39:56.459923+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달의민족"
           ],
-          "duplicate_count": 1,
+          "duplicate_count": 3,
           "duplicates": [
             {
-              "title": "우리카드·배민 맞손…전월 실적 없는 전용 카드 선보인다새 창 열림",
-              "url": "https://www.thepublic.kr/news/articleView.html?idxno=331160",
+              "title": "배달의민족 연말 다회용기 주문 할인행사 진행, 최대 1만 원 쿠폰 지급새 창 열림",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454376",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "다회용기 주문 시 최대 1만원 할인…배민, 연말 행사새 창 열림",
+              "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306596",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "배달음식 즐기고 환경도 지킨다… 배민, 다회용기 주문 최대 1만원 할인새 창 열림",
+              "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6783",
               "channel": "네이버뉴스"
             }
           ]
         },
         {
-          "uid": "b0529508b841460bf4693a6708183f3c",
+          "uid": "35ae78de96f6e60c71846120408e9746",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "http://www.bizwnews.com/news/articleView.html?idxno=154919",
-          "title": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안...새 창 열림",
-          "summary": "배달의민족, '온기충전 커피트럭'으로 혹한기 라이더에 겨울 온기…\"안 지난 2021년부터 시작된 '사계절 안전지원 캠페인'으로 지금까지 7만여 개의 계절별 배달용품을 지원해왔으며",
-          "sentiment": "positive",
-          "tags": [
-            "#마케팅·광고",
-            "#기업·정책",
-            "#감동·긍정"
-          ],
-          "viral_score": 25.3,
-          "status": "Stable",
-          "stakeholders": [
-            "라이더"
-          ],
-          "published_at": "2026-12-12T19:31:00+09:00",
-          "processed_at": "2026-12-13T18:30:46.061155+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "4de73ae74a8103947ee929ff392bdfce",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.bloter.net/news/articleView.html?idxno=681173",
-          "title": "우리카드, 배민 품고 PLCC 라인업 강화…일상 결제 수요 '공략'새 창 열림",
-          "summary": "우리카드, 배민 품고 PLCC 라인업 강화…일상 결제 수요 '공략'새 창 열림 우리카드가 상업자표시신용카드(PLCC) 시장 내 우량 브랜드로 꼽히는 배달의민족(배민)을 새 파트너로 확보했",
+          "url": "https://www.ekn.kr/web/view.php?key=20261214021202714",
+          "title": "[똑똑한소비] 유한클로락스, G마켓, 11번가, 깨끗한나라, 배민, 이연에프...새 창 열림",
+          "summary": "[똑똑한소비] 유한클로락스, G마켓, 11번가, 깨끗한나라, 배민, 이연에프 ◇ 우아한형제들 배민, 다회용기 주문 고객에 최대 1만원 할인 배달의민족(배민) 운영사 우아한형제들은 오는 ",
           "sentiment": "positive",
           "tags": [
             "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
+            "#점주·자영업",
+            "#마케팅·광고"
           ],
-          "viral_score": 25.7,
-          "status": "Stable",
+          "viral_score": 53.7,
+          "status": "Rising",
           "stakeholders": [
             "소비자"
           ],
-          "published_at": "2026-12-12T13:00:00+09:00",
-          "processed_at": "2026-12-13T18:30:48.697479+09:00",
+          "published_at": "2026-12-14T10:30:00+09:00",
+          "processed_at": "2026-12-14T10:39:58.930409+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9069,44 +9125,157 @@
           "duplicates": []
         },
         {
-          "uid": "35af36bf977ca14e7282c53d8dbc1113",
+          "uid": "7209e28eb4dcd7125e378f92cd1705ad",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.ceoscoredaily.com/page/view/2026120915594023928",
-          "title": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인...새 창 열림",
-          "summary": "‘배달비 0원’ 다음은 ‘AI 에이전트’ 경쟁…배달앱 3사, 수익성·락인 특히 배민은 지난 10월 가게배달 영역에 58종의 배달 현황 데이터를 종합 분석하는 ‘AI 배달 시간 예측 ",
-          "sentiment": "neutral",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323983",
+          "title": "배민, 세스코와 배달통 위생 관리 나선다…라이더에 키트 무상 지원새 창 열림",
+          "summary": "배민, 세스코와 배달통 위생 관리 나선다…라이더에 키트 무상 지원새 창 열림 배민커넥트를 이용하는 라이더라면 누구나 지원할 수 있다",
+          "sentiment": "positive",
           "tags": [
             "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
+            "#라이더",
+            "#마케팅·광고"
           ],
-          "viral_score": 13.4,
-          "status": "Stable",
+          "viral_score": 53.5,
+          "status": "Rising",
           "stakeholders": [
-            "소비자",
-            "점주"
+            "라이더"
           ],
-          "published_at": "2026-12-12T07:00:00+09:00",
-          "processed_at": "2026-12-13T18:31:13.451704+09:00",
+          "published_at": "2026-12-14T10:22:10+09:00",
+          "processed_at": "2026-12-14T10:40:05.404292+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
-            "배달비",
+            "배달의민족"
+          ],
+          "duplicate_count": 6,
+          "duplicates": [
+            {
+              "title": "배달통 위생관리도 전문화… 배민·세스코, 업계 최초 위생케어 키트 개...새 창 열림",
+              "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6787",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "배달의민족, 세스코와 손잡고 배달통 위생 키트…안심배달 요원 500명새 창 열림",
+              "url": "https://www.gokorea.kr/news/articleView.html?idxno=889123",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "배민, 세스코와 손잡았다…음식 담는 배달통도 살균·탈취새 창 열림",
+              "url": "https://www.etnews.com/20261214000048",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "배민, 세스코와 협력해 '라이더 위생케어 키트' 선보여새 창 열림",
+              "url": "https://view.asiae.co.kr/article/2026121410250406134",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "배민, 세스코와 배달통 위생 키트 개발…라이더 500명에 무상 지급새 창 열림",
+              "url": "https://www.joongangenews.com/news/articleView.html?idxno=570833",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "배민, 세스코 손잡고 배달통 위생 지킨다새 창 열림",
+              "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450038.html",
+              "channel": "네이버뉴스"
+            }
+          ]
+        },
+        {
+          "uid": "25489315e274b500bd83f9939dd08892",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890573",
+          "title": "[유통단신] 배민, 다회용기 주문 시 7000원 할인 쿠폰 제공 外 스타벅스...새 창 열림",
+          "summary": "[유통단신] 배민, 다회용기 주문 시 7000원 할인 쿠폰 제공 外 스타벅스 ■배달의민족이 오는 27일까지 다회용기로 음식을 주문하는 고객에게 선착순으로 7000원 할인 쿠폰을 제공한다",
+          "sentiment": "positive",
+          "tags": [
+            "#가격·수수료",
+            "#서비스·품질",
+            "#마케팅·광고"
+          ],
+          "viral_score": 57.6,
+          "status": "Rising",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-12-14T10:24:36+09:00",
+          "processed_at": "2026-12-14T10:40:01.280671+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
+          "uid": "7a682ec23ae4a6045068580046ca3134",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://www.sportsseoul.com/news/read/1656200?ref=naver",
+          "title": "배민 품에 안긴 SSM 4사…‘1시간 장보기’ 승부수의 달콤한 독(毒) [SS데...새 창 열림",
+          "summary": "배민 품에 안긴 SSM 4사…‘1시간 장보기’ 승부수의 달콤한 독(毒) [SS데 최근 롯데슈퍼가 배달의민족(배민) ‘장보기·쇼핑’ 서비스에 본격 입점하면서 홈플러스익스프레스, 이마트에브리데",
+          "sentiment": "negative",
+          "tags": [
+            "#가격·수수료",
+            "#서비스·품질",
+            "#기업·정책"
+          ],
+          "viral_score": 64.7,
+          "status": "Rising",
+          "stakeholders": [
+            "점주"
+          ],
+          "published_at": "2026-12-14T08:00:00+09:00",
+          "processed_at": "2026-12-14T10:40:31.953467+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
+          "uid": "56f2f50d38c8b169998d75bd11b32ba5",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://kpenews.com/View.aspx?No=4355809",
+          "title": "자영업자 부담 완화 난항..배달앱 수수료 규제법 연내 처리 불투명새 창 열림",
+          "summary": "자영업자 부담 완화 난항 배달앱 수수료 규제법 연내 처리 불투명새 창 열림",
+          "sentiment": "negative",
+          "tags": [
+            "#가격·수수료",
+            "#소비자반응",
+            "#기업·정책"
+          ],
+          "viral_score": 43.1,
+          "status": "Stable",
+          "stakeholders": [
+            "점주"
+          ],
+          "published_at": "2026-12-13T11:23:52+09:00",
+          "processed_at": "2026-12-14T10:40:45.178208+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
             "배달앱"
           ],
           "duplicate_count": 0,
           "duplicates": []
         }
       ],
-      "total": 4,
-      "avg_score": 27.4,
+      "total": 6,
+      "avg_score": 55.1,
       "ratio": {
-        "negative": 0,
-        "positive": 75,
-        "neutral": 25
+        "negative": 33,
+        "positive": 67,
+        "neutral": 0
       },
-      "mentions": 8
+      "mentions": 17
     },
     "coupang": {
       "issues": [],
