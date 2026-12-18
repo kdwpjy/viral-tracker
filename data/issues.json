@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:42:17.535539+09:00",
+  "updated_at": "2026-12-19T05:27:05.567109+09:00",
   "hot": [
     {
       "uid": "1582e1697b5fdfc5a1c6652690aa4c1d",
@@ -14,13 +14,13 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 56.2,
+      "viral_score": 53.8,
       "status": "Rising",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-17T10:55:10+09:00",
-      "processed_at": "2026-12-18T23:40:48.189514+09:00",
+      "processed_at": "2026-12-19T05:25:57.386360+09:00",
       "views": 0,
       "comments": 42,
       "matched_keywords": [
@@ -30,25 +30,60 @@
       "duplicates": []
     },
     {
-      "uid": "25613da0a464efb24e65d88cd683f8c3",
+      "uid": "f3a585ed6632da5aa8e285aecb6af76e",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612180167",
+      "title": "아산시의회 유수영 의원, \"공공배달앱으로 소상공인 경영 안정 도와야\"새 창 열림",
+      "summary": "아산시의회 유수영 의원, \"공공배달앱으로 소상공인 경영 안정 도와야\"새 창 열림 아산시의회 유수영 의원이 공공배달앱을 실질적으로 활성화해 소상공인 부담을 덜어야 한다고 촉구했다",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#기업·정책"
+      ],
+      "viral_score": 48.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-18T16:40:42+09:00",
+      "processed_at": "2026-12-19T05:26:14.098984+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "유수영 아산시의원, 공공배달앱 실질적인 활성화 촉구새 창 열림",
+          "url": "https://www.newstnt.com/news/articleView.html?idxno=734974",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "23fea7219d8b2bc616ee74a1f4d58544",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364701",
-      "title": "배달의민족, '배민커넥트 연말결산' 진행새 창 열림",
-      "summary": "배달의민족, '배민커넥트 연말결산' 진행새 창 열림 배달의민족, '배민커넥트 연말결산' 진행 배달의민족이 배민커넥트 라이더와 한 해를 함께 돌아보고 감사를 전하",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
+      "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
+      "summary": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림 우아한청년들 관계자는 \"앞으로도 동반성장 파트너인 라이더들이 자부심을 느끼고 새해에도 안전운행을 이어갈 수 ",
       "sentiment": "positive",
       "tags": [
         "#서비스·품질",
         "#라이더",
-        "#감동·긍정"
+        "#기업·정책"
       ],
-      "viral_score": 53.9,
-      "status": "Rising",
+      "viral_score": 36.2,
+      "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
-      "published_at": "2026-12-18T21:06:13+09:00",
-      "processed_at": "2026-12-18T23:40:33.662107+09:00",
+      "published_at": "2026-12-18T10:34:07+09:00",
+      "processed_at": "2026-12-19T05:26:56.311533+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -57,8 +92,8 @@
       "duplicate_count": 3,
       "duplicates": [
         {
-          "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
-          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
+          "title": "배달의민족, '배민커넥트 연말결산' 진행새 창 열림",
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364701",
           "channel": "네이버뉴스"
         },
         {
@@ -74,53 +109,52 @@
       ]
     },
     {
-      "uid": "c68dfad92371591f6d65d51f68096515",
-      "brand": "배달앱 일반",
+      "uid": "407538928b8220816abe8820eb9c2e28",
+      "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889738",
-      "title": "배달앱·온라인플랫폼 신뢰 '뚝'…41개 시장 소비자 평가 64.5점새 창 열림",
-      "summary": "배달앱·온라인플랫폼 신뢰 '뚝'…41개 시장 소비자 평가 64 특히 배달앱 등 온라인플랫폼에 대한 평가가 크게 떨어졌다",
-      "sentiment": "negative",
+      "url": "https://www.mt.co.kr/future/2026/12/19/2026121812573422942",
+      "title": "'태국판 배민' 의료 슈퍼앱으로 파격행보…약 배송부터 비대면 진료까지새 창 열림",
+      "summary": "'태국판 배민' 의료 슈퍼앱으로 파격행보…약 배송부터 비대면 진료까지새 창 열림 [편집자주] '글로벌 스타트업씬'은 한주간 발생한 주요 글로벌 VC(벤처캐피탈) 및 스타트업 소식을 전달하는",
+      "sentiment": "neutral",
       "tags": [
         "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 50.1,
-      "status": "Rising",
+      "viral_score": 34.5,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-18T15:34:59+09:00",
-      "processed_at": "2026-12-18T23:41:07.527518+09:00",
+      "published_at": "2026-12-19T05:02:05+09:00",
+      "processed_at": "2026-12-19T05:25:42.383807+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달앱"
+        "배달의민족"
       ],
       "duplicate_count": 0,
       "duplicates": []
     },
     {
-      "uid": "1b661d81f972e52f707924f993ab38ce",
+      "uid": "5c719c3b76ecf73f96e41be3bedf141d",
       "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.newstnt.com/news/articleView.html?idxno=734974",
-      "title": "유수영 아산시의원, 공공배달앱 실질적인 활성화 촉구새 창 열림",
-      "summary": "유수영 아산시의원, 공공배달앱 실질적인 활성화 촉구새 창 열림 아산시의회(의장 안정근)는 18일 더불어민주당 유수영(초선) 의원이 제269회 제2차 정례회 제3차 본회의에",
-      "sentiment": "positive",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425287",
+      "title": "중국 배달앱 ‘수저 안 받기’ 기본값에 주문 비중 648% 증가새 창 열림",
+      "summary": "중국 배달앱 ‘수저 안 받기’ 기본값에 주문 비중 648% 증가새 창 열림 1%포인트 상승…포인트 효과는 제한적 중국 배달 플랫폼 어러머(Ele",
+      "sentiment": "neutral",
       "tags": [
-        "#점주·자영업",
-        "#마케팅·광고",
-        "#기업·정책"
+        "#소비자반응",
+        "#마케팅·광고"
       ],
-      "viral_score": 49.5,
+      "viral_score": 33.9,
       "status": "Stable",
       "stakeholders": [
-        "점주"
+        "소비자"
       ],
-      "published_at": "2026-12-18T23:22:00+09:00",
-      "processed_at": "2026-12-18T23:41:01.146412+09:00",
+      "published_at": "2026-12-19T04:30:49+09:00",
+      "processed_at": "2026-12-19T05:26:08.276341+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -142,13 +176,13 @@
         "#기업·정책",
         "#감동·긍정"
       ],
-      "viral_score": 40.1,
+      "viral_score": 33.7,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-18T16:51:02+09:00",
-      "processed_at": "2026-12-18T23:40:54.599341+09:00",
+      "processed_at": "2026-12-19T05:26:02.864376+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -170,7 +204,7 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 34.7,
+      "viral_score": 31.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -178,7 +212,7 @@
         "라이더"
       ],
       "published_at": "2026-12-17T20:08:37+09:00",
-      "processed_at": "2026-12-18T23:41:16.888095+09:00",
+      "processed_at": "2026-12-19T05:26:19.418116+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -205,47 +239,19 @@
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
-        "#점주·자영업"
+        "#소비자반응"
       ],
-      "viral_score": 31.9,
+      "viral_score": 28.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-18T11:00:17+09:00",
-      "processed_at": "2026-12-18T23:42:17.531355+09:00",
+      "processed_at": "2026-12-19T05:27:05.532937+09:00",
       "views": 0,
       "comments": 19,
       "matched_keywords": [
         "배달비"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "dcb223a2be77aba5e6a620d4b17f775c",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://biz.sbs.co.kr/article_hub/20000353764?division=NAVER",
-      "title": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림",
-      "summary": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림 금융감독원이 내년 쇼핑몰과 배달앱 등으로 미사용 충전금 환급 대책을 확대하고, 소비자 의사와 달리 환불금을 ",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 29.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-18T15:22:00+09:00",
-      "processed_at": "2026-12-18T23:41:04.005281+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -263,13 +269,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 29.5,
+      "viral_score": 25.3,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-18T15:16:24+09:00",
-      "processed_at": "2026-12-18T23:41:10.646655+09:00",
+      "processed_at": "2026-12-19T05:26:16.728867+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -291,13 +297,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 28.5,
+      "viral_score": 23.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-18T17:21:26+09:00",
-      "processed_at": "2026-12-18T23:40:43.265315+09:00",
+      "processed_at": "2026-12-19T05:25:52.998769+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -319,6 +325,61 @@
     }
   ],
   "feed": [
+    {
+      "uid": "407538928b8220816abe8820eb9c2e28",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.mt.co.kr/future/2026/12/19/2026121812573422942",
+      "title": "'태국판 배민' 의료 슈퍼앱으로 파격행보…약 배송부터 비대면 진료까지새 창 열림",
+      "summary": "'태국판 배민' 의료 슈퍼앱으로 파격행보…약 배송부터 비대면 진료까지새 창 열림 [편집자주] '글로벌 스타트업씬'은 한주간 발생한 주요 글로벌 VC(벤처캐피탈) 및 스타트업 소식을 전달하는",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 34.5,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-19T05:02:05+09:00",
+      "processed_at": "2026-12-19T05:25:42.383807+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "5c719c3b76ecf73f96e41be3bedf141d",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=425287",
+      "title": "중국 배달앱 ‘수저 안 받기’ 기본값에 주문 비중 648% 증가새 창 열림",
+      "summary": "중국 배달앱 ‘수저 안 받기’ 기본값에 주문 비중 648% 증가새 창 열림 1%포인트 상승…포인트 효과는 제한적 중국 배달 플랫폼 어러머(Ele",
+      "sentiment": "neutral",
+      "tags": [
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 33.9,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-19T04:30:49+09:00",
+      "processed_at": "2026-12-19T05:26:08.276341+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
     {
       "uid": "8918e49395bf9160085ff65c3e383de9",
       "brand": "배달앱 일반",
@@ -345,8 +406,13 @@
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 1,
+      "duplicate_count": 2,
       "duplicates": [
+        {
+          "title": "아산시의회 유수영 의원, \"공공배달앱으로 소상공인 경영 안정 도와야\"새 창 열림",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612180167",
+          "channel": "네이버뉴스"
+        },
         {
           "title": "유수영 아산시의원, 공공배달앱 실질적인 활성화 촉구새 창 열림",
           "url": "https://www.newstnt.com/news/articleView.html?idxno=734974",
@@ -382,13 +448,13 @@
       "duplicate_count": 4,
       "duplicates": [
         {
-          "title": "배달의민족, '배민커넥트 연말결산' 진행새 창 열림",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364701",
+          "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
           "channel": "네이버뉴스"
         },
         {
-          "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
-          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
+          "title": "배달의민족, '배민커넥트 연말결산' 진행새 창 열림",
+          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364701",
           "channel": "네이버뉴스"
         },
         {
@@ -510,13 +576,13 @@
         "#기업·정책",
         "#감동·긍정"
       ],
-      "viral_score": 40.1,
+      "viral_score": 33.7,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-18T16:51:02+09:00",
-      "processed_at": "2026-12-18T23:40:54.599341+09:00",
+      "processed_at": "2026-12-19T05:26:02.864376+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -538,7 +604,7 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 34.7,
+      "viral_score": 31.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -546,7 +612,7 @@
         "라이더"
       ],
       "published_at": "2026-12-17T20:08:37+09:00",
-      "processed_at": "2026-12-18T23:41:16.888095+09:00",
+      "processed_at": "2026-12-19T05:26:19.418116+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -589,7 +655,7 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 9,
+      "duplicate_count": 8,
       "duplicates": [
         {
           "title": "우아한형제들, 외식업주 송년 행사 '배민프렌즈의 밤' 개최새 창 열림",
@@ -609,11 +675,6 @@
         {
           "title": "[Biz 포커스] 우아한형제들, 16년 만에 '배민'으로…종합 커머스 도약 신...새 창 열림",
           "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103352",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[IT클로즈업] 우아한형제들, 왜 ‘배민’으로 바꾸나…‘배민 2.0’에 담...새 창 열림",
-          "url": "https://www.ddaily.co.kr/page/view/2026121616380336950",
           "channel": "네이버뉴스"
         },
         {
@@ -667,41 +728,6 @@
       "duplicates": []
     },
     {
-      "uid": "ce2ca8f0044afaf5132b8bde145e6368",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.naeil.com/news/read/610978?ref=naver",
-      "title": "영세가맹점 ‘배민·11번가 수수료 부담’ 여전새 창 열림",
-      "summary": "영세가맹점 ‘배민·11번가 수수료 부담’ 여전새 창 열림 금융당국이 소상공인 결제수수료 부담을 줄이기 위해 전자금융업계에 자율적인 수수료 체계 개선을 요구했지만 일부",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#점주·자영업",
-        "#소비자반응"
-      ],
-      "viral_score": 71.3,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-03T13:00:04+09:00",
-      "processed_at": "2026-12-03T14:58:50.354945+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림",
-          "url": "https://biz.sbs.co.kr/article_hub/20000353764?division=NAVER",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "36344ac5fcd39acd8ec8d3329c3502ae",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -714,13 +740,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 29.5,
+      "viral_score": 25.3,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-18T15:16:24+09:00",
-      "processed_at": "2026-12-18T23:41:10.646655+09:00",
+      "processed_at": "2026-12-19T05:26:16.728867+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -740,15 +766,15 @@
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
-        "#점주·자영업"
+        "#소비자반응"
       ],
-      "viral_score": 31.9,
+      "viral_score": 28.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-18T11:00:17+09:00",
-      "processed_at": "2026-12-18T23:42:17.531355+09:00",
+      "processed_at": "2026-12-19T05:27:05.532937+09:00",
       "views": 0,
       "comments": 19,
       "matched_keywords": [
@@ -910,25 +936,25 @@
       ]
     },
     {
-      "uid": "674efbddc592d61ab16319a51bcd6c9a",
+      "uid": "f0ad2ce053928e70bcf8da53609cf777",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.nocutnews.co.kr/news/6623048?utm_source=naver&utm_medium=article&utm_campaign=20261216195328",
-      "title": "\"집회로 불안·공포 가중\"…청담르엘, 배민·쿠팡에도 공문새 창 열림",
-      "summary": "\"집회로 불안·공포 가중\"…청담르엘, 배민·쿠팡에도 공문새 창 열림 배달 라이더 출입 제한으로 '갑질 논란'에 휩싸인 서울 강남구 청담르엘 아파트가 배달 플랫폼 업체인 배달의민",
+      "url": "http://www.inews24.com/view/2038798",
+      "title": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림",
+      "summary": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림 17일 연합뉴스 보도에 따르면 청담동 아파트 입주자대표회의는 이날 내부 공지를 통해 배달 애플리케이션 운영사",
       "sentiment": "negative",
       "tags": [
-        "#라이더",
         "#소비자반응",
+        "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 44.9,
+      "viral_score": 46.1,
       "status": "Stable",
       "stakeholders": [
-        "라이더"
+        "소비자"
       ],
-      "published_at": "2026-12-16T19:52:28+09:00",
-      "processed_at": "2026-12-17T17:03:38.237336+09:00",
+      "published_at": "2026-12-17T20:44:46+09:00",
+      "processed_at": "2026-12-18T16:38:11.507805+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -937,8 +963,8 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림",
-          "url": "http://www.inews24.com/view/2038798",
+          "title": "\"집회로 불안·공포 가중\"…청담르엘, 배민·쿠팡에도 공문새 창 열림",
+          "url": "https://www.nocutnews.co.kr/news/6623048?utm_source=naver&utm_medium=article&utm_campaign=20261216195328",
           "channel": "네이버뉴스"
         }
       ]
@@ -1082,13 +1108,13 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 56.2,
+      "viral_score": 53.8,
       "status": "Rising",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-17T10:55:10+09:00",
-      "processed_at": "2026-12-18T23:40:48.189514+09:00",
+      "processed_at": "2026-12-19T05:25:57.386360+09:00",
       "views": 0,
       "comments": 42,
       "matched_keywords": [
@@ -1178,13 +1204,13 @@
         "#서비스·품질",
         "#기업·정책"
       ],
-      "viral_score": 29.9,
+      "viral_score": 28.5,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-16T21:50:28+09:00",
-      "processed_at": "2026-12-18T23:41:23.401091+09:00",
+      "processed_at": "2026-12-19T05:26:24.878396+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1417,17 +1443,17 @@
       "sentiment": "negative",
       "tags": [
         "#가격·수수료",
-        "#점주·자영업",
-        "#기업·정책"
+        "#서비스·품질",
+        "#점주·자영업"
       ],
-      "viral_score": 25.4,
+      "viral_score": 25.0,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-15T17:30:09+09:00",
-      "processed_at": "2026-12-18T23:42:13.117052+09:00",
+      "processed_at": "2026-12-19T05:27:01.648771+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1477,14 +1503,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 11.1,
+      "viral_score": 10.9,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-15T09:38:37+09:00",
-      "processed_at": "2026-12-18T23:42:04.027654+09:00",
+      "processed_at": "2026-12-19T05:26:53.912825+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -3611,6 +3637,35 @@
       "comments": 0,
       "matched_keywords": [
         "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "ce2ca8f0044afaf5132b8bde145e6368",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.naeil.com/news/read/610978?ref=naver",
+      "title": "영세가맹점 ‘배민·11번가 수수료 부담’ 여전새 창 열림",
+      "summary": "영세가맹점 ‘배민·11번가 수수료 부담’ 여전새 창 열림 금융당국이 소상공인 결제수수료 부담을 줄이기 위해 전자금융업계에 자율적인 수수료 체계 개선을 요구했지만 일부",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#소비자반응"
+      ],
+      "viral_score": 71.3,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-03T13:00:04+09:00",
+      "processed_at": "2026-12-03T14:58:50.354945+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -8975,87 +9030,59 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "2a6823922aa8141f84df4e34e6b3b6f2",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.thedailypost.kr/news/articleView.html?idxno=116814",
-      "title": "배민, 던킨 피스타치오 신메뉴 포함한 전용 기획팩 단독 선보여새 창 열림",
-      "summary": "배민, 던킨 피스타치오 신메뉴 포함한 전용 기획팩 단독 선보여새 창 열림 우아한형제들은 \"오는 29일까지 던킨의 인기 메뉴와 신제품을 결합한 '던킨 두바이 도넛팩'을 배민에서 단독 ",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 48.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-10T21:41:16+09:00",
-      "processed_at": "2026-11-11T04:07:08.973591+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "1de28fb1ad4f6392da69c6864bec3651",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.kyeongin.com/article/1774481",
-      "title": "배달앱의 ‘서비스 전환’ 강요… 소상공인 생존권까지 흔들었다새 창 열림",
-      "summary": "배달앱의 ‘서비스 전환’ 강요… 소상공인 생존권까지 흔들었다새 창 열림 쿠팡·배민에 6천억대 과징금 최혜대우 요구에 가격 결정 침해 광고 끊으면 노출축소 등 불이익 4년새 입점업체",
-      "sentiment": "negative",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#소비자반응"
-      ],
-      "viral_score": 59.6,
-      "status": "Rising",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-11-10T19:26:33+09:00",
-      "processed_at": "2026-11-11T04:07:41.216693+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
         {
-          "uid": "25613da0a464efb24e65d88cd683f8c3",
+          "uid": "407538928b8220816abe8820eb9c2e28",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364701",
-          "title": "배달의민족, '배민커넥트 연말결산' 진행새 창 열림",
-          "summary": "배달의민족, '배민커넥트 연말결산' 진행새 창 열림 배달의민족, '배민커넥트 연말결산' 진행 배달의민족이 배민커넥트 라이더와 한 해를 함께 돌아보고 감사를 전하",
+          "url": "https://www.mt.co.kr/future/2026/12/19/2026121812573422942",
+          "title": "'태국판 배민' 의료 슈퍼앱으로 파격행보…약 배송부터 비대면 진료까지새 창 열림",
+          "summary": "'태국판 배민' 의료 슈퍼앱으로 파격행보…약 배송부터 비대면 진료까지새 창 열림 [편집자주] '글로벌 스타트업씬'은 한주간 발생한 주요 글로벌 VC(벤처캐피탈) 및 스타트업 소식을 전달하는",
+          "sentiment": "neutral",
+          "tags": [
+            "#서비스·품질",
+            "#마케팅·광고",
+            "#기업·정책"
+          ],
+          "viral_score": 34.5,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-12-19T05:02:05+09:00",
+          "processed_at": "2026-12-19T05:25:42.383807+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
+          "uid": "23fea7219d8b2bc616ee74a1f4d58544",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
+          "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
+          "summary": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림 우아한청년들 관계자는 \"앞으로도 동반성장 파트너인 라이더들이 자부심을 느끼고 새해에도 안전운행을 이어갈 수 ",
           "sentiment": "positive",
           "tags": [
             "#서비스·품질",
             "#라이더",
-            "#감동·긍정"
+            "#기업·정책"
           ],
-          "viral_score": 53.9,
-          "status": "Rising",
+          "viral_score": 36.2,
+          "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
-          "published_at": "2026-12-18T21:06:13+09:00",
-          "processed_at": "2026-12-18T23:40:33.662107+09:00",
+          "published_at": "2026-12-18T10:34:07+09:00",
+          "processed_at": "2026-12-19T05:26:56.311533+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9064,8 +9091,8 @@
           "duplicate_count": 3,
           "duplicates": [
             {
-              "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
-              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
+              "title": "배달의민족, '배민커넥트 연말결산' 진행새 창 열림",
+              "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364701",
               "channel": "네이버뉴스"
             },
             {
@@ -9093,13 +9120,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 28.5,
+          "viral_score": 23.9,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-18T17:21:26+09:00",
-          "processed_at": "2026-12-18T23:40:43.265315+09:00",
+          "processed_at": "2026-12-19T05:25:52.998769+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9120,34 +9147,6 @@
           ]
         },
         {
-          "uid": "dcb223a2be77aba5e6a620d4b17f775c",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://biz.sbs.co.kr/article_hub/20000353764?division=NAVER",
-          "title": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림",
-          "summary": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림 금융감독원이 내년 쇼핑몰과 배달앱 등으로 미사용 충전금 환급 대책을 확대하고, 소비자 의사와 달리 환불금을 ",
-          "sentiment": "neutral",
-          "tags": [
-            "#가격·수수료",
-            "#소비자반응",
-            "#기업·정책"
-          ],
-          "viral_score": 29.6,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-18T15:22:00+09:00",
-          "processed_at": "2026-12-18T23:41:04.005281+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
           "uid": "36344ac5fcd39acd8ec8d3329c3502ae",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
@@ -9160,13 +9159,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 29.5,
+          "viral_score": 25.3,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-18T15:16:24+09:00",
-          "processed_at": "2026-12-18T23:41:10.646655+09:00",
+          "processed_at": "2026-12-19T05:26:16.728867+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9188,41 +9187,13 @@
             "#라이더",
             "#기업·정책"
           ],
-          "viral_score": 22.0,
+          "viral_score": 18.8,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-18T08:42:24+09:00",
-          "processed_at": "2026-12-18T23:42:09.729493+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "f0ad2ce053928e70bcf8da53609cf777",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "http://www.inews24.com/view/2038798",
-          "title": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림",
-          "summary": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림 17일 연합뉴스 보도에 따르면 청담동 아파트 입주자대표회의는 이날 내부 공지를 통해 배달 애플리케이션 운영사",
-          "sentiment": "neutral",
-          "tags": [
-            "#소비자반응",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 21.7,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-17T20:44:46+09:00",
-          "processed_at": "2026-12-18T23:41:13.722290+09:00",
+          "processed_at": "2026-12-19T05:26:58.692459+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9244,13 +9215,13 @@
             "#소비자반응",
             "#기업·정책"
           ],
-          "viral_score": 56.2,
+          "viral_score": 53.8,
           "status": "Rising",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-17T10:55:10+09:00",
-          "processed_at": "2026-12-18T23:40:48.189514+09:00",
+          "processed_at": "2026-12-19T05:25:57.386360+09:00",
           "views": 0,
           "comments": 42,
           "matched_keywords": [
@@ -9272,13 +9243,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 14.7,
+          "viral_score": 13.7,
           "status": "Stable",
           "stakeholders": [
             "점주"
           ],
           "published_at": "2026-12-17T06:00:00+09:00",
-          "processed_at": "2026-12-18T23:41:20.159074+09:00",
+          "processed_at": "2026-12-19T05:26:22.160208+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9288,14 +9259,14 @@
           "duplicates": []
         }
       ],
-      "total": 8,
-      "avg_score": 32.0,
+      "total": 7,
+      "avg_score": 29.5,
       "ratio": {
-        "negative": 12,
-        "positive": 12,
-        "neutral": 75
+        "negative": 14,
+        "positive": 14,
+        "neutral": 71
       },
-      "mentions": 15
+      "mentions": 14
     },
     "coupang": {
       "issues": [
@@ -9312,13 +9283,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 28.3,
+          "viral_score": 23.7,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-18T17:05:00+09:00",
-          "processed_at": "2026-12-18T23:40:51.587830+09:00",
+          "processed_at": "2026-12-19T05:26:00.291430+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9340,13 +9311,13 @@
             "#기업·정책",
             "#감동·긍정"
           ],
-          "viral_score": 40.1,
+          "viral_score": 33.7,
           "status": "Stable",
           "stakeholders": [
             "점주"
           ],
           "published_at": "2026-12-18T16:51:02+09:00",
-          "processed_at": "2026-12-18T23:40:54.599341+09:00",
+          "processed_at": "2026-12-19T05:26:02.864376+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9357,7 +9328,7 @@
         }
       ],
       "total": 2,
-      "avg_score": 34.2,
+      "avg_score": 28.7,
       "ratio": {
         "negative": 0,
         "positive": 50,
