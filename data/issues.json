@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-18T10:16:05.286862+09:00",
+  "updated_at": "2026-12-18T16:38:58.625110+09:00",
   "hot": [
+    {
+      "uid": "c68dfad92371591f6d65d51f68096515",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889738",
+      "title": "배달앱·온라인플랫폼 신뢰 '뚝'…41개 시장 소비자 평가 64.5점새 창 열림",
+      "summary": "배달앱·온라인플랫폼 신뢰 '뚝'…41개 시장 소비자 평가 64 특히 배달앱 등 온라인플랫폼에 대한 평가가 크게 떨어졌다",
+      "sentiment": "negative",
+      "tags": [
+        "#서비스·품질",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 62.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-18T15:34:59+09:00",
+      "processed_at": "2026-12-18T16:38:09.202421+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
     {
       "uid": "1582e1697b5fdfc5a1c6652690aa4c1d",
       "brand": "배달의민족",
@@ -14,15 +42,15 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 63.2,
+      "viral_score": 59.5,
       "status": "Rising",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-17T10:55:10+09:00",
-      "processed_at": "2026-12-18T10:14:56.194539+09:00",
+      "processed_at": "2026-12-18T16:38:04.433165+09:00",
       "views": 0,
-      "comments": 35,
+      "comments": 39,
       "matched_keywords": [
         "배달의민족"
       ],
@@ -30,55 +58,35 @@
       "duplicates": []
     },
     {
-      "uid": "4b17413edf3c24e9c55478e6cdfd51ed",
+      "uid": "23fea7219d8b2bc616ee74a1f4d58544",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572017",
-      "title": "우아한청년들, '2026 배민커넥트 연말결산' 진행…라이더 감사 선물 확대새 창 열림",
-      "summary": "우아한청년들, '2026 배민커넥트 연말결산' 진행…라이더 감사 선물 확대새 창 열림 |중앙이코노미뉴스 최경서 기자|배민커넥트 연말결산 포스터",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
+      "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
+      "summary": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림 우아한청년들 관계자는 \"앞으로도 동반성장 파트너인 라이더들이 자부심을 느끼고 새해에도 안전운행을 이어갈 수 ",
       "sentiment": "positive",
       "tags": [
+        "#서비스·품질",
         "#라이더",
-        "#기업·정책",
-        "#감동·긍정"
+        "#기업·정책"
       ],
-      "viral_score": 56.8,
-      "status": "Rising",
+      "viral_score": 49.0,
+      "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
-      "published_at": "2026-12-18T09:30:00+09:00",
-      "processed_at": "2026-12-18T10:14:52.914823+09:00",
+      "published_at": "2026-12-18T10:34:07+09:00",
+      "processed_at": "2026-12-18T16:38:48.761199+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 5,
+      "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "“올해 내가 배달한 음식값은 얼마?”…배민, 라이더 연말결산 진행새 창 열림",
-          "url": "https://www.etnews.com/20261218000108",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "우아한청년들, 배민 라이더 1년 돌아보는 '배민커넥트 연말결산'새 창 열림",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318008",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "올해 난 어떤 라이더였을까?…배민, ‘배민커넥트 연말결산’ 진행새 창 열림",
-          "url": "https://www.inthenews.co.kr/news/article.html?no=96098",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "\"나는 아침밥 보안관\"…배민, 라이더 2026년 배달 기록 결산새 창 열림",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914464",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 라이더 연말결산 진행…올해의 라이더 2000명 선정새 창 열림",
-          "url": "https://zdnet.co.kr/view/?no=20261218090306",
+          "title": "배민, '배민커넥트 연말결산' 실시새 창 열림",
+          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330572",
           "channel": "네이버뉴스"
         }
       ]
@@ -96,51 +104,17 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 53.0,
-      "status": "Rising",
+      "viral_score": 46.1,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-17T20:44:46+09:00",
-      "processed_at": "2026-12-18T10:15:05.650431+09:00",
+      "processed_at": "2026-12-18T16:38:11.507805+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "청담르엘 '배달 갑질' 논란에…국토부, 배민·쿠팡이츠 만난다새 창 열림",
-          "url": "https://www.dailian.co.kr/news/view/1728847/?sc=Naver",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "d28ac449e4a8448c2269a15c7f2edd5c",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.sisaweek.com/news/articleView.html?idxno=239603",
-      "title": "청담르엘 '배달 갈등' 고조… 배달앱의 깊어지는 고민새 창 열림",
-      "summary": "청담르엘 '배달 갈등' 고조… 배달앱의 깊어지는 고민새 창 열림 시사위크=권정두 기자 배달 오토바이에 대해 출입금지 조치를 내린 서울 강남의 한 아파트단지를 둘러싼 논란 및",
-      "sentiment": "negative",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 48.4,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-12-17T16:38:43+09:00",
-      "processed_at": "2026-12-18T10:15:50.882681+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -158,7 +132,7 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 47.1,
+      "viral_score": 40.3,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -166,77 +140,70 @@
         "라이더"
       ],
       "published_at": "2026-12-17T20:08:37+09:00",
-      "processed_at": "2026-12-18T10:15:12.710032+09:00",
+      "processed_at": "2026-12-18T16:38:13.591313+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족",
         "쿠팡이츠"
       ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "d06176aa1b5ce8d6b5a0cdce4dbdb95e",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=331931",
-      "title": "쿠팡이츠, 장보기·쇼핑에 노브랜드 입점…첫 주문 최대 5천원 할인새 창 열림",
-      "summary": "쿠팡이츠, 장보기·쇼핑에 노브랜드 입점…첫 주문 최대 5천원 할인새 창 열림 쿠팡이츠 '장보기·쇼핑' 서비스에 노브랜드가 새롭게 입점했다",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 35.7,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-18T08:19:54+09:00",
-      "processed_at": "2026-12-18T10:15:00.891488+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "쿠팡이츠에 노브랜드 입점… 156개 매장서 퀵배달새 창 열림",
-          "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256100",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, 노브랜드 156곳 입점…장보기 상품군 확대새 창 열림",
-          "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52157",
+          "title": "'천룡인 아파트' 논란에 민주당 \"배민·쿠팡이츠, 숨지 말라\"새 창 열림",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295565&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "a5bed8b975867a8fece674a7cfdc23bf",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501379",
-      "title": "간판 바꾸는 우아한형제들, 배달의민족 2.0 [뉴스Q]새 창 열림",
-      "summary": "간판 바꾸는 우아한형제들, 배달의민족 2 0 [뉴스Q]새 창 열림",
-      "sentiment": "negative",
+      "uid": "a805bc6831f43932883d7e56cdb9ad4a",
+      "brand": "배달앱 일반",
+      "channel": "클리앙",
+      "url": "https://www.clien.net/service/board/park/19310317",
+      "title": "특정 아파트 배달비 추가요금을 도입하는 게 맞을지",
+      "summary": "특정 아파트 배달비 추가요금을 도입하는 게 맞을지 요즘 일부 아파트에서 배달 오토바이 진입이 안되면서 갈등이 생기고 있습니다",
+      "sentiment": "neutral",
       "tags": [
         "#가격·수수료",
-        "#소비자반응",
-        "#기업·정책"
+        "#서비스·품질",
+        "#점주·자영업"
       ],
-      "viral_score": 35.7,
+      "viral_score": 37.5,
       "status": "Stable",
       "stakeholders": [
-        "소비자",
-        "라이더"
+        "소비자"
       ],
-      "published_at": "2026-12-17T14:22:36+09:00",
-      "processed_at": "2026-12-18T10:16:00.932692+09:00",
+      "published_at": "2026-12-18T11:00:17+09:00",
+      "processed_at": "2026-12-18T16:38:58.622994+09:00",
+      "views": 0,
+      "comments": 19,
+      "matched_keywords": [
+        "배달비"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "1fff3703880910a8b1df25ce34e4463d",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46527",
+      "title": "우아한형제들, 16년 만에 '배민'으로 사명 변경… 김범석 대표 \"고객 경...새 창 열림",
+      "summary": "우아한형제들, 16년 만에 '배민'으로 사명 변경… 김범석 대표 \"고객 경 \"점점 풀어야 할 문제는 복잡해지고 있지만, 고객 경험 만큼은 단순해야 한다",
+      "sentiment": "neutral",
+      "tags": [
+        "#소비자반응",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 37.4,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-18T16:17:56+09:00",
+      "processed_at": "2026-12-18T16:37:57.005639+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -245,18 +212,18 @@
       "duplicate_count": 7,
       "duplicates": [
         {
-          "title": "[이슈+] 우아한형제들은 왜 이름까지 바꾸나…‘배민 2.0’에 담긴 청사...새 창 열림",
-          "url": "https://www.ekn.kr/web/view.php?key=20261217028164767",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "우아한형제들, '배민'으로 사명 전격 변경…새 정체성 공개새 창 열림",
-          "url": "http://www.bizwnews.com/news/articleView.html?idxno=155588",
+          "title": "[Biz 포커스] 우아한형제들, 16년 만에 '배민'으로…종합 커머스 도약 신...새 창 열림",
+          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103352",
           "channel": "네이버뉴스"
         },
         {
           "title": "[IT클로즈업] 우아한형제들, 왜 ‘배민’으로 바꾸나…‘배민 2.0’에 담...새 창 열림",
           "url": "https://www.ddaily.co.kr/page/view/2026121616380336950",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "우아한형제들, '배민'으로 사명 전격 변경…새 정체성 공개새 창 열림",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=155588",
           "channel": "네이버뉴스"
         },
         {
@@ -282,6 +249,62 @@
       ]
     },
     {
+      "uid": "dcb223a2be77aba5e6a620d4b17f775c",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://biz.sbs.co.kr/article_hub/20000353764?division=NAVER",
+      "title": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림",
+      "summary": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림 간편결제 서비스를 이용하다 보면 충전해 놓고 잊어버리는 돈이 적지 않은데요",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#기업·정책"
+      ],
+      "viral_score": 36.4,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-18T15:22:00+09:00",
+      "processed_at": "2026-12-18T16:37:59.066171+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "36344ac5fcd39acd8ec8d3329c3502ae",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.mt.co.kr/industry/2026/12/18/2026121813063666939",
+      "title": "쿠팡만 때렸다?…美기업 앞에서 배민·네이버 꺼낸 공정위원장새 창 열림",
+      "summary": "…美기업 앞에서 배민·네이버 꺼낸 공정위원장새 창 열림 주병기 공정거래위원장이 미국 기업인들 앞에서 쿠팡을 겨냥한 표적 조사 논란을 정면으로 반박했다",
+      "sentiment": "neutral",
+      "tags": [
+        "#소비자반응",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 36.3,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-18T15:16:24+09:00",
+      "processed_at": "2026-12-18T16:38:01.343335+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
       "uid": "9615077b3ea9a8d43734845529862991",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
@@ -294,13 +317,161 @@
         "#서비스·품질",
         "#기업·정책"
       ],
-      "viral_score": 34.8,
+      "viral_score": 32.1,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-16T21:50:28+09:00",
-      "processed_at": "2026-12-18T10:15:17.638365+09:00",
+      "processed_at": "2026-12-18T16:38:18.162072+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    }
+  ],
+  "feed": [
+    {
+      "uid": "bb81cd7499ea7d8aec884e7ac695baf2",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001396_37004.html",
+      "title": "\"냄새나잖아!\" 5년 묵은 '천룡인'도‥'배민·쿠팡이츠' 뒷짐만새 창 열림",
+      "summary": "\" 5년 묵은 '천룡인'도‥'배민·쿠팡이츠' 뒷짐만새 창 열림 기사들이 배달을 거절해도, 등급에 반영하지 않거나, 조건을 지켜주면 수수료를 더 주거나, 경비초소 등 '공동",
+      "sentiment": "negative",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 40.3,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-12-17T20:08:37+09:00",
+      "processed_at": "2026-12-18T16:38:13.591313+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "'천룡인 아파트' 논란에 민주당 \"배민·쿠팡이츠, 숨지 말라\"새 창 열림",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295565&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "f11f3dbbc8a64a7ab412525d5feda10c",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.lawissue.co.kr/view.php?ud=20261216203611428204ead0791_12",
+      "title": "우아한형제들, 사명 ‘배민’으로 변경…내년 1월부터 적용새 창 열림",
+      "summary": "우아한형제들, 사명 ‘배민’으로 변경…내년 1월부터 적용새 창 열림 배차 소요 시간이 25% 단축됐고, 배달 지연이 장기화한 주문 건수는 절반으로 줄었다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#마케팅·광고"
+      ],
+      "viral_score": 39.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-12-16T20:36:52+09:00",
+      "processed_at": "2026-12-17T03:41:20.870017+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 10,
+      "duplicates": [
+        {
+          "title": "우아한형제들, 16년 만에 '배민'으로 사명 변경… 김범석 대표 \"고객 경...새 창 열림",
+          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46527",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "우아한형제들, 외식업주 송년 행사 '배민프렌즈의 밤' 개최새 창 열림",
+          "url": "https://www.cstimes.com/news/articleView.html?idxno=730995",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "[유통 브리핑] 쿠팡이츠·우아한형제들·NS홈쇼핑새 창 열림",
+          "url": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92311",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "[이슈+] 우아한형제들은 왜 이름까지 바꾸나…‘배민 2.0’에 담긴 청사...새 창 열림",
+          "url": "https://www.ekn.kr/web/view.php?key=20261217028164767",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "[Biz 포커스] 우아한형제들, 16년 만에 '배민'으로…종합 커머스 도약 신...새 창 열림",
+          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103352",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "[IT클로즈업] 우아한형제들, 왜 ‘배민’으로 바꾸나…‘배민 2.0’에 담...새 창 열림",
+          "url": "https://www.ddaily.co.kr/page/view/2026121616380336950",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "우아한형제들, 기업·서비스 브랜드 일원화..‘배민’으로 사명 변경새 창 열림",
+          "url": "https://kpenews.com/View.aspx?No=4361511",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "\"우아한형제들 '배민’으로 새출발한다\"…김범석 대표, “고객의 경험은...새 창 열림",
+          "url": "https://www.seoultimes.news/news/article.html?no=2000103615",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "[유통브리핑] 우아한형제들, 사명 '배민'으로 변경 외새 창 열림",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646028",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "우아한형제들, 사명 '배민'으로 변경...내년부터 순차 적용새 창 열림",
+          "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108892",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "c68dfad92371591f6d65d51f68096515",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889738",
+      "title": "배달앱·온라인플랫폼 신뢰 '뚝'…41개 시장 소비자 평가 64.5점새 창 열림",
+      "summary": "배달앱·온라인플랫폼 신뢰 '뚝'…41개 시장 소비자 평가 64 특히 배달앱 등 온라인플랫폼에 대한 평가가 크게 떨어졌다",
+      "sentiment": "negative",
+      "tags": [
+        "#서비스·품질",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 62.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-18T15:34:59+09:00",
+      "processed_at": "2026-12-18T16:38:09.202421+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -310,53 +481,26 @@
       "duplicates": []
     },
     {
-      "uid": "c694c72025c2ecc42822e98200a2a1ba",
+      "uid": "ce2ca8f0044afaf5132b8bde145e6368",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850048.html",
-      "title": "\"2026년 배달한 주문 금액 합계는?\" 배민, 올해의 라이더 2천명 선발새 창 열림",
-      "summary": "\"2026년 배달한 주문 금액 합계는 \" 배민, 올해의 라이더 2천명 선발새 창 열림",
-      "sentiment": "neutral",
+      "url": "https://www.naeil.com/news/read/610978?ref=naver",
+      "title": "영세가맹점 ‘배민·11번가 수수료 부담’ 여전새 창 열림",
+      "summary": "영세가맹점 ‘배민·11번가 수수료 부담’ 여전새 창 열림 금융당국이 소상공인 결제수수료 부담을 줄이기 위해 전자금융업계에 자율적인 수수료 체계 개선을 요구했지만 일부",
+      "sentiment": "negative",
       "tags": [
-        "#라이더",
-        "#기업·정책"
+        "#가격·수수료",
+        "#점주·자영업",
+        "#소비자반응"
       ],
-      "viral_score": 34.7,
-      "status": "Stable",
+      "viral_score": 71.3,
+      "status": "Rising",
       "stakeholders": [
         "소비자",
-        "라이더"
+        "점주"
       ],
-      "published_at": "2026-12-18T09:57:34+09:00",
-      "processed_at": "2026-12-18T10:14:36.670498+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "ceb0a45913ef438f36c3519bbd689801",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324144",
-      "title": "배민 라이더 1년 활동 한눈에, 활동 기록·라이더 유형 공개새 창 열림",
-      "summary": "배민 라이더 1년 활동 한눈에, 활동 기록·라이더 유형 공개새 창 열림 배달의민족의 물류 서비스를 전담하는 우아한청년들은 오는 2027년 1월 3일까지 17일간 배민커넥트 앱에서 ",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#마케팅·광고"
-      ],
-      "viral_score": 34.6,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-12-18T09:55:36+09:00",
-      "processed_at": "2026-12-18T10:14:39.109962+09:00",
+      "published_at": "2026-12-03T13:00:04+09:00",
+      "processed_at": "2026-12-03T14:58:50.354945+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -365,62 +509,32 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "배민 라이더에게 한 해 성적표 건넨다새 창 열림",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=761403",
+          "title": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림",
+          "url": "https://biz.sbs.co.kr/article_hub/20000353764?division=NAVER",
           "channel": "네이버뉴스"
         }
       ]
-    }
-  ],
-  "feed": [
-    {
-      "uid": "c694c72025c2ecc42822e98200a2a1ba",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850048.html",
-      "title": "\"2026년 배달한 주문 금액 합계는?\" 배민, 올해의 라이더 2천명 선발새 창 열림",
-      "summary": "\"2026년 배달한 주문 금액 합계는 \" 배민, 올해의 라이더 2천명 선발새 창 열림",
-      "sentiment": "neutral",
-      "tags": [
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 34.7,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "라이더"
-      ],
-      "published_at": "2026-12-18T09:57:34+09:00",
-      "processed_at": "2026-12-18T10:14:36.670498+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     },
     {
-      "uid": "ceb0a45913ef438f36c3519bbd689801",
+      "uid": "36344ac5fcd39acd8ec8d3329c3502ae",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324144",
-      "title": "배민 라이더 1년 활동 한눈에, 활동 기록·라이더 유형 공개새 창 열림",
-      "summary": "배민 라이더 1년 활동 한눈에, 활동 기록·라이더 유형 공개새 창 열림 배달의민족의 물류 서비스를 전담하는 우아한청년들은 오는 2027년 1월 3일까지 17일간 배민커넥트 앱에서 ",
+      "url": "https://www.mt.co.kr/industry/2026/12/18/2026121813063666939",
+      "title": "쿠팡만 때렸다?…美기업 앞에서 배민·네이버 꺼낸 공정위원장새 창 열림",
+      "summary": "…美기업 앞에서 배민·네이버 꺼낸 공정위원장새 창 열림 주병기 공정거래위원장이 미국 기업인들 앞에서 쿠팡을 겨냥한 표적 조사 논란을 정면으로 반박했다",
       "sentiment": "neutral",
       "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#마케팅·광고"
+        "#소비자반응",
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 34.6,
+      "viral_score": 36.3,
       "status": "Stable",
       "stakeholders": [
-        "라이더"
+        "소비자"
       ],
-      "published_at": "2026-12-18T09:55:36+09:00",
-      "processed_at": "2026-12-18T10:14:39.109962+09:00",
+      "published_at": "2026-12-18T15:16:24+09:00",
+      "processed_at": "2026-12-18T16:38:01.343335+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -454,34 +568,103 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 5,
+      "duplicate_count": 2,
       "duplicates": [
         {
-          "title": "“올해 내가 배달한 음식값은 얼마?”…배민, 라이더 연말결산 진행새 창 열림",
-          "url": "https://www.etnews.com/20261218000108",
+          "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
           "channel": "네이버뉴스"
         },
         {
-          "title": "우아한청년들, 배민 라이더 1년 돌아보는 '배민커넥트 연말결산'새 창 열림",
-          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318008",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "올해 난 어떤 라이더였을까?…배민, ‘배민커넥트 연말결산’ 진행새 창 열림",
-          "url": "https://www.inthenews.co.kr/news/article.html?no=96098",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "\"나는 아침밥 보안관\"…배민, 라이더 2026년 배달 기록 결산새 창 열림",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914464",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 라이더 연말결산 진행…올해의 라이더 2000명 선정새 창 열림",
-          "url": "https://zdnet.co.kr/view/?no=20261218090306",
+          "title": "배민, '배민커넥트 연말결산' 실시새 창 열림",
+          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330572",
           "channel": "네이버뉴스"
         }
       ]
+    },
+    {
+      "uid": "a805bc6831f43932883d7e56cdb9ad4a",
+      "brand": "배달앱 일반",
+      "channel": "클리앙",
+      "url": "https://www.clien.net/service/board/park/19310317",
+      "title": "특정 아파트 배달비 추가요금을 도입하는 게 맞을지",
+      "summary": "특정 아파트 배달비 추가요금을 도입하는 게 맞을지 요즘 일부 아파트에서 배달 오토바이 진입이 안되면서 갈등이 생기고 있습니다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#점주·자영업"
+      ],
+      "viral_score": 37.5,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-18T11:00:17+09:00",
+      "processed_at": "2026-12-18T16:38:58.622994+09:00",
+      "views": 0,
+      "comments": 19,
+      "matched_keywords": [
+        "배달비"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "c694c72025c2ecc42822e98200a2a1ba",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850048.html",
+      "title": "\"2026년 배달한 주문 금액 합계는?\" 배민, 올해의 라이더 2천명 선발새 창 열림",
+      "summary": "\"2026년 배달한 주문 금액 합계는 \" 배민, 올해의 라이더 2천명 선발새 창 열림",
+      "sentiment": "neutral",
+      "tags": [
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 34.7,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "라이더"
+      ],
+      "published_at": "2026-12-18T09:57:34+09:00",
+      "processed_at": "2026-12-18T10:14:36.670498+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "ceb0a45913ef438f36c3519bbd689801",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324144",
+      "title": "배민 라이더 1년 활동 한눈에, 활동 기록·라이더 유형 공개새 창 열림",
+      "summary": "배민 라이더 1년 활동 한눈에, 활동 기록·라이더 유형 공개새 창 열림 배달의민족의 물류 서비스를 전담하는 우아한청년들은 오는 2027년 1월 3일까지 17일간 배민커넥트 앱에서 ",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#라이더",
+        "#마케팅·광고"
+      ],
+      "viral_score": 34.6,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-18T09:55:36+09:00",
+      "processed_at": "2026-12-18T10:14:39.109962+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "5a5008b0fcc8c8f98623c0d0ea97bd77",
@@ -513,47 +696,6 @@
         {
           "title": "배민 라이더에게 한 해 성적표 건넨다새 창 열림",
           "url": "https://www.econovill.com/news/articleView.html?idxno=761403",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "c4467450f3a2cb574d407966f10ceec5",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93058",
-      "title": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없...새 창 열림",
-      "summary": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없 와우회원에게는 매 주문 배달비 무료 혜택이 적용된다",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 59.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-02T13:22:29+09:00",
-      "processed_at": "2026-12-02T14:43:05.193538+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠",
-        "배달비"
-      ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "쿠팡이츠, 장보기·쇼핑에 노브랜드 입점…첫 주문 최대 5천원 할인새 창 열림",
-          "url": "https://www.thepublic.kr/news/articleView.html?idxno=331931",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠, 노브랜드 156곳 입점…장보기 상품군 확대새 창 열림",
-          "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52157",
           "channel": "네이버뉴스"
         }
       ]
@@ -633,62 +775,26 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 53.0,
-      "status": "Rising",
+      "viral_score": 46.1,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-17T20:44:46+09:00",
-      "processed_at": "2026-12-18T10:15:05.650431+09:00",
+      "processed_at": "2026-12-18T16:38:11.507805+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
         {
           "title": "\"집회로 불안·공포 가중\"…청담르엘, 배민·쿠팡에도 공문새 창 열림",
           "url": "https://www.nocutnews.co.kr/news/6623048?utm_source=naver&utm_medium=article&utm_campaign=20261216195328",
           "channel": "네이버뉴스"
-        },
-        {
-          "title": "청담르엘 '배달 갑질' 논란에…국토부, 배민·쿠팡이츠 만난다새 창 열림",
-          "url": "https://www.dailian.co.kr/news/view/1728847/?sc=Naver",
-          "channel": "네이버뉴스"
         }
       ]
-    },
-    {
-      "uid": "bb81cd7499ea7d8aec884e7ac695baf2",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001396_37004.html",
-      "title": "\"냄새나잖아!\" 5년 묵은 '천룡인'도‥'배민·쿠팡이츠' 뒷짐만새 창 열림",
-      "summary": "\" 5년 묵은 '천룡인'도‥'배민·쿠팡이츠' 뒷짐만새 창 열림 기사들이 배달을 거절해도, 등급에 반영하지 않거나, 조건을 지켜주면 수수료를 더 주거나, 경비초소 등 '공동",
-      "sentiment": "negative",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 47.1,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-12-17T20:08:37+09:00",
-      "processed_at": "2026-12-18T10:15:12.710032+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     },
     {
       "uid": "1add92424ad4cdaa614c22f827496f11",
@@ -788,116 +894,6 @@
       ]
     },
     {
-      "uid": "f11f3dbbc8a64a7ab412525d5feda10c",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.lawissue.co.kr/view.php?ud=20261216203611428204ead0791_12",
-      "title": "우아한형제들, 사명 ‘배민’으로 변경…내년 1월부터 적용새 창 열림",
-      "summary": "우아한형제들, 사명 ‘배민’으로 변경…내년 1월부터 적용새 창 열림 배차 소요 시간이 25% 단축됐고, 배달 지연이 장기화한 주문 건수는 절반으로 줄었다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#마케팅·광고"
-      ],
-      "viral_score": 39.8,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-12-16T20:36:52+09:00",
-      "processed_at": "2026-12-17T03:41:20.870017+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 9,
-      "duplicates": [
-        {
-          "title": "우아한형제들, 외식업주 송년 행사 '배민프렌즈의 밤' 개최새 창 열림",
-          "url": "https://www.cstimes.com/news/articleView.html?idxno=730995",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[유통 브리핑] 쿠팡이츠·우아한형제들·NS홈쇼핑새 창 열림",
-          "url": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92311",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[이슈+] 우아한형제들은 왜 이름까지 바꾸나…‘배민 2.0’에 담긴 청사...새 창 열림",
-          "url": "https://www.ekn.kr/web/view.php?key=20261217028164767",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[Biz 포커스] 우아한형제들, 16년 만에 '배민'으로…종합 커머스 도약 신...새 창 열림",
-          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103352",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[IT클로즈업] 우아한형제들, 왜 ‘배민’으로 바꾸나…‘배민 2.0’에 담...새 창 열림",
-          "url": "https://www.ddaily.co.kr/page/view/2026121616380336950",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "우아한형제들, 기업·서비스 브랜드 일원화..‘배민’으로 사명 변경새 창 열림",
-          "url": "https://kpenews.com/View.aspx?No=4361511",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "\"우아한형제들 '배민’으로 새출발한다\"…김범석 대표, “고객의 경험은...새 창 열림",
-          "url": "https://www.seoultimes.news/news/article.html?no=2000103615",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[유통브리핑] 우아한형제들, 사명 '배민'으로 변경 외새 창 열림",
-          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646028",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "우아한형제들, 사명 '배민'으로 변경...내년부터 순차 적용새 창 열림",
-          "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108892",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "287be723b29057e765f384a047c16745",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.lawtv.kr/news/articleView.html?idxno=61743",
-      "title": "미국상의, 공정위 독과점 규제안 철회 촉구... 쿠팡·배민 제재 의식한...새 창 열림",
-      "summary": "미국상의, 공정위 독과점 규제안 철회 촉구 쿠팡·배민 제재 의식한",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 33.3,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-12-17T08:52:28+09:00",
-      "processed_at": "2026-12-17T10:22:35.215841+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "美 재계, 韓 독과점 규제에 반발… 쿠팡·배민부터 이마트·롯데쇼핑까...새 창 열림",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364571",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "a5bed8b975867a8fece674a7cfdc23bf",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -983,15 +979,15 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 63.2,
+      "viral_score": 59.5,
       "status": "Rising",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-17T10:55:10+09:00",
-      "processed_at": "2026-12-18T10:14:56.194539+09:00",
+      "processed_at": "2026-12-18T16:38:04.433165+09:00",
       "views": 0,
-      "comments": 35,
+      "comments": 39,
       "matched_keywords": [
         "배달의민족"
       ],
@@ -1030,7 +1026,7 @@
       "matched_keywords": [
         "쿠팡이츠"
       ],
-      "duplicate_count": 3,
+      "duplicate_count": 2,
       "duplicates": [
         {
           "title": "롯데슈퍼, 쿠팡이츠 이어 배민 입점…퀵커머스 확대새 창 열림",
@@ -1041,13 +1037,36 @@
           "title": "쿠팡이츠 \"1분만 늦어도 1000원 쿠폰\"..도착보장 전국 확대새 창 열림",
           "url": "http://www.breaknews.com/1257153",
           "channel": "네이버뉴스"
-        },
-        {
-          "title": "쿠팡이츠에 노브랜드 입점… 156개 매장서 퀵배달새 창 열림",
-          "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256100",
-          "channel": "네이버뉴스"
         }
       ]
+    },
+    {
+      "uid": "287be723b29057e765f384a047c16745",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.lawtv.kr/news/articleView.html?idxno=61743",
+      "title": "미국상의, 공정위 독과점 규제안 철회 촉구... 쿠팡·배민 제재 의식한...새 창 열림",
+      "summary": "미국상의, 공정위 독과점 규제안 철회 촉구 쿠팡·배민 제재 의식한",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 33.3,
+      "status": "Stable",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-17T08:52:28+09:00",
+      "processed_at": "2026-12-17T10:22:35.215841+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "0a3497c48249c94faf51f07918909c4b",
@@ -1096,13 +1115,13 @@
         "#서비스·품질",
         "#기업·정책"
       ],
-      "viral_score": 34.8,
+      "viral_score": 32.1,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-16T21:50:28+09:00",
-      "processed_at": "2026-12-18T10:15:17.638365+09:00",
+      "processed_at": "2026-12-18T16:38:18.162072+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1188,7 +1207,7 @@
         "#라이더",
         "#점주·자영업"
       ],
-      "viral_score": 17.6,
+      "viral_score": 16.4,
       "status": "Stable",
       "stakeholders": [
         "점주",
@@ -1196,7 +1215,7 @@
         "직원"
       ],
       "published_at": "2026-12-16T16:45:14+09:00",
-      "processed_at": "2026-12-18T10:15:27.197506+09:00",
+      "processed_at": "2026-12-18T16:38:26.964565+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1338,14 +1357,14 @@
         "#서비스·품질",
         "#점주·자영업"
       ],
-      "viral_score": 26.9,
+      "viral_score": 26.1,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-15T17:30:09+09:00",
-      "processed_at": "2026-12-18T10:15:56.029435+09:00",
+      "processed_at": "2026-12-18T16:38:53.290385+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1395,14 +1414,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 11.9,
+      "viral_score": 11.5,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-15T09:38:37+09:00",
-      "processed_at": "2026-12-18T10:15:48.705001+09:00",
+      "processed_at": "2026-12-18T16:38:45.019512+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -3539,35 +3558,6 @@
       "duplicates": []
     },
     {
-      "uid": "ce2ca8f0044afaf5132b8bde145e6368",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.naeil.com/news/read/610978?ref=naver",
-      "title": "영세가맹점 ‘배민·11번가 수수료 부담’ 여전새 창 열림",
-      "summary": "영세가맹점 ‘배민·11번가 수수료 부담’ 여전새 창 열림 금융당국이 소상공인 결제수수료 부담을 줄이기 위해 전자금융업계에 자율적인 수수료 체계 개선을 요구했지만 일부",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#점주·자영업",
-        "#소비자반응"
-      ],
-      "viral_score": 71.3,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-03T13:00:04+09:00",
-      "processed_at": "2026-12-03T14:58:50.354945+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "50eed16bfdb3c275b4368f22a6606c81",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -3791,6 +3781,36 @@
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "c4467450f3a2cb574d407966f10ceec5",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93058",
+      "title": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없...새 창 열림",
+      "summary": "쿠팡이츠, '장보기·쇼핑'에 모던하우스 입점 … 생활용품도 배달비 없 와우회원에게는 매 주문 배달비 무료 혜택이 적용된다",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 59.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-02T13:22:29+09:00",
+      "processed_at": "2026-12-02T14:43:05.193538+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "쿠팡이츠",
+        "배달비"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -9010,116 +9030,90 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "0f2a687be26f467664f7af8b126db4d8",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261110175219606",
-      "title": "배달앱 향한 공정위 철퇴… 수수료 경쟁 불러올까",
-      "summary": "배달앱 향한 공정위 철퇴… 수수료 경쟁 불러올까 공정거래위원회가 배달앱 배달의민족과 쿠팡이츠에 대해 업계 역대 최대 규모의 과징금 처분을 결정했다",
-      "sentiment": "negative",
-      "tags": [
-        "#소비자반응",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 63.6,
-      "status": "Rising",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-11-10T17:52:00+09:00",
-      "processed_at": "2026-11-10T21:06:06.239240+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "4e44260edab28297aecf62ed76c601c4",
-      "brand": "배달의민족",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261110172420320",
-      "title": "공정위 “결국 소비자들 부담까지 커졌다”…과징금 받은 배달앱사, 앞날은",
-      "summary": "공정위 “결국 소비자들 부담까지 커졌다”…과징금 받은 배달앱사, 앞날은 매출 약 3조4300억원에 0",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 39.6,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-10T17:24:00+09:00",
-      "processed_at": "2026-11-11T09:31:28.436935+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "eff693c8b5c50b8a405b0beaf9c2dfae",
-      "brand": "배달의민족",
-      "channel": "다음뉴스",
-      "url": "http://v.daum.net/v/20261110170430449",
-      "title": "배민, 과징금 3311억 '폭탄'…확정 땐 현금 절반 날아간다",
-      "summary": "배민, 과징금 3311억 '폭탄'…확정 땐 현금 절반 날아간다 공정위는 지난달 29일 전원회의에서 배민에 가게배달 노출 축소 등 자체배달 전환을 유도하는 행위를 중지하고",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 39.2,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-11-10T17:04:00+09:00",
-      "processed_at": "2026-11-11T09:32:06.429813+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
         {
-          "uid": "c694c72025c2ecc42822e98200a2a1ba",
+          "uid": "1fff3703880910a8b1df25ce34e4463d",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850048.html",
-          "title": "\"2026년 배달한 주문 금액 합계는?\" 배민, 올해의 라이더 2천명 선발새 창 열림",
-          "summary": "\"2026년 배달한 주문 금액 합계는 \" 배민, 올해의 라이더 2천명 선발새 창 열림",
+          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46527",
+          "title": "우아한형제들, 16년 만에 '배민'으로 사명 변경… 김범석 대표 \"고객 경...새 창 열림",
+          "summary": "우아한형제들, 16년 만에 '배민'으로 사명 변경… 김범석 대표 \"고객 경 \"점점 풀어야 할 문제는 복잡해지고 있지만, 고객 경험 만큼은 단순해야 한다",
           "sentiment": "neutral",
           "tags": [
-            "#라이더",
+            "#소비자반응",
+            "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 34.7,
+          "viral_score": 37.4,
           "status": "Stable",
           "stakeholders": [
-            "소비자",
-            "라이더"
+            "소비자"
           ],
-          "published_at": "2026-12-18T09:57:34+09:00",
-          "processed_at": "2026-12-18T10:14:36.670498+09:00",
+          "published_at": "2026-12-18T16:17:56+09:00",
+          "processed_at": "2026-12-18T16:37:57.005639+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 6,
+          "duplicates": [
+            {
+              "title": "[Biz 포커스] 우아한형제들, 16년 만에 '배민'으로…종합 커머스 도약 신...새 창 열림",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103352",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "우아한형제들, '배민'으로 사명 전격 변경…새 정체성 공개새 창 열림",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=155588",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "우아한형제들, 내년 1월 '배민'으로 사명 변경새 창 열림",
+              "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308382",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "\"우아한형제들 '배민’으로 새출발한다\"…김범석 대표, “고객의 경험은...새 창 열림",
+              "url": "https://www.seoultimes.news/news/article.html?no=2000103615",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "[유통브리핑] 우아한형제들, 사명 '배민'으로 변경 외새 창 열림",
+              "url": "https://www.seoulfn.com/news/articleView.html?idxno=646028",
+              "channel": "네이버뉴스"
+            },
+            {
+              "title": "우아한형제들, 16년 만에 '배민'으로 사명 변경새 창 열림",
+              "url": "http://www.4th.kr/news/articleView.html?idxno=2124332",
+              "channel": "네이버뉴스"
+            }
+          ]
+        },
+        {
+          "uid": "dcb223a2be77aba5e6a620d4b17f775c",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://biz.sbs.co.kr/article_hub/20000353764?division=NAVER",
+          "title": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림",
+          "summary": "내년부터 배민·11번가에서도 '숨은 돈' 알려준다새 창 열림 간편결제 서비스를 이용하다 보면 충전해 놓고 잊어버리는 돈이 적지 않은데요",
+          "sentiment": "neutral",
+          "tags": [
+            "#가격·수수료",
+            "#소비자반응",
+            "#기업·정책"
+          ],
+          "viral_score": 36.4,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-12-18T15:22:00+09:00",
+          "processed_at": "2026-12-18T16:37:59.066171+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9129,25 +9123,53 @@
           "duplicates": []
         },
         {
-          "uid": "ceb0a45913ef438f36c3519bbd689801",
+          "uid": "36344ac5fcd39acd8ec8d3329c3502ae",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324144",
-          "title": "배민 라이더 1년 활동 한눈에, 활동 기록·라이더 유형 공개새 창 열림",
-          "summary": "배민 라이더 1년 활동 한눈에, 활동 기록·라이더 유형 공개새 창 열림 배달의민족의 물류 서비스를 전담하는 우아한청년들은 오는 2027년 1월 3일까지 17일간 배민커넥트 앱에서 ",
+          "url": "https://www.mt.co.kr/industry/2026/12/18/2026121813063666939",
+          "title": "쿠팡만 때렸다?…美기업 앞에서 배민·네이버 꺼낸 공정위원장새 창 열림",
+          "summary": "…美기업 앞에서 배민·네이버 꺼낸 공정위원장새 창 열림 주병기 공정거래위원장이 미국 기업인들 앞에서 쿠팡을 겨냥한 표적 조사 논란을 정면으로 반박했다",
           "sentiment": "neutral",
+          "tags": [
+            "#소비자반응",
+            "#마케팅·광고",
+            "#기업·정책"
+          ],
+          "viral_score": 36.3,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-12-18T15:16:24+09:00",
+          "processed_at": "2026-12-18T16:38:01.343335+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
+          "uid": "23fea7219d8b2bc616ee74a1f4d58544",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220762",
+          "title": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림",
+          "summary": "우아한청년들, 배민커넥트 라이더 연말결산 이벤트 진행새 창 열림 우아한청년들 관계자는 \"앞으로도 동반성장 파트너인 라이더들이 자부심을 느끼고 새해에도 안전운행을 이어갈 수 ",
+          "sentiment": "positive",
           "tags": [
             "#서비스·품질",
             "#라이더",
-            "#마케팅·광고"
+            "#기업·정책"
           ],
-          "viral_score": 34.6,
+          "viral_score": 49.0,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
-          "published_at": "2026-12-18T09:55:36+09:00",
-          "processed_at": "2026-12-18T10:14:39.109962+09:00",
+          "published_at": "2026-12-18T10:34:07+09:00",
+          "processed_at": "2026-12-18T16:38:48.761199+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9156,65 +9178,39 @@
           "duplicate_count": 1,
           "duplicates": [
             {
-              "title": "배민 라이더에게 한 해 성적표 건넨다새 창 열림",
-              "url": "https://www.econovill.com/news/articleView.html?idxno=761403",
+              "title": "배민, '배민커넥트 연말결산' 실시새 창 열림",
+              "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330572",
               "channel": "네이버뉴스"
             }
           ]
         },
         {
-          "uid": "4b17413edf3c24e9c55478e6cdfd51ed",
+          "uid": "79da1e3da1196e86910aa1afa418e2ae",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.joongangenews.com/news/articleView.html?idxno=572017",
-          "title": "우아한청년들, '2026 배민커넥트 연말결산' 진행…라이더 감사 선물 확대새 창 열림",
-          "summary": "우아한청년들, '2026 배민커넥트 연말결산' 진행…라이더 감사 선물 확대새 창 열림 |중앙이코노미뉴스 최경서 기자|배민커넥트 연말결산 포스터",
-          "sentiment": "positive",
+          "url": "https://www.econovill.com/news/articleView.html?idxno=761403",
+          "title": "배민 라이더에게 한 해 성적표 건넨다새 창 열림",
+          "summary": "배민 라이더에게 한 해 성적표 건넨다새 창 열림 실제로 업계에서는 2023년 4분기부터 쿠팡이츠가 배민보다 많은 라이더를 확보했다는 분석이 나오기도 했다",
+          "sentiment": "neutral",
           "tags": [
+            "#서비스·품질",
             "#라이더",
-            "#기업·정책",
-            "#감동·긍정"
+            "#기업·정책"
           ],
-          "viral_score": 56.8,
-          "status": "Rising",
+          "viral_score": 27.1,
+          "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
-          "published_at": "2026-12-18T09:30:00+09:00",
-          "processed_at": "2026-12-18T10:14:52.914823+09:00",
+          "published_at": "2026-12-18T08:42:24+09:00",
+          "processed_at": "2026-12-18T16:38:50.661103+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달의민족"
           ],
-          "duplicate_count": 5,
-          "duplicates": [
-            {
-              "title": "“올해 내가 배달한 음식값은 얼마?”…배민, 라이더 연말결산 진행새 창 열림",
-              "url": "https://www.etnews.com/20261218000108",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "우아한청년들, 배민 라이더 1년 돌아보는 '배민커넥트 연말결산'새 창 열림",
-              "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318008",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "올해 난 어떤 라이더였을까?…배민, ‘배민커넥트 연말결산’ 진행새 창 열림",
-              "url": "https://www.inthenews.co.kr/news/article.html?no=96098",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "\"나는 아침밥 보안관\"…배민, 라이더 2026년 배달 기록 결산새 창 열림",
-              "url": "https://www.newsis.com/view/NISX20261218_0003914464",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민, 라이더 연말결산 진행…올해의 라이더 2000명 선정새 창 열림",
-              "url": "https://zdnet.co.kr/view/?no=20261218090306",
-              "channel": "네이버뉴스"
-            }
-          ]
+          "duplicate_count": 0,
+          "duplicates": []
         },
         {
           "uid": "f0ad2ce053928e70bcf8da53609cf777",
@@ -9229,13 +9225,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 53.0,
-          "status": "Rising",
+          "viral_score": 46.1,
+          "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-17T20:44:46+09:00",
-          "processed_at": "2026-12-18T10:15:05.650431+09:00",
+          "processed_at": "2026-12-18T16:38:11.507805+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9245,65 +9241,25 @@
           "duplicates": []
         },
         {
-          "uid": "a5bed8b975867a8fece674a7cfdc23bf",
+          "uid": "3cf7f6686826ea7e3030c40a3302831c",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501379",
-          "title": "간판 바꾸는 우아한형제들, 배달의민족 2.0 [뉴스Q]새 창 열림",
-          "summary": "간판 바꾸는 우아한형제들, 배달의민족 2 0 [뉴스Q]새 창 열림",
-          "sentiment": "negative",
-          "tags": [
-            "#가격·수수료",
-            "#소비자반응",
-            "#기업·정책"
-          ],
-          "viral_score": 35.7,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자",
-            "라이더"
-          ],
-          "published_at": "2026-12-17T14:22:36+09:00",
-          "processed_at": "2026-12-18T10:16:00.932692+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 2,
-          "duplicates": [
-            {
-              "title": "[이슈+] 우아한형제들은 왜 이름까지 바꾸나…‘배민 2.0’에 담긴 청사...새 창 열림",
-              "url": "https://www.ekn.kr/web/view.php?key=20261217028164767",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "우아한형제들, '배민'으로 사명 전격 변경…새 정체성 공개새 창 열림",
-              "url": "http://www.bizwnews.com/news/articleView.html?idxno=155588",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
-        {
-          "uid": "fda80912f6e02aa5839c078ebee3caac",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364571",
-          "title": "美 재계, 韓 독과점 규제에 반발… 쿠팡·배민부터 이마트·롯데쇼핑까...새 창 열림",
-          "summary": "美 재계, 韓 독과점 규제에 반발… 쿠팡·배민부터 이마트·롯데쇼핑까 또한, 미국 기업에 대한 선별적 법 집행이 이뤄질 경우 한미 자유무역협정(FTA)과 지난해 11월 양국이 합",
+          "url": "https://www.ekn.kr/web/view.php?key=20261217028164767",
+          "title": "[이슈+] 우아한형제들은 왜 이름까지 바꾸나…‘배민 2.0’에 담긴 청사...새 창 열림",
+          "summary": "[이슈+] 우아한형제들은 왜 이름까지 바꾸나…‘배민 2 소비자들이 부담해야 할 배달비를 회사가 대신 내는 비중도 커졌다",
           "sentiment": "neutral",
           "tags": [
             "#서비스·품질",
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 25.3,
+          "viral_score": 19.7,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
-          "published_at": "2026-12-17T15:19:45+09:00",
-          "processed_at": "2026-12-18T10:15:10.527980+09:00",
+          "published_at": "2026-12-17T15:45:00+09:00",
+          "processed_at": "2026-12-18T16:38:55.514141+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9325,15 +9281,15 @@
             "#소비자반응",
             "#기업·정책"
           ],
-          "viral_score": 63.2,
+          "viral_score": 59.5,
           "status": "Rising",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-17T10:55:10+09:00",
-          "processed_at": "2026-12-18T10:14:56.194539+09:00",
+          "processed_at": "2026-12-18T16:38:04.433165+09:00",
           "views": 0,
-          "comments": 35,
+          "comments": 39,
           "matched_keywords": [
             "배달의민족"
           ],
@@ -9353,13 +9309,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 18.4,
+          "viral_score": 16.4,
           "status": "Stable",
           "stakeholders": [
             "점주"
           ],
           "published_at": "2026-12-17T06:00:00+09:00",
-          "processed_at": "2026-12-18T10:15:15.250607+09:00",
+          "processed_at": "2026-12-18T16:38:15.904536+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9367,59 +9323,49 @@
           ],
           "duplicate_count": 0,
           "duplicates": []
-        }
-      ],
-      "total": 8,
-      "avg_score": 40.2,
-      "ratio": {
-        "negative": 38,
-        "positive": 12,
-        "neutral": 50
-      },
-      "mentions": 28
-    },
-    "coupang": {
-      "issues": [
+        },
         {
-          "uid": "d06176aa1b5ce8d6b5a0cdce4dbdb95e",
-          "brand": "쿠팡이츠",
+          "uid": "e4a61ada9949bcc4dca2062ad1345b0e",
+          "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.thepublic.kr/news/articleView.html?idxno=331931",
-          "title": "쿠팡이츠, 장보기·쇼핑에 노브랜드 입점…첫 주문 최대 5천원 할인새 창 열림",
-          "summary": "쿠팡이츠, 장보기·쇼핑에 노브랜드 입점…첫 주문 최대 5천원 할인새 창 열림 쿠팡이츠 '장보기·쇼핑' 서비스에 노브랜드가 새롭게 입점했다",
+          "url": "https://www.dailian.co.kr/news/view/1728276/?sc=Naver",
+          "title": "자영업자 살리려다 라이더 잡나…배달앱 수수료 상한제 '딜레마'새 창 열림",
+          "summary": "자영업자 살리려다 라이더 잡나…배달앱 수수료 상한제 '딜레마'새 창 열림 해외에서는 수수료 상한제를 도입했다가 규제를 완화하거나 종료한 사례도 있다",
           "sentiment": "neutral",
           "tags": [
-            "#서비스·품질",
-            "#점주·자영업",
-            "#마케팅·광고"
+            "#가격·수수료",
+            "#소비자반응",
+            "#기업·정책"
           ],
-          "viral_score": 35.7,
+          "viral_score": 16.6,
           "status": "Stable",
           "stakeholders": [
             "소비자",
-            "점주"
+            "점주",
+            "라이더"
           ],
-          "published_at": "2026-12-18T08:19:54+09:00",
-          "processed_at": "2026-12-18T10:15:00.891488+09:00",
+          "published_at": "2026-12-16T18:00:00+09:00",
+          "processed_at": "2026-12-18T16:38:20.255788+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
-            "쿠팡이츠"
+            "배달앱"
           ],
-          "duplicate_count": 2,
-          "duplicates": [
-            {
-              "title": "쿠팡이츠에 노브랜드 입점… 156개 매장서 퀵배달새 창 열림",
-              "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256100",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "쿠팡이츠, 노브랜드 156곳 입점…장보기 상품군 확대새 창 열림",
-              "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52157",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
+          "duplicate_count": 0,
+          "duplicates": []
+        }
+      ],
+      "total": 10,
+      "avg_score": 34.5,
+      "ratio": {
+        "negative": 20,
+        "positive": 10,
+        "neutral": 70
+      },
+      "mentions": 20
+    },
+    "coupang": {
+      "issues": [
         {
           "uid": "8f8a824c1e0a4dc0159844930bb5a524",
           "brand": "쿠팡이츠",
@@ -9433,7 +9379,7 @@
             "#라이더",
             "#점주·자영업"
           ],
-          "viral_score": 17.6,
+          "viral_score": 16.4,
           "status": "Stable",
           "stakeholders": [
             "점주",
@@ -9441,7 +9387,7 @@
             "직원"
           ],
           "published_at": "2026-12-16T16:45:14+09:00",
-          "processed_at": "2026-12-18T10:15:27.197506+09:00",
+          "processed_at": "2026-12-18T16:38:26.964565+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9451,14 +9397,14 @@
           "duplicates": []
         }
       ],
-      "total": 2,
-      "avg_score": 26.7,
+      "total": 1,
+      "avg_score": 16.4,
       "ratio": {
         "negative": 0,
         "positive": 0,
         "neutral": 100
       },
-      "mentions": 8
+      "mentions": 4
     }
   }
 }
