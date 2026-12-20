@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:30:23.284568+09:00",
+  "updated_at": "2026-12-20T23:06:19.884277+09:00",
   "hot": [
     {
       "uid": "9c2cc10898f2268bcebbbbdd792cbd84",
@@ -14,29 +14,24 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 49.8,
+      "viral_score": 42.2,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-20T11:00:06+09:00",
-      "processed_at": "2026-12-20T16:28:56.210518+09:00",
+      "processed_at": "2026-12-20T23:04:51.133269+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족",
         "쿠팡이츠"
       ],
-      "duplicate_count": 3,
+      "duplicate_count": 2,
       "duplicates": [
         {
           "title": "배민·쿠팡이츠 등 8개사 배달대행사업자 인증 유지새 창 열림",
           "url": "https://biz.heraldcorp.com/article/10974444?ref=naver",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "우아한청년들·쿠팡이츠 등 배달업체 8곳, 정부 인증 유지새 창 열림",
-          "url": "https://www.mt.co.kr/estate/2026/12/20/2026122010505037712",
           "channel": "네이버뉴스"
         },
         {
@@ -59,13 +54,41 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 48.7,
+      "viral_score": 39.4,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-20T15:42:26+09:00",
-      "processed_at": "2026-12-20T16:29:10.609835+09:00",
+      "processed_at": "2026-12-20T23:05:06.433675+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "9cd13775a61594bbf0b39784e900cd58",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.dynews.co.kr/news/articleView.html?idxno=879304",
+      "title": "유수영 아산시의원 \"공공배달앱 아산페이 할인 혜택 늘려야\"새 창 열림",
+      "summary": "유수영 아산시의원 \"공공배달앱 아산페이 할인 혜택 늘려야\"새 창 열림 더불어민주당 유수영 아산시의원이 소상공인 경영 안정을 위한 공공배달앱 활성화 정책을 제안했다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#기업·정책"
+      ],
+      "viral_score": 36.1,
+      "status": "Stable",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-20T15:53:33+09:00",
+      "processed_at": "2026-12-20T23:05:10.676193+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -86,13 +109,13 @@
         "#라이더",
         "#마케팅·광고"
       ],
-      "viral_score": 36.6,
+      "viral_score": 30.1,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-20T15:24:00+09:00",
-      "processed_at": "2026-12-20T16:28:45.329021+09:00",
+      "processed_at": "2026-12-20T23:04:40.247925+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -114,13 +137,13 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 32.3,
+      "viral_score": 26.9,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-20T11:12:09+09:00",
-      "processed_at": "2026-12-20T16:28:52.767264+09:00",
+      "processed_at": "2026-12-20T23:04:47.690593+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -143,13 +166,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 30.3,
+      "viral_score": 25.4,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-20T09:00:00+09:00",
-      "processed_at": "2026-12-20T16:29:35.048888+09:00",
+      "processed_at": "2026-12-20T23:05:30.859037+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -171,14 +194,14 @@
         "#서비스·품질",
         "#기업·정책"
       ],
-      "viral_score": 23.4,
+      "viral_score": 20.8,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "라이더"
       ],
       "published_at": "2026-12-19T17:33:04+09:00",
-      "processed_at": "2026-12-20T16:29:17.982347+09:00",
+      "processed_at": "2026-12-20T23:05:14.752739+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -201,13 +224,13 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 16.4,
+      "viral_score": 14.9,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-19T06:00:00+09:00",
-      "processed_at": "2026-12-20T16:29:39.167705+09:00",
+      "processed_at": "2026-12-20T23:05:34.933888+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -218,6 +241,40 @@
     }
   ],
   "feed": [
+    {
+      "uid": "9cd13775a61594bbf0b39784e900cd58",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.dynews.co.kr/news/articleView.html?idxno=879304",
+      "title": "유수영 아산시의원 \"공공배달앱 아산페이 할인 혜택 늘려야\"새 창 열림",
+      "summary": "유수영 아산시의원 \"공공배달앱 아산페이 할인 혜택 늘려야\"새 창 열림 더불어민주당 유수영 아산시의원이 소상공인 경영 안정을 위한 공공배달앱 활성화 정책을 제안했다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#기업·정책"
+      ],
+      "viral_score": 36.1,
+      "status": "Stable",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-20T15:53:33+09:00",
+      "processed_at": "2026-12-20T23:05:10.676193+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준새 창 열림",
+          "url": "https://www.mt.co.kr/tech/2026/11/23/2026111710350447856",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
     {
       "uid": "2bb005dbd34a51c4320a6a806a2dbdc4",
       "brand": "배달의민족, 쿠팡이츠",
@@ -231,13 +288,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 48.7,
+      "viral_score": 39.4,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-20T15:42:26+09:00",
-      "processed_at": "2026-12-20T16:29:10.609835+09:00",
+      "processed_at": "2026-12-20T23:05:06.433675+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -293,26 +350,21 @@
         "#라이더",
         "#기업·정책"
       ],
-      "viral_score": 49.8,
+      "viral_score": 42.2,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-20T11:00:06+09:00",
-      "processed_at": "2026-12-20T16:28:56.210518+09:00",
+      "processed_at": "2026-12-20T23:04:51.133269+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족",
         "쿠팡이츠"
       ],
-      "duplicate_count": 3,
+      "duplicate_count": 2,
       "duplicates": [
-        {
-          "title": "우아한청년들·쿠팡이츠 등 배달업체 8곳, 정부 인증 유지새 창 열림",
-          "url": "https://www.mt.co.kr/estate/2026/12/20/2026122010505037712",
-          "channel": "네이버뉴스"
-        },
         {
           "title": "배민·쿠팡이츠 등 8개사 소화물배송대행서비스사업자 인증 유지새 창 열림",
           "url": "https://www.seoul.co.kr/news/economy/2026/12/20/20261220500026?wlog_tag3=naver",
@@ -411,13 +463,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 30.3,
+      "viral_score": 25.4,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-20T09:00:00+09:00",
-      "processed_at": "2026-12-20T16:29:35.048888+09:00",
+      "processed_at": "2026-12-20T23:05:30.859037+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -506,13 +558,13 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 16.4,
+      "viral_score": 14.9,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-19T06:00:00+09:00",
-      "processed_at": "2026-12-20T16:29:39.167705+09:00",
+      "processed_at": "2026-12-20T23:05:34.933888+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -710,13 +762,13 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "우아한형제들, 16년 만에 '배민'으로 사명 변경… 김범석 대표 \"고객 경...새 창 열림",
-          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46527",
+          "title": "우아한형제들, 기업·서비스 브랜드 일원화..‘배민’으로 사명 변경새 창 열림",
+          "url": "https://kpenews.com/View.aspx?No=4361511",
           "channel": "네이버뉴스"
         },
         {
-          "title": "우아한형제들, 기업·서비스 브랜드 일원화..‘배민’으로 사명 변경새 창 열림",
-          "url": "https://kpenews.com/View.aspx?No=4361511",
+          "title": "우아한형제들, 16년 만에 '배민'으로 사명 변경… 김범석 대표 \"고객 경...새 창 열림",
+          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46527",
           "channel": "네이버뉴스"
         },
         {
@@ -777,13 +829,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 13.4,
+      "viral_score": 12.5,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-18T15:16:24+09:00",
-      "processed_at": "2026-12-20T16:29:30.773130+09:00",
+      "processed_at": "2026-12-20T23:05:26.526693+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -805,13 +857,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 18.4,
+      "viral_score": 17.7,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-18T11:00:17+09:00",
-      "processed_at": "2026-12-20T16:30:23.280711+09:00",
+      "processed_at": "2026-12-20T23:06:19.880054+09:00",
       "views": 0,
       "comments": 19,
       "matched_keywords": [
@@ -1162,13 +1214,13 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 47.0,
+      "viral_score": 46.5,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2026-12-17T10:55:10+09:00",
-      "processed_at": "2026-12-20T16:29:06.628453+09:00",
+      "processed_at": "2026-12-20T23:05:02.472576+09:00",
       "views": 0,
       "comments": 42,
       "matched_keywords": [
@@ -1470,14 +1522,14 @@
         "#서비스·품질",
         "#점주·자영업"
       ],
-      "viral_score": 23.8,
+      "viral_score": 23.7,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-15T17:30:09+09:00",
-      "processed_at": "2026-12-20T16:30:17.533617+09:00",
+      "processed_at": "2026-12-20T23:06:14.154083+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1688,14 +1740,8 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "\"배달의민족서 완미족발 시키면 1만 원 할인\"…연말 대목 잡는다새 창 열림",
-          "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69099",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "35ae78de96f6e60c71846120408e9746",
@@ -6070,35 +6116,6 @@
       "duplicates": []
     },
     {
-      "uid": "ffb2f9a2f5996aa25967a11c4ed761dd",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.mt.co.kr/tech/2026/11/23/2026111710350447856",
-      "title": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준새 창 열림",
-      "summary": "[단독]배민서도 아산페이 쓴다…수수료는 공공 배달앱 수준새 창 열림 배민은 지역화폐 결제 건에 대해서는 공공 배달앱(0~2%) 수준의 낮은 중개수수료율을 적용할 예정이다",
-      "sentiment": "neutral",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 24.9,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-11-23T11:10:00+09:00",
-      "processed_at": "2026-11-24T02:02:37.278932+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "d4d3e17e5d4e70319f876bb2e114d75d",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -8919,13 +8936,13 @@
             "#라이더",
             "#마케팅·광고"
           ],
-          "viral_score": 36.6,
+          "viral_score": 30.1,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-20T15:24:00+09:00",
-          "processed_at": "2026-12-20T16:28:45.329021+09:00",
+          "processed_at": "2026-12-20T23:04:40.247925+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -8947,13 +8964,13 @@
             "#서비스·품질",
             "#마케팅·광고"
           ],
-          "viral_score": 30.3,
+          "viral_score": 25.4,
           "status": "Stable",
           "stakeholders": [
             "점주"
           ],
           "published_at": "2026-12-20T09:00:00+09:00",
-          "processed_at": "2026-12-20T16:29:35.048888+09:00",
+          "processed_at": "2026-12-20T23:05:30.859037+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -8975,14 +8992,14 @@
             "#서비스·품질",
             "#기업·정책"
           ],
-          "viral_score": 23.4,
+          "viral_score": 20.8,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "라이더"
           ],
           "published_at": "2026-12-19T17:33:04+09:00",
-          "processed_at": "2026-12-20T16:29:17.982347+09:00",
+          "processed_at": "2026-12-20T23:05:14.752739+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9005,13 +9022,13 @@
             "#소비자반응",
             "#기업·정책"
           ],
-          "viral_score": 16.4,
+          "viral_score": 14.9,
           "status": "Stable",
           "stakeholders": [
             "점주"
           ],
           "published_at": "2026-12-19T06:00:00+09:00",
-          "processed_at": "2026-12-20T16:29:39.167705+09:00",
+          "processed_at": "2026-12-20T23:05:34.933888+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9022,7 +9039,7 @@
         }
       ],
       "total": 4,
-      "avg_score": 26.7,
+      "avg_score": 22.8,
       "ratio": {
         "negative": 0,
         "positive": 0,
@@ -9031,43 +9048,15 @@
       "mentions": 9
     },
     "coupang": {
-      "issues": [
-        {
-          "uid": "5561a8e90c8cc05cee511288ad21007e",
-          "brand": "쿠팡이츠",
-          "channel": "네이버뉴스",
-          "url": "https://www.mt.co.kr/estate/2026/12/20/2026122010505037712",
-          "title": "우아한청년들·쿠팡이츠 등 배달업체 8곳, 정부 인증 유지새 창 열림",
-          "summary": "우아한청년들·쿠팡이츠 등 배달업체 8곳, 정부 인증 유지새 창 열림 우아한청년들과 쿠팡이츠, 카카오모빌리티 등 소화물배송대행서비스 사업자 8곳이 정부 인증을 유지했다",
-          "sentiment": "neutral",
-          "tags": [
-            "#서비스·품질",
-            "#기업·정책"
-          ],
-          "viral_score": 32.8,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-20T11:43:01+09:00",
-          "processed_at": "2026-12-20T16:29:14.040995+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "쿠팡이츠"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        }
-      ],
-      "total": 1,
-      "avg_score": 32.8,
+      "issues": [],
+      "total": 0,
+      "avg_score": 0,
       "ratio": {
         "negative": 0,
         "positive": 0,
-        "neutral": 100
+        "neutral": 0
       },
-      "mentions": 7
+      "mentions": 6
     }
   }
 }
