@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:12:49.093671+09:00",
+  "updated_at": "2026-12-25T07:45:30.997732+09:00",
   "hot": [
     {
       "uid": "0dac9dd3bd1706353e43890c3043d321",
@@ -14,29 +14,23 @@
         "#서비스·품질",
         "#점주·자영업"
       ],
-      "viral_score": 55.4,
-      "status": "Rising",
+      "viral_score": 49.0,
+      "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주",
         "라이더"
       ],
       "published_at": "2026-12-24T19:08:57+09:00",
-      "processed_at": "2026-12-25T03:11:45.227427+09:00",
+      "processed_at": "2026-12-25T07:45:06.250566+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달비",
         "배달앱"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배달비에 주문 포기·변경 68%…수수료 상한제에 매출 감소 우려도새 창 열림",
-          "url": "https://www.hankyung.com/article/202612241432i",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "32854eb7ec490eab0e836cfab6309536",
@@ -48,17 +42,17 @@
       "sentiment": "negative",
       "tags": [
         "#서비스·품질",
-        "#소비자반응",
+        "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 51.0,
-      "status": "Rising",
+      "viral_score": 47.1,
+      "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-24T07:00:00+09:00",
-      "processed_at": "2026-12-25T03:12:01.548319+09:00",
+      "processed_at": "2026-12-25T07:45:08.433786+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -68,123 +62,67 @@
       "duplicates": []
     },
     {
-      "uid": "42b37ce76652e7da824916c4925ebd68",
-      "brand": "배달앱 일반",
+      "uid": "769a5679d8cf5f607f559fc06cca4612",
+      "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.sedaily.com/article/20130826?ref=naver",
-      "title": "배달앱 상추 추가비 3000원…겨울장마 여파에 채솟값 비상새 창 열림",
-      "summary": "배달앱 상추 추가비 3000원…겨울장마 여파에 채솟값 비상새 창 열림 배달앱에 등록된 한 족발·보쌈 가게는 상추 추가 옵션 가격을 3000원으로 올렸다",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#점주·자영업"
-      ],
-      "viral_score": 45.9,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-12-24T16:12:18+09:00",
-      "processed_at": "2026-12-25T03:11:53.651103+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "8286f4ff5943b416ac2bf9e3d46c809b",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600043184206",
-      "title": "CJ온스타일·배민, 엉뚱한 리뷰 하나로 뭉쳤다…SNS 협업 콘텐츠 '흥행'새 창 열림",
-      "summary": "CJ온스타일·배민, 엉뚱한 리뷰 하나로 뭉쳤다…SNS 협업 콘텐츠 '흥행'새 창 열림 CJ온스타일은 26일 하루 동안 '배민데이'를 열고 고객들에게 배민클럽 무료 이용권을 제공한다",
-      "sentiment": "positive",
+      "url": "https://www.ceoscoredaily.com/page/view/2026122316424793458",
+      "title": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡...새 창 열림",
+      "summary": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡 25일 업계에 따르면 배달의민족(배민) 운영사 우아한형제들은 이달 말 종료 예정이던 1인분 배달 서비스 ‘한",
+      "sentiment": "neutral",
       "tags": [
         "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
+        "#점주·자영업",
+        "#마케팅·광고"
       ],
-      "viral_score": 40.2,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-24T17:00:41+09:00",
-      "processed_at": "2026-12-25T03:11:26.251477+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "CJ온스타일·배민, 이색 콘텐츠 협업 하루 만에 117만뷰새 창 열림",
-          "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89772",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "3e269debb41ebed5b18e6138f61bccd0",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.dailypop.kr/news/articleView.html?idxno=106132",
-      "title": "쿠팡 와우 멤버십, 무료배달 '갑론을박'…소비자 혜택인가 불공정거래인...새 창 열림",
-      "summary": "쿠팡 와우 멤버십, 무료배달 '갑론을박'…소비자 혜택인가 불공정거래인 배달의민족은 무료배달 서비스를 출시했고 요기요는 멤버십 구독료를 낮췄다",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#소비자반응"
-      ],
-      "viral_score": 38.0,
+      "viral_score": 34.1,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
-      "published_at": "2026-12-23T10:10:00+09:00",
-      "processed_at": "2026-12-25T03:12:38.655099+09:00",
+      "published_at": "2026-12-25T07:00:00+09:00",
+      "processed_at": "2026-12-25T07:44:48.598526+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "무료배달"
+        "배달의민족",
+        "쿠팡이츠"
       ],
       "duplicate_count": 0,
       "duplicates": []
     },
     {
-      "uid": "9b27eaa76137a55f63f50608c54e6db7",
+      "uid": "266174e1d776826e36ed69c3e31017f2",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=156411",
-      "title": "우아한형제들, 배민아카데미 'AI 교육' 주목...누적 수강 37만8000명새 창 열림",
-      "summary": "우아한형제들, 배민아카데미 'AI 교육' 주목 누적 수강 37만8000명새 창 열림",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517624",
+      "title": "배민아카데미, 올해 외식업 교육 키워드는 AI…누적 수강생 37만명 돌파새 창 열림",
+      "summary": "배민아카데미, 올해 외식업 교육 키워드는 AI…누적 수강생 37만명 돌파새 창 열림 배민아카데미 2026년 연말 결산 \"올해의 키워드는 AI\" (사진=우아한형제들) 외식업 현장에서 AI를 가게",
       "sentiment": "neutral",
       "tags": [
         "#서비스·품질",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 37.2,
+      "viral_score": 33.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-25T02:39:00+09:00",
-      "processed_at": "2026-12-25T03:11:05.429606+09:00",
+      "published_at": "2026-12-25T06:00:00+09:00",
+      "processed_at": "2026-12-25T07:44:50.877150+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 5,
+      "duplicate_count": 4,
       "duplicates": [
+        {
+          "title": "우아한형제들, 배민아카데미 'AI 교육' 주목...누적 수강 37만8000명새 창 열림",
+          "url": "http://www.bizwnews.com/news/articleView.html?idxno=156411",
+          "channel": "네이버뉴스"
+        },
         {
           "title": "배민아카데미, 누적 수강생 37.8만명 돌파새 창 열림",
           "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670686",
@@ -196,18 +134,8 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "배민아카데미, 올해 교육 키워드는 AI…누적 수강생 37만8000명새 창 열림",
-          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751618",
-          "channel": "네이버뉴스"
-        },
-        {
           "title": "배민아카데미 올해 교육 키워드는 'AI'···수강생 3만6642명 몰렸다새 창 열림",
           "url": "http://www.finomy.com/news/articleView.html?idxno=271068",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민아카데미 올해 3만 6642명 수강… 외식업 교육도 'AI 열풍'새 창 열림",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026122414432642186",
           "channel": "네이버뉴스"
         }
       ]
@@ -225,41 +153,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 37.1,
+      "viral_score": 32.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-24T17:48:27+09:00",
-      "processed_at": "2026-12-25T03:11:09.852743+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "b065637f616587ed89358ebed9ea284a",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://dealsite.co.kr/articles/174813",
-      "title": "[티메프법 마주한 이커머스] [우아한형제들] 배민 '선불수수료 일괄 3%'...새 창 열림",
-      "summary": "[티메프법 마주한 이커머스] [우아한형제들] 배민 '선불수수료 일괄 3%' 결제수수료 공시 법제화, 배민은 단일 요율에 업계 평균 웃돌아 배달의민족 운영사 우아한형제들이 개정 전자금융",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 36.8,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-12-23T07:00:00+09:00",
-      "processed_at": "2026-12-25T03:12:06.030409+09:00",
+      "processed_at": "2026-12-25T07:44:55.406307+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -281,13 +181,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 29.1,
+      "viral_score": 24.1,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-24T19:32:27+09:00",
-      "processed_at": "2026-12-25T03:11:32.891278+09:00",
+      "processed_at": "2026-12-25T07:45:01.574382+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -297,25 +197,25 @@
       "duplicates": []
     },
     {
-      "uid": "f4be5a7934cae15e0ea20c9e8ce25768",
+      "uid": "eed185853a205f4bdcd74d304b684f0c",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365097",
-      "title": "CJ온스타일·배달의민족 이색 협업, 공개 하루 만에 117만 뷰 돌파새 창 열림",
-      "summary": "CJ온스타일·배달의민족 이색 협업, 공개 하루 만에 117만 뷰 돌파새 창 열림 선물은 CJ온스타일 고객용 '배민클럽' 무료 이용권이다",
+      "url": "https://view.asiae.co.kr/article/2026122407554506008",
+      "title": "무르익은 '배민 2.0'…\"고객 불편 살펴 다 바꿨다\"새 창 열림",
+      "summary": "0'…\"고객 불편 살펴 다 바꿨다\"새 창 열림 지난달 배민과 쿠팡이츠의 월간 사용자 수(MAU)는 각각 2460만 명, 1470만 명으로 차이는 1년 전에",
       "sentiment": "neutral",
       "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#마케팅·광고"
+        "#마케팅·광고",
+        "#기업·정책"
       ],
-      "viral_score": 25.4,
+      "viral_score": 20.2,
       "status": "Stable",
       "stakeholders": [
-        "소비자"
+        "소비자",
+        "점주"
       ],
-      "published_at": "2026-12-24T17:05:53+09:00",
-      "processed_at": "2026-12-25T03:11:22.229851+09:00",
+      "published_at": "2026-12-24T07:55:45+09:00",
+      "processed_at": "2026-12-25T07:45:16.769111+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -323,9 +223,79 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
+    },
+    {
+      "uid": "3e269debb41ebed5b18e6138f61bccd0",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.dailypop.kr/news/articleView.html?idxno=106132",
+      "title": "쿠팡 와우 멤버십, 무료배달 '갑론을박'…소비자 혜택인가 불공정거래인...새 창 열림",
+      "summary": "쿠팡 와우 멤버십, 무료배달 '갑론을박'…소비자 혜택인가 불공정거래인 배달의민족은 무료배달 서비스를 출시했고 요기요는 멤버십 구독료를 낮췄다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#소비자반응"
+      ],
+      "viral_score": 19.6,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-23T10:10:00+09:00",
+      "processed_at": "2026-12-25T07:45:25.702856+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "무료배달"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
     }
   ],
   "feed": [
+    {
+      "uid": "3e87f88d368272a2aa09e86ede0714ee",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/113859",
+      "title": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원...새 창 열림",
+      "summary": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원 |스마트투데이=최아랑 기자| 배달의민족(배민)과 쿠팡이츠의 ‘무료배달’ 경쟁이 과열되면서 늘어난 비용 부담을",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#기업·정책"
+      ],
+      "viral_score": 63.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-18T17:48:00+09:00",
+      "processed_at": "2026-11-18T23:53:17.966166+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠",
+        "무료배달"
+      ],
+      "duplicate_count": 2,
+      "duplicates": [
+        {
+          "title": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡...새 창 열림",
+          "url": "https://www.ceoscoredaily.com/page/view/2026122316424793458",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "[2027 플랫폼 전망] 음식 배달의 경계 허문다…배민·쿠팡이츠 새로운 승...새 창 열림",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308209",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
     {
       "uid": "e1967dfc599809685d2cc5c8496c5ee5",
       "brand": "배달의민족",
@@ -351,8 +321,13 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 6,
+      "duplicate_count": 5,
       "duplicates": [
+        {
+          "title": "배민아카데미, 올해 외식업 교육 키워드는 AI…누적 수강생 37만명 돌파새 창 열림",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517624",
+          "channel": "네이버뉴스"
+        },
         {
           "title": "우아한형제들, 배민아카데미 'AI 교육' 주목...누적 수강 37만8000명새 창 열림",
           "url": "http://www.bizwnews.com/news/articleView.html?idxno=156411",
@@ -366,16 +341,6 @@
         {
           "title": "배민아카데미 \"올해의 키워드는 AI\"...누적 수강생 37만8000명 돌파새 창 열림",
           "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56375",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민아카데미, 올해 교육 키워드는 AI…누적 수강생 37만8000명새 창 열림",
-          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751618",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민아카데미 올해 3만 6642명 수강… 외식업 교육도 'AI 열풍'새 창 열림",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026122414432642186",
           "channel": "네이버뉴스"
         },
         {
@@ -398,13 +363,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 29.1,
+      "viral_score": 24.1,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-24T19:32:27+09:00",
-      "processed_at": "2026-12-25T03:11:32.891278+09:00",
+      "processed_at": "2026-12-25T07:45:01.574382+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -492,13 +457,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 37.1,
+      "viral_score": 32.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-24T17:48:27+09:00",
-      "processed_at": "2026-12-25T03:11:09.852743+09:00",
+      "processed_at": "2026-12-25T07:44:55.406307+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -520,17 +485,45 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 25.7,
+      "viral_score": 22.5,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-24T17:31:51+09:00",
-      "processed_at": "2026-12-25T03:11:18.115012+09:00",
+      "processed_at": "2026-12-25T07:44:57.707226+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "42b37ce76652e7da824916c4925ebd68",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.sedaily.com/article/20130826?ref=naver",
+      "title": "배달앱 상추 추가비 3000원…겨울장마 여파에 채솟값 비상새 창 열림",
+      "summary": "배달앱 상추 추가비 3000원…겨울장마 여파에 채솟값 비상새 창 열림 배달앱에 등록된 한 족발·보쌈 가게는 상추 추가 옵션 가격을 3000원으로 올렸다",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#점주·자영업"
+      ],
+      "viral_score": 45.9,
+      "status": "Stable",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-24T16:12:18+09:00",
+      "processed_at": "2026-12-25T03:11:53.651103+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -559,50 +552,6 @@
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
-      ],
-      "duplicate_count": 3,
-      "duplicates": [
-        {
-          "title": "CJ온스타일·배민, 엉뚱한 리뷰 하나로 뭉쳤다…SNS 협업 콘텐츠 '흥행'새 창 열림",
-          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600043184206",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "CJ온스타일·배달의민족 이색 협업, 공개 하루 만에 117만 뷰 돌파새 창 열림",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365097",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "CJ온스타일·배민, 이색 콘텐츠 협업 하루 만에 117만뷰새 창 열림",
-          "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89772",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "42b37ce76652e7da824916c4925ebd68",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.sedaily.com/article/20130826?ref=naver",
-      "title": "배달앱 상추 추가비 3000원…겨울장마 여파에 채솟값 비상새 창 열림",
-      "summary": "배달앱 상추 추가비 3000원…겨울장마 여파에 채솟값 비상새 창 열림 배달앱에 등록된 한 족발·보쌈 가게는 상추 추가 옵션 가격을 3000원으로 올렸다",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#점주·자영업"
-      ],
-      "viral_score": 45.9,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-12-24T16:12:18+09:00",
-      "processed_at": "2026-12-25T03:11:53.651103+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -710,14 +659,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 22.3,
+      "viral_score": 20.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-24T07:55:45+09:00",
-      "processed_at": "2026-12-25T03:11:40.798505+09:00",
+      "processed_at": "2026-12-25T07:45:16.769111+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -736,17 +685,17 @@
       "sentiment": "negative",
       "tags": [
         "#서비스·품질",
-        "#소비자반응",
+        "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 51.0,
-      "status": "Rising",
+      "viral_score": 47.1,
+      "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-24T07:00:00+09:00",
-      "processed_at": "2026-12-25T03:12:01.548319+09:00",
+      "processed_at": "2026-12-25T07:45:08.433786+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -887,20 +836,20 @@
       "url": "http://www.dailypop.kr/news/articleView.html?idxno=106132",
       "title": "쿠팡 와우 멤버십, 무료배달 '갑론을박'…소비자 혜택인가 불공정거래인...새 창 열림",
       "summary": "쿠팡 와우 멤버십, 무료배달 '갑론을박'…소비자 혜택인가 불공정거래인 배달의민족은 무료배달 서비스를 출시했고 요기요는 멤버십 구독료를 낮췄다",
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
         "#소비자반응"
       ],
-      "viral_score": 38.0,
+      "viral_score": 19.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-23T10:10:00+09:00",
-      "processed_at": "2026-12-25T03:12:38.655099+09:00",
+      "processed_at": "2026-12-25T07:45:25.702856+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -938,25 +887,26 @@
       "duplicates": []
     },
     {
-      "uid": "b065637f616587ed89358ebed9ea284a",
+      "uid": "a5bed8b975867a8fece674a7cfdc23bf",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://dealsite.co.kr/articles/174813",
-      "title": "[티메프법 마주한 이커머스] [우아한형제들] 배민 '선불수수료 일괄 3%'...새 창 열림",
-      "summary": "[티메프법 마주한 이커머스] [우아한형제들] 배민 '선불수수료 일괄 3%' 결제수수료 공시 법제화, 배민은 단일 요율에 업계 평균 웃돌아 배달의민족 운영사 우아한형제들이 개정 전자금융",
+      "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501379",
+      "title": "간판 바꾸는 우아한형제들, 배달의민족 2.0 [뉴스Q]새 창 열림",
+      "summary": "간판 바꾸는 우아한형제들, 배달의민족 2 0 [뉴스Q]새 창 열림",
       "sentiment": "negative",
       "tags": [
         "#가격·수수료",
-        "#마케팅·광고",
+        "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 36.8,
+      "viral_score": 35.7,
       "status": "Stable",
       "stakeholders": [
-        "점주"
+        "소비자",
+        "라이더"
       ],
-      "published_at": "2026-12-23T07:00:00+09:00",
-      "processed_at": "2026-12-25T03:12:06.030409+09:00",
+      "published_at": "2026-12-17T14:22:36+09:00",
+      "processed_at": "2026-12-18T10:16:00.932692+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -965,8 +915,8 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "간판 바꾸는 우아한형제들, 배달의민족 2.0 [뉴스Q]새 창 열림",
-          "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501379",
+          "title": "[티메프법 마주한 이커머스] [우아한형제들] 배민 '선불수수료 일괄 3%'...새 창 열림",
+          "url": "https://dealsite.co.kr/articles/174813",
           "channel": "네이버뉴스"
         }
       ]
@@ -1006,42 +956,6 @@
         {
           "title": "“쿠팡이츠 구매 강제성 없어… 공정위 과도한 규제 안 된다”새 창 열림",
           "url": "https://www.segye.com/newsView/20261222516339?OutUrl=naver",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "3e87f88d368272a2aa09e86ede0714ee",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.smarttoday.co.kr/ko-kr/articles/113859",
-      "title": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원...새 창 열림",
-      "summary": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원 |스마트투데이=최아랑 기자| 배달의민족(배민)과 쿠팡이츠의 ‘무료배달’ 경쟁이 과열되면서 늘어난 비용 부담을",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 63.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-18T17:48:00+09:00",
-      "processed_at": "2026-11-18T23:53:17.966166+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠",
-        "무료배달"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "[2027 플랫폼 전망] 음식 배달의 경계 허문다…배민·쿠팡이츠 새로운 승...새 창 열림",
-          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308209",
           "channel": "네이버뉴스"
         }
       ]
@@ -1087,14 +1001,14 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 23.4,
+      "viral_score": 22.5,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-22T19:52:09+09:00",
-      "processed_at": "2026-12-25T03:12:13.942196+09:00",
+      "processed_at": "2026-12-25T07:45:14.886162+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1247,45 +1161,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "f0ad2ce053928e70bcf8da53609cf777",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.inews24.com/view/2038798",
-      "title": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림",
-      "summary": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림 17일 연합뉴스 보도에 따르면 청담동 아파트 입주자대표회의는 이날 내부 공지를 통해 배달 애플리케이션 운영사",
-      "sentiment": "negative",
-      "tags": [
-        "#소비자반응",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 46.1,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-17T20:44:46+09:00",
-      "processed_at": "2026-12-18T16:38:11.507805+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "\"집회로 불안·공포 가중\"…청담르엘, 배민·쿠팡에도 공문새 창 열림",
-          "url": "https://www.nocutnews.co.kr/news/6623048?utm_source=naver&utm_medium=article&utm_campaign=20261216195328",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "청담르엘 \"배달기사 처우 개선·집회, 배민·쿠팡이 해결해라\" 공문 보내새 창 열림",
-          "url": "https://zdnet.co.kr/view/?no=20261222160357",
-          "channel": "네이버뉴스"
-        }
-      ]
     },
     {
       "uid": "426db83589ef5d2055303246bfeeeef0",
@@ -2268,7 +2143,7 @@
       "tags": [
         "#가격·수수료",
         "#서비스·품질",
-        "#마케팅·광고"
+        "#점주·자영업"
       ],
       "viral_score": 15.4,
       "status": "Stable",
@@ -2276,7 +2151,7 @@
         "소비자"
       ],
       "published_at": "2026-12-18T11:00:17+09:00",
-      "processed_at": "2026-12-25T03:12:44.663890+09:00",
+      "processed_at": "2026-12-25T07:45:28.620357+09:00",
       "views": 0,
       "comments": 19,
       "matched_keywords": [
@@ -2424,6 +2299,40 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
+    },
+    {
+      "uid": "f0ad2ce053928e70bcf8da53609cf777",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.inews24.com/view/2038798",
+      "title": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림",
+      "summary": "청담르엘, 배민·쿠팡에 공문 \"선의의 입주민들 피해 지속\"새 창 열림 17일 연합뉴스 보도에 따르면 청담동 아파트 입주자대표회의는 이날 내부 공지를 통해 배달 애플리케이션 운영사",
+      "sentiment": "negative",
+      "tags": [
+        "#소비자반응",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 46.1,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-17T20:44:46+09:00",
+      "processed_at": "2026-12-18T16:38:11.507805+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "\"집회로 불안·공포 가중\"…청담르엘, 배민·쿠팡에도 공문새 창 열림",
+          "url": "https://www.nocutnews.co.kr/news/6623048?utm_source=naver&utm_medium=article&utm_campaign=20261216195328",
+          "channel": "네이버뉴스"
+        }
+      ]
     },
     {
       "uid": "bb81cd7499ea7d8aec884e7ac695baf2",
@@ -9007,32 +8916,37 @@
     "baemin": {
       "issues": [
         {
-          "uid": "9b27eaa76137a55f63f50608c54e6db7",
+          "uid": "266174e1d776826e36ed69c3e31017f2",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "http://www.bizwnews.com/news/articleView.html?idxno=156411",
-          "title": "우아한형제들, 배민아카데미 'AI 교육' 주목...누적 수강 37만8000명새 창 열림",
-          "summary": "우아한형제들, 배민아카데미 'AI 교육' 주목 누적 수강 37만8000명새 창 열림",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517624",
+          "title": "배민아카데미, 올해 외식업 교육 키워드는 AI…누적 수강생 37만명 돌파새 창 열림",
+          "summary": "배민아카데미, 올해 외식업 교육 키워드는 AI…누적 수강생 37만명 돌파새 창 열림 배민아카데미 2026년 연말 결산 \"올해의 키워드는 AI\" (사진=우아한형제들) 외식업 현장에서 AI를 가게",
           "sentiment": "neutral",
           "tags": [
             "#서비스·품질",
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 37.2,
+          "viral_score": 33.0,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
-          "published_at": "2026-12-25T02:39:00+09:00",
-          "processed_at": "2026-12-25T03:11:05.429606+09:00",
+          "published_at": "2026-12-25T06:00:00+09:00",
+          "processed_at": "2026-12-25T07:44:50.877150+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달의민족"
           ],
-          "duplicate_count": 5,
+          "duplicate_count": 4,
           "duplicates": [
+            {
+              "title": "우아한형제들, 배민아카데미 'AI 교육' 주목...누적 수강 37만8000명새 창 열림",
+              "url": "http://www.bizwnews.com/news/articleView.html?idxno=156411",
+              "channel": "네이버뉴스"
+            },
             {
               "title": "배민아카데미, 누적 수강생 37.8만명 돌파새 창 열림",
               "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670686",
@@ -9044,18 +8958,8 @@
               "channel": "네이버뉴스"
             },
             {
-              "title": "배민아카데미, 올해 교육 키워드는 AI…누적 수강생 37만8000명새 창 열림",
-              "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751618",
-              "channel": "네이버뉴스"
-            },
-            {
               "title": "배민아카데미 올해 교육 키워드는 'AI'···수강생 3만6642명 몰렸다새 창 열림",
               "url": "http://www.finomy.com/news/articleView.html?idxno=271068",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민아카데미 올해 3만 6642명 수강… 외식업 교육도 'AI 열풍'새 창 열림",
-              "url": "https://www.busan.com/view/busan/view.php?code=2026122414432642186",
               "channel": "네이버뉴스"
             }
           ]
@@ -9073,13 +8977,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 29.1,
+          "viral_score": 24.1,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-24T19:32:27+09:00",
-          "processed_at": "2026-12-25T03:11:32.891278+09:00",
+          "processed_at": "2026-12-25T07:45:01.574382+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9101,13 +9005,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 37.1,
+          "viral_score": 32.4,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-24T17:48:27+09:00",
-          "processed_at": "2026-12-25T03:11:09.852743+09:00",
+          "processed_at": "2026-12-25T07:44:55.406307+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9115,68 +9019,6 @@
           ],
           "duplicate_count": 0,
           "duplicates": []
-        },
-        {
-          "uid": "f4be5a7934cae15e0ea20c9e8ce25768",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365097",
-          "title": "CJ온스타일·배달의민족 이색 협업, 공개 하루 만에 117만 뷰 돌파새 창 열림",
-          "summary": "CJ온스타일·배달의민족 이색 협업, 공개 하루 만에 117만 뷰 돌파새 창 열림 선물은 CJ온스타일 고객용 '배민클럽' 무료 이용권이다",
-          "sentiment": "neutral",
-          "tags": [
-            "#가격·수수료",
-            "#서비스·품질",
-            "#마케팅·광고"
-          ],
-          "viral_score": 25.4,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-24T17:05:53+09:00",
-          "processed_at": "2026-12-25T03:11:22.229851+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "8286f4ff5943b416ac2bf9e3d46c809b",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600043184206",
-          "title": "CJ온스타일·배민, 엉뚱한 리뷰 하나로 뭉쳤다…SNS 협업 콘텐츠 '흥행'새 창 열림",
-          "summary": "CJ온스타일·배민, 엉뚱한 리뷰 하나로 뭉쳤다…SNS 협업 콘텐츠 '흥행'새 창 열림 CJ온스타일은 26일 하루 동안 '배민데이'를 열고 고객들에게 배민클럽 무료 이용권을 제공한다",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 40.2,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-24T17:00:41+09:00",
-          "processed_at": "2026-12-25T03:11:26.251477+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 1,
-          "duplicates": [
-            {
-              "title": "CJ온스타일·배민, 이색 콘텐츠 협업 하루 만에 117만뷰새 창 열림",
-              "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89772",
-              "channel": "네이버뉴스"
-            }
-          ]
         },
         {
           "uid": "eed185853a205f4bdcd74d304b684f0c",
@@ -9190,14 +9032,14 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 22.3,
+          "viral_score": 20.2,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
           "published_at": "2026-12-24T07:55:45+09:00",
-          "processed_at": "2026-12-25T03:11:40.798505+09:00",
+          "processed_at": "2026-12-25T07:45:16.769111+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9213,20 +9055,20 @@
           "url": "http://www.dailypop.kr/news/articleView.html?idxno=106132",
           "title": "쿠팡 와우 멤버십, 무료배달 '갑론을박'…소비자 혜택인가 불공정거래인...새 창 열림",
           "summary": "쿠팡 와우 멤버십, 무료배달 '갑론을박'…소비자 혜택인가 불공정거래인 배달의민족은 무료배달 서비스를 출시했고 요기요는 멤버십 구독료를 낮췄다",
-          "sentiment": "negative",
+          "sentiment": "neutral",
           "tags": [
             "#가격·수수료",
             "#서비스·품질",
             "#소비자반응"
           ],
-          "viral_score": 38.0,
+          "viral_score": 19.6,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
           "published_at": "2026-12-23T10:10:00+09:00",
-          "processed_at": "2026-12-25T03:12:38.655099+09:00",
+          "processed_at": "2026-12-25T07:45:25.702856+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9234,84 +9076,27 @@
           ],
           "duplicate_count": 0,
           "duplicates": []
-        },
-        {
-          "uid": "b065637f616587ed89358ebed9ea284a",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://dealsite.co.kr/articles/174813",
-          "title": "[티메프법 마주한 이커머스] [우아한형제들] 배민 '선불수수료 일괄 3%'...새 창 열림",
-          "summary": "[티메프법 마주한 이커머스] [우아한형제들] 배민 '선불수수료 일괄 3%' 결제수수료 공시 법제화, 배민은 단일 요율에 업계 평균 웃돌아 배달의민족 운영사 우아한형제들이 개정 전자금융",
-          "sentiment": "negative",
-          "tags": [
-            "#가격·수수료",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 36.8,
-          "status": "Stable",
-          "stakeholders": [
-            "점주"
-          ],
-          "published_at": "2026-12-23T07:00:00+09:00",
-          "processed_at": "2026-12-25T03:12:06.030409+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
         }
       ],
-      "total": 8,
-      "avg_score": 33.3,
+      "total": 5,
+      "avg_score": 25.9,
       "ratio": {
-        "negative": 25,
-        "positive": 38,
-        "neutral": 38
+        "negative": 0,
+        "positive": 40,
+        "neutral": 60
       },
-      "mentions": 16
+      "mentions": 10
     },
     "coupang": {
-      "issues": [
-        {
-          "uid": "e6f3ac8f1745a45d4ad5b4a10499e1ad",
-          "brand": "쿠팡이츠",
-          "channel": "네이버뉴스",
-          "url": "https://www.segye.com/newsView/20261222516339?OutUrl=naver",
-          "title": "“쿠팡이츠 구매 강제성 없어… 공정위 과도한 규제 안 된다”새 창 열림",
-          "summary": "“쿠팡이츠 구매 강제성 없어… 공정위 과도한 규제 안 된다”새 창 열림 그는 “쿠팡이츠의 무료배달 혜택에 대응해 ‘배민’(배달의민족)은 무료배달 혜택을 도입했고, ‘요기요’는 멤버",
-          "sentiment": "neutral",
-          "tags": [
-            "#가격·수수료",
-            "#서비스·품질",
-            "#기업·정책"
-          ],
-          "viral_score": 22.5,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-23T06:00:00+09:00",
-          "processed_at": "2026-12-25T03:12:10.153382+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "쿠팡이츠"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        }
-      ],
-      "total": 1,
-      "avg_score": 22.5,
+      "issues": [],
+      "total": 0,
+      "avg_score": 0,
       "ratio": {
         "negative": 0,
         "positive": 0,
-        "neutral": 100
+        "neutral": 0
       },
-      "mentions": 3
+      "mentions": 2
     }
   }
 }
