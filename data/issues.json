@@ -1,30 +1,132 @@
 {
-  "updated_at": "2026-12-26T08:51:15.384384+09:00",
+  "updated_at": "2026-12-26T12:51:28.385247+09:00",
   "hot": [
     {
-      "uid": "6e7ab82375d086772e2a32a2b3540a2a",
+      "uid": "1629cbd52fee5c4bdc9ef0f281ca5f06",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225023400030?input=1195m",
-      "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장새 창 열림",
-      "summary": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장새 창 열림 'B마트' 상반기 주문·거래액 42% 증가 'B뷰티' 지방 대도시로 확대…패션 상품도 1시간 배송 우아한형제",
+      "url": "https://www.etnews.com/20261226000009",
+      "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑새 창 열림",
+      "summary": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑새 창 열림 우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 ",
       "sentiment": "positive",
       "tags": [
         "#서비스·품질",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 47.0,
+      "viral_score": 44.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-26T07:00:00+09:00",
-      "processed_at": "2026-12-26T08:50:41.648736+09:00",
+      "published_at": "2026-12-26T09:05:41+09:00",
+      "processed_at": "2026-12-26T12:50:36.245944+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장새 창 열림",
+          "url": "https://www.yna.co.kr/view/AKR20261225023400030?input=1195m",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "b43b20b6cf3a0f0d3ff16959b88e64c6",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.m-economynews.com/news/article.html?no=74825",
+      "title": "원룸·오피스텔 거주자 56.5% 무료배달 이용...1인 가구 배달비 부담 민...새 창 열림",
+      "summary": "원룸·오피스텔 거주자 56 1인 가구 배달비 부담 민",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 39.7,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-12-26T12:01:36+09:00",
+      "processed_at": "2026-12-26T12:50:54.641293+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달비",
+        "무료배달"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마새 창 열림",
+          "url": "https://www.yna.co.kr/view/AKR20261225062800030?input=1195m",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "2b114a3cecff868e899f6f21fd5224da",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612260017",
+      "title": "무료배달 없으면 주문 반토막…수수료 상한제 딜레마새 창 열림",
+      "summary": "무료배달 없으면 주문 반토막…수수료 상한제 딜레마새 창 열림 배달앱 수수료 상한제 도입에 따른 무료배달 축소 가능성을 두고 소비자 부담이 커질 수 있다는 우려가 나온다",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#기업·정책"
+      ],
+      "viral_score": 39.1,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-26T11:32:41+09:00",
+      "processed_at": "2026-12-26T12:50:57.103624+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "무료배달"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "769a5679d8cf5f607f559fc06cca4612",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.ceoscoredaily.com/page/view/2026122316424793458",
+      "title": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡...새 창 열림",
+      "summary": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡 25일 업계에 따르면 배달의민족(배민) 운영사 우아한형제들은 이달 말 종료 예정이던 1인분 배달 서비스 ‘한",
+      "sentiment": "negative",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 33.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-25T07:00:00+09:00",
+      "processed_at": "2026-12-26T12:51:13.674641+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -42,76 +144,18 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 36.8,
+      "viral_score": 32.7,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-26T08:00:40+09:00",
-      "processed_at": "2026-12-26T08:50:39.334147+09:00",
+      "processed_at": "2026-12-26T12:50:38.942020+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "042b8a347f9f2ada3e8ab7fd51503d89",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "http://www.yonhapnewstv.co.kr/news/AKR20261225164310WBH",
-      "title": "배달앱서 수산물 허위표시 업소 등 4곳 적발새 창 열림",
-      "summary": "배달앱서 수산물 허위표시 업소 등 4곳 적발새 창 열림 특사경은 10월부터 지난달까지 두 달간 외식업체와 식품 제조·판매업소 등 100여곳을 대상으로 기획수사를 벌",
-      "sentiment": "negative",
-      "tags": [
-        "#소비자반응",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 36.5,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-25T07:43:11+09:00",
-      "processed_at": "2026-12-26T08:50:54.827211+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "769a5679d8cf5f607f559fc06cca4612",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.ceoscoredaily.com/page/view/2026122316424793458",
-      "title": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡...새 창 열림",
-      "summary": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡 25일 업계에 따르면 배달의민족(배민) 운영사 우아한형제들은 이달 말 종료 예정이던 1인분 배달 서비스 ‘한",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#서비스·품질",
-        "#마케팅·광고"
-      ],
-      "viral_score": 35.9,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-25T07:00:00+09:00",
-      "processed_at": "2026-12-26T08:51:06.187675+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -129,13 +173,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 30.8,
+      "viral_score": 27.6,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-25T17:08:59+09:00",
-      "processed_at": "2026-12-26T08:50:43.936043+09:00",
+      "processed_at": "2026-12-26T12:50:44.606422+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -144,8 +188,8 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "배민아카데미 \"올해의 키워드는 AI\"...누적 수강생 37만8000명 돌파새 창 열림",
-          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56375",
+          "title": "배민아카데미 올해 3만 6642명 수강… 외식업 교육도 'AI 열풍'새 창 열림",
+          "url": "https://www.busan.com/view/busan/view.php?code=2026122414432642186",
           "channel": "네이버뉴스"
         }
       ]
@@ -163,45 +207,17 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 28.9,
+      "viral_score": 26.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-25T14:50:00+09:00",
-      "processed_at": "2026-12-26T08:50:46.203890+09:00",
+      "processed_at": "2026-12-26T12:50:47.373749+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "97bfd982722dc663c21035144b01a067",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.donga.com/news/Economy/article/all/20261225/135267573/2",
-      "title": "쏟아지는 ‘AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열새 창 열림",
-      "summary": "쏟아지는 ‘AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열새 창 열림 이에 국내 쇼핑 플랫폼 G마켓과 무신사, 배달 앱 요기요 등도 메타, 오픈AI 등과 손잡고 AI 에이전트와 ",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 27.8,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-26T01:40:00+09:00",
-      "processed_at": "2026-12-26T08:50:52.528381+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -219,13 +235,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 8.4,
+      "viral_score": 7.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-24T19:32:27+09:00",
-      "processed_at": "2026-12-26T08:50:47.957950+09:00",
+      "processed_at": "2026-12-26T12:50:49.200033+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -236,6 +252,107 @@
     }
   ],
   "feed": [
+    {
+      "uid": "b43b20b6cf3a0f0d3ff16959b88e64c6",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.m-economynews.com/news/article.html?no=74825",
+      "title": "원룸·오피스텔 거주자 56.5% 무료배달 이용...1인 가구 배달비 부담 민...새 창 열림",
+      "summary": "원룸·오피스텔 거주자 56 1인 가구 배달비 부담 민",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 39.7,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-12-26T12:01:36+09:00",
+      "processed_at": "2026-12-26T12:50:54.641293+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달비",
+        "무료배달"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마새 창 열림",
+          "url": "https://www.yna.co.kr/view/AKR20261225062800030?input=1195m",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "a8b7d9728a9777b56bd43b60c00da489",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.ceoscoredaily.com/page/view/2026091616513276662",
+      "title": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부...새 창 열림",
+      "summary": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부 중소벤처기업부는 저렴한 수수료를 내세운 공공·상생배달앱에 1200억원대 예산을 편성했고, 국회에서는 민간 배",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 84.3,
+      "status": "Hot",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-09-16T17:22:18+09:00",
+      "processed_at": "2026-09-16T18:05:28.339759+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "무료배달 없으면 주문 반토막…수수료 상한제 딜레마새 창 열림",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612260017",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "1629cbd52fee5c4bdc9ef0f281ca5f06",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.etnews.com/20261226000009",
+      "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑새 창 열림",
+      "summary": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑새 창 열림 우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 ",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 44.2,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-26T09:05:41+09:00",
+      "processed_at": "2026-12-26T12:50:36.245944+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
     {
       "uid": "8bb8d75b1d2acb027d8e6b005b1403dd",
       "brand": "배달의민족",
@@ -249,14 +366,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 36.8,
+      "viral_score": 32.7,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-26T08:00:40+09:00",
-      "processed_at": "2026-12-26T08:50:39.334147+09:00",
+      "processed_at": "2026-12-26T12:50:38.942020+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -358,11 +475,16 @@
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 3,
+      "duplicate_count": 4,
       "duplicates": [
         {
           "title": "배민아카데미, 누적 수강생 37만8000명 돌파…올해 교육 키워드는 AI새 창 열림",
           "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175499",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민아카데미 올해 3만 6642명 수강… 외식업 교육도 'AI 열풍'새 창 열림",
+          "url": "https://www.busan.com/view/busan/view.php?code=2026122414432642186",
           "channel": "네이버뉴스"
         },
         {
@@ -418,13 +540,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 28.9,
+      "viral_score": 26.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-25T14:50:00+09:00",
-      "processed_at": "2026-12-26T08:50:46.203890+09:00",
+      "processed_at": "2026-12-26T12:50:47.373749+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -432,40 +554,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "45c9a2dfec96394a14e25123f42e1567",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569807",
-      "title": "피자·햄버거 배달앱서 '알레르기 정보' 누락…174곳 적발새 창 열림",
-      "summary": "피자·햄버거 배달앱서 '알레르기 정보' 누락…174곳 적발새 창 열림 배달의민족·쿠팡이츠·요기요·땡겨요 등 4개 배달앱을 통해 판매하는 업소 1만4335곳 가운데 174곳(1",
-      "sentiment": "negative",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 63.6,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-09T08:56:54+09:00",
-      "processed_at": "2026-12-09T09:36:27.929547+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배달앱서 수산물 허위표시 업소 등 4곳 적발새 창 열림",
-          "url": "http://www.yonhapnewstv.co.kr/news/AKR20261225164310WBH",
-          "channel": "네이버뉴스"
-        }
-      ]
     },
     {
       "uid": "3e87f88d368272a2aa09e86ede0714ee",
@@ -516,13 +604,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 8.4,
+      "viral_score": 7.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-24T19:32:27+09:00",
-      "processed_at": "2026-12-26T08:50:47.957950+09:00",
+      "processed_at": "2026-12-26T12:50:49.200033+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -776,14 +864,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 13.4,
+      "viral_score": 12.9,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-24T07:55:45+09:00",
-      "processed_at": "2026-12-26T08:51:08.125233+09:00",
+      "processed_at": "2026-12-26T12:51:16.506265+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -805,14 +893,14 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 35.1,
+      "viral_score": 34.1,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-24T07:00:00+09:00",
-      "processed_at": "2026-12-26T08:50:57.068784+09:00",
+      "processed_at": "2026-12-26T12:51:02.585781+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -959,13 +1047,13 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 31.3,
+      "viral_score": 30.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-23T10:10:00+09:00",
-      "processed_at": "2026-12-26T08:51:13.002044+09:00",
+      "processed_at": "2026-12-26T12:51:25.393548+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1117,14 +1205,14 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 19.7,
+      "viral_score": 19.5,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-22T19:52:09+09:00",
-      "processed_at": "2026-12-26T08:51:03.771337+09:00",
+      "processed_at": "2026-12-26T12:51:10.840061+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -3795,6 +3883,34 @@
       ],
       "published_at": "2026-12-09T09:22:41+09:00",
       "processed_at": "2026-12-09T09:36:41.394886+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "45c9a2dfec96394a14e25123f42e1567",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569807",
+      "title": "피자·햄버거 배달앱서 '알레르기 정보' 누락…174곳 적발새 창 열림",
+      "summary": "피자·햄버거 배달앱서 '알레르기 정보' 누락…174곳 적발새 창 열림 배달의민족·쿠팡이츠·요기요·땡겨요 등 4개 배달앱을 통해 판매하는 업소 1만4335곳 가운데 174곳(1",
+      "sentiment": "negative",
+      "tags": [
+        "#서비스·품질",
+        "#소비자반응",
+        "#마케팅·광고"
+      ],
+      "viral_score": 63.6,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-09T08:56:54+09:00",
+      "processed_at": "2026-12-09T09:36:27.929547+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -8788,96 +8904,45 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "4b2efa2b3e1edeb5c779a226063811ca",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.sentv.co.kr/article/view/sentv202611170101",
-      "title": "배민, 배달·음식 별점 분리…가게 평점에 음식 평가만 반영새 창 열림",
-      "summary": "배민, 배달·음식 별점 분리…가게 평점에 음식 평가만 반영새 창 열림 한편 배달앱 리뷰 정책을 둘러싼 소비자 불만도 이어지고 있다",
-      "sentiment": "negative",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#마케팅·광고"
-      ],
-      "viral_score": 57.3,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-17T10:52:02+09:00",
-      "processed_at": "2026-11-17T14:42:50.985921+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "ff4ae9075a79f4b62e2c4e0ba40c7546",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.mk.co.kr/article/12210906",
-      "title": "무료 배달 이어 ‘7일 전 예약’...쿠팡, 日 배달앱 공략 박차새 창 열림",
-      "summary": "무료 배달 이어 ‘7일 전 예약’ 쿠팡, 日 배달앱 공략 박차새 창 열림",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 29.5,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-11-17T09:45:31+09:00",
-      "processed_at": "2026-11-18T08:26:37.256445+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "ee424591bf8b83aa8942f164afcfc993",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.sidae.com/article/2026111709180272375",
-      "title": "'배달 탓 별점 테러' 없다…음식점주 숙원 푼 배민새 창 열림",
-      "summary": "'배달 탓 별점 테러' 없다…음식점주 숙원 푼 배민새 창 열림 앞서 배민셀프서비스 점주 설문조사에서는 배달 품질 평가가 음식 평가에 섞이고 오래 쌓은 리뷰가 표시 건수에서",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 17.9,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-11-17T09:42:39+09:00",
-      "processed_at": "2026-11-18T08:25:57.847004+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
     "baemin": {
       "issues": [
+        {
+          "uid": "1629cbd52fee5c4bdc9ef0f281ca5f06",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://www.etnews.com/20261226000009",
+          "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑새 창 열림",
+          "summary": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑새 창 열림 우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 ",
+          "sentiment": "positive",
+          "tags": [
+            "#서비스·품질",
+            "#마케팅·광고",
+            "#기업·정책"
+          ],
+          "viral_score": 44.2,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2026-12-26T09:05:41+09:00",
+          "processed_at": "2026-12-26T12:50:36.245944+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 1,
+          "duplicates": [
+            {
+              "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장새 창 열림",
+              "url": "https://www.yna.co.kr/view/AKR20261225023400030?input=1195m",
+              "channel": "네이버뉴스"
+            }
+          ]
+        },
         {
           "uid": "8bb8d75b1d2acb027d8e6b005b1403dd",
           "brand": "배달의민족",
@@ -8891,46 +8956,18 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 36.8,
+          "viral_score": 32.7,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
           "published_at": "2026-12-26T08:00:40+09:00",
-          "processed_at": "2026-12-26T08:50:39.334147+09:00",
+          "processed_at": "2026-12-26T12:50:38.942020+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달앱"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "6e7ab82375d086772e2a32a2b3540a2a",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261225023400030?input=1195m",
-          "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장새 창 열림",
-          "summary": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장새 창 열림 'B마트' 상반기 주문·거래액 42% 증가 'B뷰티' 지방 대도시로 확대…패션 상품도 1시간 배송 우아한형제",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 47.0,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-26T07:00:00+09:00",
-          "processed_at": "2026-12-26T08:50:41.648736+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
           ],
           "duplicate_count": 0,
           "duplicates": []
@@ -8948,13 +8985,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 30.8,
+          "viral_score": 27.6,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-25T17:08:59+09:00",
-          "processed_at": "2026-12-26T08:50:43.936043+09:00",
+          "processed_at": "2026-12-26T12:50:44.606422+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -8963,8 +9000,8 @@
           "duplicate_count": 1,
           "duplicates": [
             {
-              "title": "배민아카데미 \"올해의 키워드는 AI\"...누적 수강생 37만8000명 돌파새 창 열림",
-              "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56375",
+              "title": "배민아카데미 올해 3만 6642명 수강… 외식업 교육도 'AI 열풍'새 창 열림",
+              "url": "https://www.busan.com/view/busan/view.php?code=2026122414432642186",
               "channel": "네이버뉴스"
             }
           ]
@@ -8982,13 +9019,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 28.9,
+          "viral_score": 26.0,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-25T14:50:00+09:00",
-          "processed_at": "2026-12-26T08:50:46.203890+09:00",
+          "processed_at": "2026-12-26T12:50:47.373749+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9010,13 +9047,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 8.4,
+          "viral_score": 7.2,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-24T19:32:27+09:00",
-          "processed_at": "2026-12-26T08:50:47.957950+09:00",
+          "processed_at": "2026-12-26T12:50:49.200033+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9027,13 +9064,13 @@
         }
       ],
       "total": 5,
-      "avg_score": 30.4,
+      "avg_score": 27.5,
       "ratio": {
         "negative": 0,
         "positive": 80,
         "neutral": 20
       },
-      "mentions": 7
+      "mentions": 8
     },
     "coupang": {
       "issues": [],
