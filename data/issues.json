@@ -1,46 +1,34 @@
 {
-  "updated_at": "2026-12-29T23:19:33.074156+09:00",
+  "updated_at": "2026-12-30T07:09:57.676422+09:00",
   "hot": [
     {
-      "uid": "d4ce0f31d6f57e537611280acb472c22",
-      "brand": "배달앱 일반",
+      "uid": "ebf5367aa83510cdb2c4d5af6f248ef2",
+      "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "http://www.breaknews.com/1265075",
-      "title": "컨슈머워치 \"배달앱 수수료 상한제, 배달비 인상·할인 축소 우려\"새 창 열림",
-      "summary": "컨슈머워치 \"배달앱 수수료 상한제, 배달비 인상·할인 축소 우려\"새 창 열림 이에 컨슈머워치는 \"위원장의 설명에서 정작 소비자가 내는 배달비와 음식값이 어떻게 달라질지에 대한 언급을",
-      "sentiment": "negative",
+      "url": "https://www.news2day.co.kr/article/20261217500077",
+      "title": "[광고로 본 경영 - 배달의민족 ①] '돈워리, B마트', 30분 장보기에 담은...새 창 열림",
+      "summary": "[광고로 본 경영 - 배달의민족 ①] '돈워리, B마트', 30분 장보기에 담은 배민은 2025년 6월 1만 원 이하 주문의 중개이용료를 면제하는 상생안에 합의했다",
+      "sentiment": "positive",
       "tags": [
-        "#가격·수수료",
         "#서비스·품질",
-        "#마케팅·광고"
+        "#점주·자영업",
+        "#기업·정책"
       ],
-      "viral_score": 65.5,
+      "viral_score": 58.0,
       "status": "Rising",
       "stakeholders": [
         "소비자",
         "점주"
       ],
-      "published_at": "2026-12-29T15:06:00+09:00",
-      "processed_at": "2026-12-29T23:19:30.515705+09:00",
+      "published_at": "2026-12-30T07:08:00+09:00",
+      "processed_at": "2026-12-30T07:09:35.414657+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달비",
-        "배달앱"
+        "배달의민족"
       ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "시민단체, 국회 앞서 '배달앱 수수료 상한제' 철회 촉구 집회새 창 열림",
-          "url": "http://www.breaknews.com/1265233",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배달앱 수수료 상한제, 소비자 66.8%가 주문 절반으로 줄인다새 창 열림",
-          "url": "https://www.wikitree.co.kr/articles/1187420",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "019a57c95e150d6de343363092016a4c",
@@ -51,17 +39,17 @@
       "summary": "배민, 탈퇴까지 11단계 '미로 설계'…닫아도 또 뜨는 멤버십 권유, 소비 공정위, 취소·탈퇴 방해 판단기준 구체화…배민 탈퇴 메뉴 접근성 논란 정부가 온라인 플랫폼의 다크패턴에 대한",
       "sentiment": "negative",
       "tags": [
+        "#서비스·품질",
         "#소비자반응",
-        "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 64.3,
+      "viral_score": 54.3,
       "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-29T14:16:09+09:00",
-      "processed_at": "2026-12-29T23:19:02.431991+09:00",
+      "processed_at": "2026-12-30T07:09:10.108827+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -69,6 +57,42 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
+    },
+    {
+      "uid": "3cae953862e3fb0d71e764b9560ca73c",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61782",
+      "title": "이광재, 배달앱 수수료·배달비 차감 후 간이과세 판정 추진새 창 열림",
+      "summary": "이광재, 배달앱 수수료·배달비 차감 후 간이과세 판정 추진새 창 열림 배달플랫폼에 지급하는 각종 수수료와 배달비 등을 매출액에서 제외해 영세 음식점 등의 간이과세 적용 여부를 판",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#점주·자영업",
+        "#기업·정책"
+      ],
+      "viral_score": 52.5,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-30T06:14:32+09:00",
+      "processed_at": "2026-12-30T07:08:49.084965+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달비",
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "이광재 의원, 배달앱 수수료 매출서 제외…'가짜 부자식당 방지법' 발의새 창 열림",
+          "url": "https://www.kado.net/news/articleView.html?idxno=2094496",
+          "channel": "네이버뉴스"
+        }
+      ]
     },
     {
       "uid": "1cb56ff6f99c27d26500f016df8a1702",
@@ -83,13 +107,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 59.8,
-      "status": "Rising",
+      "viral_score": 49.7,
+      "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-29T14:46:49+09:00",
-      "processed_at": "2026-12-29T23:19:12.330866+09:00",
+      "processed_at": "2026-12-30T07:09:26.758649+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -99,30 +123,30 @@
       "duplicates": []
     },
     {
-      "uid": "ebf5367aa83510cdb2c4d5af6f248ef2",
-      "brand": "배달의민족",
+      "uid": "295362768ebf3edff7c1542698cd041c",
+      "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.news2day.co.kr/article/20261217500077",
-      "title": "[광고로 본 경영 - 배달의민족 ①] '돈워리, B마트', 30분 장보기에 담은...새 창 열림",
-      "summary": "[광고로 본 경영 - 배달의민족 ①] '돈워리, B마트', 30분 장보기에 담은 배민은 2025년 6월 1만 원 이하 주문의 중개이용료를 면제하는 상생안에 합의했다",
-      "sentiment": "positive",
+      "url": "http://www.breaknews.com/1265233",
+      "title": "시민단체, 국회 앞서 '배달앱 수수료 상한제' 철회 촉구 집회새 창 열림",
+      "summary": "시민단체, 국회 앞서 '배달앱 수수료 상한제' 철회 촉구 집회새 창 열림 서울소비자공익네트워크는 29일 국회 정문 앞에서 국회에 계류 중인 '배달앱 수수료 상한제' 관련 법안의 철회",
+      "sentiment": "negative",
       "tags": [
-        "#점주·자영업",
         "#소비자반응",
+        "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 58.0,
-      "status": "Rising",
+      "viral_score": 46.0,
+      "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
-      "published_at": "2026-12-29T23:18:00+09:00",
-      "processed_at": "2026-12-29T23:19:17.531466+09:00",
+      "published_at": "2026-12-29T16:05:00+09:00",
+      "processed_at": "2026-12-30T07:08:52.472217+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달의민족"
+        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -140,26 +164,20 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 34.9,
+      "viral_score": 28.7,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-29T17:48:50+09:00",
-      "processed_at": "2026-12-29T23:18:57.658749+09:00",
+      "processed_at": "2026-12-30T07:09:06.421500+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "이광재 의원, 배달앱 수수료 매출서 제외…'가짜 부자식당 방지법' 발의새 창 열림",
-          "url": "https://www.kado.net/news/articleView.html?idxno=2094496",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "12ff0f934f5898fee0be9644eba38514",
@@ -174,13 +192,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 33.7,
+      "viral_score": 27.8,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-29T16:28:10+09:00",
-      "processed_at": "2026-12-29T23:18:46.526889+09:00",
+      "processed_at": "2026-12-30T07:08:42.615396+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -202,26 +220,20 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 32.5,
+      "viral_score": 26.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-29T18:18:50+09:00",
-      "processed_at": "2026-12-29T23:18:55.271186+09:00",
+      "processed_at": "2026-12-30T07:09:02.076587+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "대구 공공배달앱 내년 1월부터 '땡겨요'로 새출발새 창 열림",
-          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439776",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "d4a070894b693e0295c4a11c196f43fa",
@@ -236,14 +248,14 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 29.0,
+      "viral_score": 23.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-29T14:14:49+09:00",
-      "processed_at": "2026-12-29T23:19:15.057518+09:00",
+      "processed_at": "2026-12-30T07:09:31.071771+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -265,7 +277,7 @@
         "#서비스·품질",
         "#점주·자영업"
       ],
-      "viral_score": 23.8,
+      "viral_score": 22.3,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -273,42 +285,11 @@
         "라이더"
       ],
       "published_at": "2026-12-28T08:50:15+09:00",
-      "processed_at": "2026-12-29T23:19:04.981895+09:00",
+      "processed_at": "2026-12-30T07:09:14.295208+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "무료배달"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "1b6a2c47f74441f11308d6a2ceef0f54",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.thebigdata.co.kr/view.php?ud=2026122415352078389511086197_23",
-      "title": "배달의민족, 11월 배달앱 관심도 압도적 1위…쿠팡이츠·요기요 뒤이어새 창 열림",
-      "summary": "배달의민족, 11월 배달앱 관심도 압도적 1위…쿠팡이츠·요기요 뒤이어새 창 열림 지난 11월 에펨코리아의 한 이용자는 \"배달의민족 라이더 전용 브랜드인 배민라이더웨어의 방한용품을 땡스박스에",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#라이더",
-        "#감동·긍정"
-      ],
-      "viral_score": 21.8,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "라이더"
-      ],
-      "published_at": "2026-12-28T08:04:49+09:00",
-      "processed_at": "2026-12-29T23:19:27.910783+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠",
-        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -324,8 +305,8 @@
       "summary": "[광고로 본 경영 - 배달의민족 ①] '돈워리, B마트', 30분 장보기에 담은 배민은 2025년 6월 1만 원 이하 주문의 중개이용료를 면제하는 상생안에 합의했다",
       "sentiment": "positive",
       "tags": [
+        "#서비스·품질",
         "#점주·자영업",
-        "#소비자반응",
         "#기업·정책"
       ],
       "viral_score": 58.0,
@@ -334,8 +315,8 @@
         "소비자",
         "점주"
       ],
-      "published_at": "2026-12-29T23:18:00+09:00",
-      "processed_at": "2026-12-29T23:19:17.531466+09:00",
+      "published_at": "2026-12-30T07:08:00+09:00",
+      "processed_at": "2026-12-30T07:09:35.414657+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -351,40 +332,37 @@
       ]
     },
     {
-      "uid": "1e7a9c75627ba6100b3f4b9d0b289be3",
+      "uid": "3cae953862e3fb0d71e764b9560ca73c",
       "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294954",
-      "title": "1만원 팔면 3000원 가까이 배달앱 몫…與 '가짜 부자식당 방지법' 추진새 창 열림",
-      "summary": "1만원 팔면 3000원 가까이 배달앱 몫…與 '가짜 부자식당 방지법' 추진새 창 열림 더불어민주당에서 배달앱이 떼 간 돈까지 매출로 잡혀 작은 가게가 '서류상 부자'로 분류되는 문제를 바로잡기 ",
-      "sentiment": "neutral",
+      "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61782",
+      "title": "이광재, 배달앱 수수료·배달비 차감 후 간이과세 판정 추진새 창 열림",
+      "summary": "이광재, 배달앱 수수료·배달비 차감 후 간이과세 판정 추진새 창 열림 배달플랫폼에 지급하는 각종 수수료와 배달비 등을 매출액에서 제외해 영세 음식점 등의 간이과세 적용 여부를 판",
+      "sentiment": "positive",
       "tags": [
+        "#가격·수수료",
         "#점주·자영업",
-        "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 34.9,
-      "status": "Stable",
+      "viral_score": 52.5,
+      "status": "Rising",
       "stakeholders": [
+        "소비자",
         "점주"
       ],
-      "published_at": "2026-12-29T17:48:50+09:00",
-      "processed_at": "2026-12-29T23:18:57.658749+09:00",
+      "published_at": "2026-12-30T06:14:32+09:00",
+      "processed_at": "2026-12-30T07:08:49.084965+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
+        "배달비",
         "배달앱"
       ],
-      "duplicate_count": 2,
+      "duplicate_count": 1,
       "duplicates": [
         {
           "title": "이광재 의원, 배달앱 수수료 매출서 제외…'가짜 부자식당 방지법' 발의새 창 열림",
           "url": "https://www.kado.net/news/articleView.html?idxno=2094496",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "\"2만원 팔아도 3000원은 수수료?\"…배달앱 규제 결국 '무산'새 창 열림",
-          "url": "https://www.hankyung.com/article/202612147620g",
           "channel": "네이버뉴스"
         }
       ]
@@ -423,25 +401,25 @@
       ]
     },
     {
-      "uid": "73d89a047c19f9561649d3694b063496",
-      "brand": "배달의민족",
+      "uid": "1e7a9c75627ba6100b3f4b9d0b289be3",
+      "brand": "배달앱 일반",
       "channel": "네이버뉴스",
-      "url": "https://www.munhwa.com/article/11639082?ref=naver",
-      "title": "공공배달앱 딜레마 6년[오후여담]새 창 열림",
-      "summary": "공공배달앱 딜레마 6년[오후여담]새 창 열림 이재명 대통령이 경기지사 시절이던 2020년 배달앱 1위 업체인 ‘배달의민족’이 수수료 부과 방식을 바꾸려 ",
-      "sentiment": "negative",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294954",
+      "title": "1만원 팔면 3000원 가까이 배달앱 몫…與 '가짜 부자식당 방지법' 추진새 창 열림",
+      "summary": "1만원 팔면 3000원 가까이 배달앱 몫…與 '가짜 부자식당 방지법' 추진새 창 열림 더불어민주당에서 배달앱이 떼 간 돈까지 매출로 잡혀 작은 가게가 '서류상 부자'로 분류되는 문제를 바로잡기 ",
+      "sentiment": "neutral",
       "tags": [
         "#점주·자영업",
-        "#마케팅·광고",
+        "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 65.5,
-      "status": "Rising",
+      "viral_score": 28.7,
+      "status": "Stable",
       "stakeholders": [
         "점주"
       ],
-      "published_at": "2026-12-16T10:55:20+09:00",
-      "processed_at": "2026-12-16T16:00:47.185305+09:00",
+      "published_at": "2026-12-29T17:48:50+09:00",
+      "processed_at": "2026-12-30T07:09:06.421500+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -450,54 +428,8 @@
       "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "대구 공공배달앱 내년 1월부터 '땡겨요'로 새출발새 창 열림",
-          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439776",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "a8b7d9728a9777b56bd43b60c00da489",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "https://www.ceoscoredaily.com/page/view/2026091616513276662",
-      "title": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부...새 창 열림",
-      "summary": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부 중소벤처기업부는 저렴한 수수료를 내세운 공공·상생배달앱에 1200억원대 예산을 편성했고, 국회에서는 민간 배",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 84.3,
-      "status": "Hot",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-09-16T17:22:18+09:00",
-      "processed_at": "2026-09-16T18:05:28.339759+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 3,
-      "duplicates": [
-        {
-          "title": "컨슈머워치 \"배달앱 수수료 상한제, 배달비 인상·할인 축소 우려\"새 창 열림",
-          "url": "http://www.breaknews.com/1265075",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "시민단체, 국회 앞서 '배달앱 수수료 상한제' 철회 촉구 집회새 창 열림",
-          "url": "http://www.breaknews.com/1265233",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배달앱 수수료 상한제, 소비자 66.8%가 주문 절반으로 줄인다새 창 열림",
-          "url": "https://www.wikitree.co.kr/articles/1187420",
+          "title": "\"2만원 팔아도 3000원은 수수료?\"…배달앱 규제 결국 '무산'새 창 열림",
+          "url": "https://www.hankyung.com/article/202612147620g",
           "channel": "네이버뉴스"
         }
       ]
@@ -538,6 +470,42 @@
       ]
     },
     {
+      "uid": "a8b7d9728a9777b56bd43b60c00da489",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "https://www.ceoscoredaily.com/page/view/2026091616513276662",
+      "title": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부...새 창 열림",
+      "summary": "배달앱 수수료 상한제 논란 ‘재점화’…‘15% 제한’ 입법 급물살, 부 중소벤처기업부는 저렴한 수수료를 내세운 공공·상생배달앱에 1200억원대 예산을 편성했고, 국회에서는 민간 배",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 84.3,
+      "status": "Hot",
+      "stakeholders": [
+        "소비자",
+        "점주",
+        "라이더"
+      ],
+      "published_at": "2026-09-16T17:22:18+09:00",
+      "processed_at": "2026-09-16T18:05:28.339759+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "시민단체, 국회 앞서 '배달앱 수수료 상한제' 철회 촉구 집회새 창 열림",
+          "url": "http://www.breaknews.com/1265233",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
       "uid": "1cb56ff6f99c27d26500f016df8a1702",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -550,13 +518,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 59.8,
-      "status": "Rising",
+      "viral_score": 49.7,
+      "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-29T14:46:49+09:00",
-      "processed_at": "2026-12-29T23:19:12.330866+09:00",
+      "processed_at": "2026-12-30T07:09:26.758649+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -574,17 +542,17 @@
       "summary": "배민, 탈퇴까지 11단계 '미로 설계'…닫아도 또 뜨는 멤버십 권유, 소비 공정위, 취소·탈퇴 방해 판단기준 구체화…배민 탈퇴 메뉴 접근성 논란 정부가 온라인 플랫폼의 다크패턴에 대한",
       "sentiment": "negative",
       "tags": [
+        "#서비스·품질",
         "#소비자반응",
-        "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 64.3,
+      "viral_score": 54.3,
       "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-29T14:16:09+09:00",
-      "processed_at": "2026-12-29T23:19:02.431991+09:00",
+      "processed_at": "2026-12-30T07:09:10.108827+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -606,14 +574,14 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 29.0,
+      "viral_score": 23.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-29T14:14:49+09:00",
-      "processed_at": "2026-12-29T23:19:15.057518+09:00",
+      "processed_at": "2026-12-30T07:09:31.071771+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -819,17 +787,17 @@
       "sentiment": "neutral",
       "tags": [
         "#서비스·품질",
-        "#라이더",
+        "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 17.9,
+      "viral_score": 16.4,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-28T07:30:00+09:00",
-      "processed_at": "2026-12-29T23:19:07.420126+09:00",
+      "processed_at": "2026-12-30T07:09:18.831155+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1173,13 +1141,13 @@
           "channel": "네이버뉴스"
         },
         {
-          "title": "배민아카데미 \"올해의 키워드는 AI\"...누적 수강생 37만8000명 돌파새 창 열림",
-          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56375",
+          "title": "“이제 소주보단 ‘이 술’”…배민아카데미 찾은 외식업주들이 와인에...새 창 열림",
+          "url": "https://www.munhwa.com/article/11632946?ref=naver",
           "channel": "네이버뉴스"
         },
         {
-          "title": "“이제 소주보단 ‘이 술’”…배민아카데미 찾은 외식업주들이 와인에...새 창 열림",
-          "url": "https://www.munhwa.com/article/11632946?ref=naver",
+          "title": "배민아카데미 \"올해의 키워드는 AI\"...누적 수강생 37만8000명 돌파새 창 열림",
+          "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56375",
           "channel": "네이버뉴스"
         },
         {
@@ -1218,6 +1186,42 @@
       "duplicates": []
     },
     {
+      "uid": "3e87f88d368272a2aa09e86ede0714ee",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/113859",
+      "title": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원...새 창 열림",
+      "summary": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원 |스마트투데이=최아랑 기자| 배달의민족(배민)과 쿠팡이츠의 ‘무료배달’ 경쟁이 과열되면서 늘어난 비용 부담을",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#소비자반응",
+        "#기업·정책"
+      ],
+      "viral_score": 63.8,
+      "status": "Rising",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-11-18T17:48:00+09:00",
+      "processed_at": "2026-11-18T23:53:17.966166+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠",
+        "무료배달"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡...새 창 열림",
+          "url": "https://www.ceoscoredaily.com/page/view/2026122316424793458",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
       "uid": "0fdd4db5cf977ba1492853a43ecb3ed8",
       "brand": "배달의민족",
       "channel": "클리앙",
@@ -1236,7 +1240,7 @@
         "소비자"
       ],
       "published_at": "2026-12-24T19:32:27+09:00",
-      "processed_at": "2026-12-29T23:18:48.385411+09:00",
+      "processed_at": "2026-12-30T07:08:45.242258+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1517,17 +1521,17 @@
       "sentiment": "negative",
       "tags": [
         "#서비스·품질",
-        "#점주·자영업",
+        "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 28.8,
+      "viral_score": 28.7,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-24T07:00:00+09:00",
-      "processed_at": "2026-12-29T23:19:09.780946+09:00",
+      "processed_at": "2026-12-30T07:09:22.718963+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -3422,6 +3426,34 @@
       ],
       "published_at": "2026-12-16T13:11:05+09:00",
       "processed_at": "2026-12-17T10:24:47.648184+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "73d89a047c19f9561649d3694b063496",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.munhwa.com/article/11639082?ref=naver",
+      "title": "공공배달앱 딜레마 6년[오후여담]새 창 열림",
+      "summary": "공공배달앱 딜레마 6년[오후여담]새 창 열림 이재명 대통령이 경기지사 시절이던 2020년 배달앱 1위 업체인 ‘배달의민족’이 수수료 부과 방식을 바꾸려 ",
+      "sentiment": "negative",
+      "tags": [
+        "#점주·자영업",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 65.5,
+      "status": "Rising",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-16T10:55:20+09:00",
+      "processed_at": "2026-12-16T16:00:47.185305+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -8817,36 +8849,6 @@
       "duplicates": []
     },
     {
-      "uid": "3e87f88d368272a2aa09e86ede0714ee",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.smarttoday.co.kr/ko-kr/articles/113859",
-      "title": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원...새 창 열림",
-      "summary": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원 |스마트투데이=최아랑 기자| 배달의민족(배민)과 쿠팡이츠의 ‘무료배달’ 경쟁이 과열되면서 늘어난 비용 부담을",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 63.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-18T17:48:00+09:00",
-      "processed_at": "2026-11-18T23:53:17.966166+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠",
-        "무료배달"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "d2a4584c8bdccbd38edd8f9405c50fce",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -8957,34 +8959,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "a8d095c643775511c123c8a16bf607a6",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.fntimes.com/html/view.php?ud=202611181051177133b5b890e35c_18",
-      "title": "업주 불만에 응답한 배민…할인 수수료 없애고 리뷰 손질했다새 창 열림",
-      "summary": "업주 불만에 응답한 배민…할인 수수료 없애고 리뷰 손질했다새 창 열림 배민이 손 본 것…수수료 줄이고 리뷰 분리하고 그동안 배달 플랫폼에 입점한 업주들은 할인 비용을 직접 부담하",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#점주·자영업",
-        "#소비자반응"
-      ],
-      "viral_score": 40.6,
-      "status": "Stable",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-11-18T11:29:51+09:00",
-      "processed_at": "2026-11-19T14:00:41.531337+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
     }
   ],
   "versus": {
@@ -8999,8 +8973,8 @@
           "summary": "[광고로 본 경영 - 배달의민족 ①] '돈워리, B마트', 30분 장보기에 담은 배민은 2025년 6월 1만 원 이하 주문의 중개이용료를 면제하는 상생안에 합의했다",
           "sentiment": "positive",
           "tags": [
+            "#서비스·품질",
             "#점주·자영업",
-            "#소비자반응",
             "#기업·정책"
           ],
           "viral_score": 58.0,
@@ -9009,8 +8983,8 @@
             "소비자",
             "점주"
           ],
-          "published_at": "2026-12-29T23:18:00+09:00",
-          "processed_at": "2026-12-29T23:19:17.531466+09:00",
+          "published_at": "2026-12-30T07:08:00+09:00",
+          "processed_at": "2026-12-30T07:09:35.414657+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9032,13 +9006,13 @@
             "#점주·자영업",
             "#마케팅·광고"
           ],
-          "viral_score": 59.8,
-          "status": "Rising",
+          "viral_score": 49.7,
+          "status": "Stable",
           "stakeholders": [
             "점주"
           ],
           "published_at": "2026-12-29T14:46:49+09:00",
-          "processed_at": "2026-12-29T23:19:12.330866+09:00",
+          "processed_at": "2026-12-30T07:09:26.758649+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9056,17 +9030,17 @@
           "summary": "배민, 탈퇴까지 11단계 '미로 설계'…닫아도 또 뜨는 멤버십 권유, 소비 공정위, 취소·탈퇴 방해 판단기준 구체화…배민 탈퇴 메뉴 접근성 논란 정부가 온라인 플랫폼의 다크패턴에 대한",
           "sentiment": "negative",
           "tags": [
+            "#서비스·품질",
             "#소비자반응",
-            "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 64.3,
+          "viral_score": 54.3,
           "status": "Rising",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-29T14:16:09+09:00",
-          "processed_at": "2026-12-29T23:19:02.431991+09:00",
+          "processed_at": "2026-12-30T07:09:10.108827+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9077,7 +9051,7 @@
         }
       ],
       "total": 3,
-      "avg_score": 60.7,
+      "avg_score": 54.0,
       "ratio": {
         "negative": 67,
         "positive": 33,
@@ -9100,14 +9074,14 @@
             "#점주·자영업",
             "#마케팅·광고"
           ],
-          "viral_score": 29.0,
+          "viral_score": 23.6,
           "status": "Stable",
           "stakeholders": [
             "소비자",
             "점주"
           ],
           "published_at": "2026-12-29T14:14:49+09:00",
-          "processed_at": "2026-12-29T23:19:15.057518+09:00",
+          "processed_at": "2026-12-30T07:09:31.071771+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9118,7 +9092,7 @@
         }
       ],
       "total": 1,
-      "avg_score": 29.0,
+      "avg_score": 23.6,
       "ratio": {
         "negative": 0,
         "positive": 0,
