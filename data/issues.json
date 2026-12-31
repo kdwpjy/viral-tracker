@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:47:44.787295+09:00",
+  "updated_at": "2027-01-01T08:10:02.589121+09:00",
   "hot": [
     {
       "uid": "242c38b43d4d215aeffb2cd0b1d62852",
@@ -14,13 +14,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 50.5,
-      "status": "Rising",
+      "viral_score": 46.1,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T06:00:00+09:00",
-      "processed_at": "2027-01-01T02:46:53.526954+09:00",
+      "processed_at": "2027-01-01T08:09:26.348111+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -42,14 +42,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 49.5,
+      "viral_score": 43.3,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T14:37:56+09:00",
-      "processed_at": "2027-01-01T02:46:47.636942+09:00",
+      "processed_at": "2027-01-01T08:09:21.710443+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -71,18 +71,47 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 45.0,
+      "viral_score": 40.7,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T05:40:16+09:00",
-      "processed_at": "2027-01-01T02:47:02.074790+09:00",
+      "processed_at": "2027-01-01T08:09:33.112199+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "41ff99e450444d329dc8dc9786fed970",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.viva100.com/article/20261231500614",
+      "title": "후라이드참잘하는집, 새해 첫 프로모션… 배민·요기요·쿠팡이츠 최대...새 창 열림",
+      "summary": "후라이드참잘하는집, 새해 첫 프로모션… 배민·요기요·쿠팡이츠 최대 후라이드참잘하는집(이하 후참잘)은 2027년 새해를 맞아 오는 1월 4일부터 24일까지 배달의민족, 요기요,",
+      "sentiment": "neutral",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 39.3,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2027-01-01T07:00:00+09:00",
+      "processed_at": "2027-01-01T08:09:05.821716+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족",
+        "쿠팡이츠"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -100,13 +129,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 38.4,
+      "viral_score": 36.4,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-30T10:40:27+09:00",
-      "processed_at": "2027-01-01T02:47:44.775600+09:00",
+      "processed_at": "2027-01-01T08:10:02.586117+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -116,25 +145,25 @@
       "duplicates": []
     },
     {
-      "uid": "c8a7c2b9245e239bbd1adc76c559d079",
+      "uid": "27a8b248dfaf9ad93d0dc614f27a860f",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=58024",
-      "title": "\"사골떡만두국 1+1로 새해 떡국 배달\" 열정국밥, 배민서 '새해엔 더 행복...새 창 열림",
-      "summary": "\"사골떡만두국 1+1로 새해 떡국 배달\" 열정국밥, 배민서 '새해엔 더 행복 배달·포장 전문 국밥 프랜차이즈 열정국밥(운영사 (주)열정코리아)이 새해를 맞아 배달의민족(배민)에서 사골떡",
-      "sentiment": "positive",
+      "url": "https://dealsite.co.kr/articles/175322",
+      "title": "[써봤더니] \"쿠팡·배민만 썼는데…\" G마켓·옥션까지 보는 AI새 창 열림",
+      "summary": "[써봤더니] \"쿠팡·배민만 썼는데…\" G마켓·옥션까지 보는 AI새 창 열림 그러나 명령어에 쿠팡과 배민의 유료 멤버십 가입 사실, 배변패드가 다 떨어졌다는 가정 때문에 두 AI 모두 ",
+      "sentiment": "neutral",
       "tags": [
         "#가격·수수료",
-        "#서비스·품질",
+        "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 37.3,
+      "viral_score": 33.7,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-31T13:49:42+09:00",
-      "processed_at": "2027-01-01T02:46:30.195875+09:00",
+      "published_at": "2027-01-01T07:00:00+09:00",
+      "processed_at": "2027-01-01T08:09:08.092127+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -156,13 +185,41 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 37.1,
+      "viral_score": 33.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T09:00:00+09:00",
-      "processed_at": "2027-01-01T02:46:39.056259+09:00",
+      "processed_at": "2027-01-01T08:09:17.394667+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "c8a7c2b9245e239bbd1adc76c559d079",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=58024",
+      "title": "\"사골떡만두국 1+1로 새해 떡국 배달\" 열정국밥, 배민서 '새해엔 더 행복...새 창 열림",
+      "summary": "\"사골떡만두국 1+1로 새해 떡국 배달\" 열정국밥, 배민서 '새해엔 더 행복 배달·포장 전문 국밥 프랜차이즈 열정국밥(운영사 (주)열정코리아)이 새해를 맞아 배달의민족(배민)에서 사골떡",
+      "sentiment": "positive",
+      "tags": [
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
+      ],
+      "viral_score": 32.6,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-31T13:49:42+09:00",
+      "processed_at": "2027-01-01T08:09:10.582342+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -184,13 +241,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 36.1,
+      "viral_score": 31.6,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T12:30:00+09:00",
-      "processed_at": "2027-01-01T02:46:50.607818+09:00",
+      "processed_at": "2027-01-01T08:09:24.101087+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -212,13 +269,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 33.6,
+      "viral_score": 31.5,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-30T11:35:00+09:00",
-      "processed_at": "2027-01-01T02:46:56.658743+09:00",
+      "processed_at": "2027-01-01T08:09:28.711194+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -227,86 +284,64 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
+    }
+  ],
+  "feed": [
     {
-      "uid": "c7fe1b69ec98a286c7961870c7132a6b",
-      "brand": "배달의민족",
+      "uid": "41ff99e450444d329dc8dc9786fed970",
+      "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
-      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522682",
-      "title": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30...새 창 열림",
-      "summary": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30 배민 운영사 우아한형제들은 기후에너지환경부, 광명시 등과 '광명시 녹색배달 확산을 위한 업무협약'을 체결했다",
-      "sentiment": "positive",
+      "url": "https://www.viva100.com/article/20261231500614",
+      "title": "후라이드참잘하는집, 새해 첫 프로모션… 배민·요기요·쿠팡이츠 최대...새 창 열림",
+      "summary": "후라이드참잘하는집, 새해 첫 프로모션… 배민·요기요·쿠팡이츠 최대 후라이드참잘하는집(이하 후참잘)은 2027년 새해를 맞아 오는 1월 4일부터 24일까지 배달의민족, 요기요,",
+      "sentiment": "neutral",
       "tags": [
-        "#라이더",
-        "#마케팅·광고",
-        "#기업·정책"
+        "#가격·수수료",
+        "#서비스·품질",
+        "#마케팅·광고"
       ],
-      "viral_score": 32.4,
+      "viral_score": 39.3,
       "status": "Stable",
       "stakeholders": [
-        "라이더"
+        "소비자"
       ],
-      "published_at": "2026-12-31T08:06:42+09:00",
-      "processed_at": "2027-01-01T02:46:41.825934+09:00",
+      "published_at": "2027-01-01T07:00:00+09:00",
+      "processed_at": "2027-01-01T08:09:05.821716+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
-        "배달의민족"
+        "배달의민족",
+        "쿠팡이츠"
       ],
-      "duplicate_count": 6,
+      "duplicate_count": 1,
       "duplicates": [
         {
-          "title": "배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기이륜차 300대...새 창 열림",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217670",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급새 창 열림",
-          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908685",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 광명시에 배달용 전기이륜차 2030년까지 300대 이상 보급새 창 열림",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365350",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 광명시와 '녹색배달' 앞장…\"배달 전기이륜차 300대 보급\"새 창 열림",
-          "url": "https://biz.sbs.co.kr/article_hub/20000355956?division=NAVER",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민 광명에서 라이더 전기이륜차 300대 시대 연다새 창 열림",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=762830",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 2030년까지 전기이륜차 300대 이상 늘린다새 창 열림",
-          "url": "https://www.etoday.co.kr/news/view/2667005",
+          "title": "쿠팡이츠, 연말 외식 수요 겨냥 프로모션…100여 개 브랜드 참여새 창 열림",
+          "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213046",
           "channel": "네이버뉴스"
         }
       ]
     },
     {
-      "uid": "84d434ab37f81bf14c7f628d4fab42ad",
+      "uid": "27a8b248dfaf9ad93d0dc614f27a860f",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.munhwa.com/article/11642587?ref=naver",
-      "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
-      "summary": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림 배달의민족 운영사 우아한형제들은 30일 기후에너지환경부·광명시 등과 ‘광명시 녹색배달 확산을 위한 업무협약(",
-      "sentiment": "positive",
+      "url": "https://dealsite.co.kr/articles/175322",
+      "title": "[써봤더니] \"쿠팡·배민만 썼는데…\" G마켓·옥션까지 보는 AI새 창 열림",
+      "summary": "[써봤더니] \"쿠팡·배민만 썼는데…\" G마켓·옥션까지 보는 AI새 창 열림 그러나 명령어에 쿠팡과 배민의 유료 멤버십 가입 사실, 배변패드가 다 떨어졌다는 가정 때문에 두 AI 모두 ",
+      "sentiment": "neutral",
       "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
+        "#가격·수수료",
+        "#소비자반응",
+        "#마케팅·광고"
       ],
-      "viral_score": 30.9,
+      "viral_score": 33.7,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2026-12-31T11:15:14+09:00",
-      "processed_at": "2027-01-01T02:46:33.111231+09:00",
+      "published_at": "2027-01-01T07:00:00+09:00",
+      "processed_at": "2027-01-01T08:09:08.092127+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -314,9 +349,7 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    }
-  ],
-  "feed": [
+    },
     {
       "uid": "7585698e03ecaa94cfa4e4dbed4892c8",
       "brand": "배달앱 일반",
@@ -366,13 +399,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 37.3,
+      "viral_score": 32.6,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T13:49:42+09:00",
-      "processed_at": "2027-01-01T02:46:30.195875+09:00",
+      "processed_at": "2027-01-01T08:09:10.582342+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -394,13 +427,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 36.1,
+      "viral_score": 31.6,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T12:30:00+09:00",
-      "processed_at": "2027-01-01T02:46:50.607818+09:00",
+      "processed_at": "2027-01-01T08:09:24.101087+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -493,13 +526,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 20.7,
+      "viral_score": 17.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T09:33:00+09:00",
-      "processed_at": "2027-01-01T02:46:35.924021+09:00",
+      "processed_at": "2027-01-01T08:09:15.037443+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -521,13 +554,13 @@
         "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 37.1,
+      "viral_score": 33.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T09:00:00+09:00",
-      "processed_at": "2027-01-01T02:46:39.056259+09:00",
+      "processed_at": "2027-01-01T08:09:17.394667+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -625,23 +658,26 @@
     },
     {
       "uid": "e4da7c20af1ca05dc6575c1ad4b1c83a",
-      "brand": "배달의민족, 쿠팡이츠",
+      "brand": "배달의민족",
       "channel": "네이버뉴스",
       "url": "https://zdnet.co.kr/view/?no=20261230130355",
       "title": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림",
-      "summary": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림 31일 배민·쿠팡이츠·요기요 등 배달앱 3사의 일간활성이용자 수(DAU) 합계는 같은 해 11월 셋째 주 평",
+      "summary": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림 업종별 주문 집중 시간대 안내…강추위 속 라이더 수급은 변수 입점업체가 연휴 기간 주문 증가에 대비할 수 있",
       "sentiment": "neutral",
       "tags": [
-        "#소비자반응",
+        "#라이더",
+        "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 19.8,
+      "viral_score": 17.2,
       "status": "Stable",
       "stakeholders": [
-        "소비자"
+        "소비자",
+        "점주",
+        "라이더"
       ],
       "published_at": "2026-12-31T08:00:04+09:00",
-      "processed_at": "2027-01-01T02:46:44.702707+09:00",
+      "processed_at": "2027-01-01T08:09:45.251091+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -663,13 +699,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 50.5,
-      "status": "Rising",
+      "viral_score": 46.1,
+      "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T06:00:00+09:00",
-      "processed_at": "2027-01-01T02:46:53.526954+09:00",
+      "processed_at": "2027-01-01T08:09:26.348111+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -697,14 +733,14 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 45.0,
+      "viral_score": 40.7,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T05:40:16+09:00",
-      "processed_at": "2027-01-01T02:47:02.074790+09:00",
+      "processed_at": "2027-01-01T08:09:33.112199+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -768,47 +804,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "3e87f88d368272a2aa09e86ede0714ee",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.smarttoday.co.kr/ko-kr/articles/113859",
-      "title": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원...새 창 열림",
-      "summary": "[무료배달의 청구서]③주문 늘어도 이익 줄었다…배민·쿠팡이츠 ‘0원 |스마트투데이=최아랑 기자| 배달의민족(배민)과 쿠팡이츠의 ‘무료배달’ 경쟁이 과열되면서 늘어난 비용 부담을",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#소비자반응",
-        "#기업·정책"
-      ],
-      "viral_score": 63.8,
-      "status": "Rising",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-11-18T17:48:00+09:00",
-      "processed_at": "2026-11-18T23:53:17.966166+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족",
-        "쿠팡이츠",
-        "무료배달"
-      ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "배민·쿠팡이츠, 새해도 1인분 배달 지원 이어간다…소액 주문 경쟁 가...새 창 열림",
-          "url": "https://www.etnews.com/20261230000316",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민·쿠팡이츠, ‘1인분 배달’ 전쟁 재점화…소액 주문으로 수익성 잡...새 창 열림",
-          "url": "https://www.ceoscoredaily.com/page/view/2026122316424793458",
-          "channel": "네이버뉴스"
-        }
-      ]
     },
     {
       "uid": "0e3d6467fd2e3943d9b737b0fbed8c45",
@@ -1026,13 +1021,13 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 27.7,
+      "viral_score": 26.8,
       "status": "Stable",
       "stakeholders": [
         "점주"
       ],
       "published_at": "2026-12-29T14:46:49+09:00",
-      "processed_at": "2027-01-01T02:47:08.438085+09:00",
+      "processed_at": "2027-01-01T08:09:38.000113+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1050,17 +1045,17 @@
       "summary": "배민, 탈퇴까지 11단계 '미로 설계'…닫아도 또 뜨는 멤버십 권유, 소비 공정위, 취소·탈퇴 방해 판단기준 구체화…배민 탈퇴 메뉴 접근성 논란 정부가 온라인 플랫폼의 다크패턴에 대한",
       "sentiment": "negative",
       "tags": [
-        "#서비스·품질",
         "#소비자반응",
+        "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 32.8,
+      "viral_score": 31.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-29T14:16:09+09:00",
-      "processed_at": "2027-01-01T02:46:59.313506+09:00",
+      "processed_at": "2027-01-01T08:09:30.909185+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -4057,34 +4052,6 @@
       "comments": 0,
       "matched_keywords": [
         "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "46feaf89a921a63768e3705250274eb9",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=213046",
-      "title": "쿠팡이츠, 연말 외식 수요 겨냥 프로모션…100여 개 브랜드 참여새 창 열림",
-      "summary": "쿠팡이츠, 연말 외식 수요 겨냥 프로모션…100여 개 브랜드 참여새 창 열림 시간대별 할인과 기간 한정 쿠폰을 활용해 소비자의 주문 빈도를 높이려는 취지라는 분석이다",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 26.7,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-14T13:33:38+09:00",
-      "processed_at": "2026-12-15T01:42:28.369684+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "쿠팡이츠"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -8992,6 +8959,34 @@
     "baemin": {
       "issues": [
         {
+          "uid": "27a8b248dfaf9ad93d0dc614f27a860f",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://dealsite.co.kr/articles/175322",
+          "title": "[써봤더니] \"쿠팡·배민만 썼는데…\" G마켓·옥션까지 보는 AI새 창 열림",
+          "summary": "[써봤더니] \"쿠팡·배민만 썼는데…\" G마켓·옥션까지 보는 AI새 창 열림 그러나 명령어에 쿠팡과 배민의 유료 멤버십 가입 사실, 배변패드가 다 떨어졌다는 가정 때문에 두 AI 모두 ",
+          "sentiment": "neutral",
+          "tags": [
+            "#가격·수수료",
+            "#소비자반응",
+            "#마케팅·광고"
+          ],
+          "viral_score": 33.7,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자"
+          ],
+          "published_at": "2027-01-01T07:00:00+09:00",
+          "processed_at": "2027-01-01T08:09:08.092127+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
           "uid": "c8a7c2b9245e239bbd1adc76c559d079",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
@@ -9004,13 +8999,13 @@
             "#서비스·품질",
             "#마케팅·광고"
           ],
-          "viral_score": 37.3,
+          "viral_score": 32.6,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-31T13:49:42+09:00",
-          "processed_at": "2027-01-01T02:46:30.195875+09:00",
+          "processed_at": "2027-01-01T08:09:10.582342+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9032,13 +9027,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 30.9,
+          "viral_score": 26.7,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-31T11:15:14+09:00",
-          "processed_at": "2027-01-01T02:46:33.111231+09:00",
+          "processed_at": "2027-01-01T08:09:12.807920+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9060,13 +9055,13 @@
             "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 20.7,
+          "viral_score": 17.9,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-31T09:33:00+09:00",
-          "processed_at": "2027-01-01T02:46:35.924021+09:00",
+          "processed_at": "2027-01-01T08:09:15.037443+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9088,13 +9083,13 @@
             "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 37.1,
+          "viral_score": 33.2,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-31T09:00:00+09:00",
-          "processed_at": "2027-01-01T02:46:39.056259+09:00",
+          "processed_at": "2027-01-01T08:09:17.394667+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9116,13 +9111,13 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 32.4,
+          "viral_score": 28.7,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2026-12-31T08:06:42+09:00",
-          "processed_at": "2027-01-01T02:46:41.825934+09:00",
+          "processed_at": "2027-01-01T08:09:19.443064+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9163,6 +9158,36 @@
           ]
         },
         {
+          "uid": "e4da7c20af1ca05dc6575c1ad4b1c83a",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "https://zdnet.co.kr/view/?no=20261230130355",
+          "title": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림",
+          "summary": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림 업종별 주문 집중 시간대 안내…강추위 속 라이더 수급은 변수 입점업체가 연휴 기간 주문 증가에 대비할 수 있",
+          "sentiment": "neutral",
+          "tags": [
+            "#라이더",
+            "#점주·자영업",
+            "#마케팅·광고"
+          ],
+          "viral_score": 17.2,
+          "status": "Stable",
+          "stakeholders": [
+            "소비자",
+            "점주",
+            "라이더"
+          ],
+          "published_at": "2026-12-31T08:00:04+09:00",
+          "processed_at": "2027-01-01T08:09:45.251091+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달앱"
+          ],
+          "duplicate_count": 0,
+          "duplicates": []
+        },
+        {
           "uid": "966e8966c875ccb7014be1510bfb6b09",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
@@ -9175,14 +9200,14 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 25.3,
+          "viral_score": 23.0,
           "status": "Stable",
           "stakeholders": [
             "라이더",
             "직원"
           ],
           "published_at": "2026-12-30T20:28:48+09:00",
-          "processed_at": "2027-01-01T02:47:32.932719+09:00",
+          "processed_at": "2027-01-01T08:09:53.531778+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9192,12 +9217,12 @@
           "duplicates": []
         }
       ],
-      "total": 6,
-      "avg_score": 30.6,
+      "total": 8,
+      "avg_score": 26.6,
       "ratio": {
         "negative": 0,
-        "positive": 83,
-        "neutral": 17
+        "positive": 62,
+        "neutral": 38
       },
       "mentions": 19
     },
@@ -9210,7 +9235,7 @@
         "positive": 0,
         "neutral": 0
       },
-      "mentions": 7
+      "mentions": 6
     }
   }
 }
