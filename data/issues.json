@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:40:50.890557+09:00",
+  "updated_at": "2027-01-01T23:16:35.224310+09:00",
   "hot": [
     {
       "uid": "0d82be6f40ac26147df126c456b270c9",
@@ -11,16 +11,15 @@
       "sentiment": "positive",
       "tags": [
         "#마케팅·광고",
-        "#기업·정책",
-        "#감동·긍정"
+        "#기업·정책"
       ],
       "viral_score": 50.0,
       "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2027-01-01T13:38:00+09:00",
-      "processed_at": "2027-01-01T13:39:49.595429+09:00",
+      "published_at": "2027-01-01T23:14:00+09:00",
+      "processed_at": "2027-01-01T23:15:31.963085+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -28,6 +27,39 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
+    },
+    {
+      "uid": "b2c76a7f66baeab42e2143eccd3353e4",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510972",
+      "title": "배민, '녹색 배달' 확산 앞장선다새 창 열림",
+      "summary": "배민, '녹색 배달' 확산 앞장선다새 창 열림 배민 운영사 지난달 30일 우아한형제들은 기후에너지환경부, 광명시 등과 '광명시 녹색배달 확산을 위한 업무협",
+      "sentiment": "positive",
+      "tags": [
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 40.8,
+      "status": "Stable",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2027-01-01T17:00:00+09:00",
+      "processed_at": "2027-01-01T23:15:29.096671+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
+          "url": "https://www.munhwa.com/article/11642587?ref=naver",
+          "channel": "네이버뉴스"
+        }
+      ]
     },
     {
       "uid": "242c38b43d4d215aeffb2cd0b1d62852",
@@ -42,46 +74,17 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 42.5,
+      "viral_score": 37.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T06:00:00+09:00",
-      "processed_at": "2027-01-01T13:40:06.306646+09:00",
+      "processed_at": "2027-01-01T23:15:49.302286+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "무료배달"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "9c2cc10898f2268bcebbbbdd792cbd84",
-      "brand": "배달의민족, 쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02984806645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "title": "국경 없는 배달앱 규제…中도 '보조금 전쟁’ 제동새 창 열림",
-      "summary": "국경 없는 배달앱 규제…中도 '보조금 전쟁’ 제동새 창 열림 한국의 공정거래위원회는 지난달 1, 2위 배달앱 ‘배달의민족’과 ‘쿠팡이츠’에 6300억원대 과징금을 부과한",
-      "sentiment": "negative",
-      "tags": [
-        "#가격·수수료",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 38.1,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주"
-      ],
-      "published_at": "2026-12-31T14:37:56+09:00",
-      "processed_at": "2027-01-01T13:40:03.720749+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -99,14 +102,71 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 37.1,
+      "viral_score": 32.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T05:40:16+09:00",
-      "processed_at": "2027-01-01T13:40:14.164291+09:00",
+      "processed_at": "2027-01-01T23:15:57.625699+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "9c2cc10898f2268bcebbbbdd792cbd84",
+      "brand": "배달의민족, 쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02984806645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "title": "국경 없는 배달앱 규제…中도 '보조금 전쟁’ 제동새 창 열림",
+      "summary": "국경 없는 배달앱 규제…中도 '보조금 전쟁’ 제동새 창 열림 한국의 공정거래위원회는 지난달 1, 2위 배달앱 ‘배달의민족’과 ‘쿠팡이츠’에 6300억원대 과징금을 부과한",
+      "sentiment": "negative",
+      "tags": [
+        "#가격·수수료",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 31.6,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자",
+        "점주"
+      ],
+      "published_at": "2026-12-31T14:37:56+09:00",
+      "processed_at": "2027-01-01T23:15:43.840328+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "14d6642be9f895e4efb47b98d82252ab",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510978",
+      "title": "\"오늘 저녁 주문해 줘\"···요기요, AI로 배달앱 경계 허문다새 창 열림",
+      "summary": "\"오늘 저녁 주문해 줘\"···요기요, AI로 배달앱 경계 허문다새 창 열림 요기요가 배달업계 최초로 인공지능(AI)을 활용해 별도의 배달앱 접속 없이 음식을 주문할 수 있는 환경 구축",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 29.3,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2027-01-01T17:50:00+09:00",
+      "processed_at": "2027-01-01T23:15:46.496319+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -128,13 +188,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 33.8,
+      "viral_score": 26.8,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2027-01-01T07:00:00+09:00",
-      "processed_at": "2027-01-01T13:39:52.463721+09:00",
+      "processed_at": "2027-01-01T23:15:34.909575+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -157,13 +217,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 28.8,
+      "viral_score": 23.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T13:49:42+09:00",
-      "processed_at": "2027-01-01T13:39:55.631475+09:00",
+      "processed_at": "2027-01-01T23:15:38.162411+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -185,14 +245,14 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 28.0,
+      "viral_score": 23.4,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T12:30:00+09:00",
-      "processed_at": "2027-01-01T13:40:47.925569+09:00",
+      "processed_at": "2027-01-01T23:16:32.166320+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -202,110 +262,26 @@
       "duplicates": []
     },
     {
-      "uid": "84d434ab37f81bf14c7f628d4fab42ad",
+      "uid": "c7fe1b69ec98a286c7961870c7132a6b",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
-      "url": "https://www.munhwa.com/article/11642587?ref=naver",
-      "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
-      "summary": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림 배달의민족 운영사 우아한형제들은 30일 기후에너지환경부·광명시 등과 ‘광명시 녹색배달 확산을 위한 업무협약(",
-      "sentiment": "positive",
+      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522682",
+      "title": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30...새 창 열림",
+      "summary": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30 배민은 앱과 라이더 채널을 통해 전기이륜차 전환사업을 알리는 캠페인을 운영하고 안전교육을 시행한다",
+      "sentiment": "neutral",
       "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 23.3,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-31T11:15:14+09:00",
-      "processed_at": "2027-01-01T13:39:58.299576+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기이륜차 300대...새 창 열림",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217670",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "d27d8e8877aa346f3390e1e700367cc9",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908685",
-      "title": "배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급새 창 열림",
-      "summary": "배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급새 창 열림 배민은 앱과 라이더 채널로 전기이륜차 전환사업을 알리고 라이더 안전교육을 시행한다",
-      "sentiment": "positive",
-      "tags": [
-        "#가격·수수료",
         "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 21.7,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더",
-        "직원"
-      ],
-      "published_at": "2026-12-30T22:12:13+09:00",
-      "processed_at": "2027-01-01T13:40:37.631018+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 4,
-      "duplicates": [
-        {
-          "title": "배민, 광명시에 배달용 전기이륜차 2030년까지 300대 이상 보급새 창 열림",
-          "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365350",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30...새 창 열림",
-          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522682",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민 광명에서 라이더 전기이륜차 300대 시대 연다새 창 열림",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=762830",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 2030년까지 전기이륜차 300대 이상 늘린다새 창 열림",
-          "url": "https://www.etoday.co.kr/news/view/2667005",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
-      "uid": "966e8966c875ccb7014be1510bfb6b09",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.finomy.com/news/articleView.html?idxno=271490",
-      "title": "배민, 정부·지자체 손잡고 전기이륜차 전환 속도새 창 열림",
-      "summary": "배민, 정부·지자체 손잡고 전기이륜차 전환 속도새 창 열림 배민은 앱과 라이더 전용 채널을 통해 전기이륜차 전환 지원사업을 알리고 안전교육을 진행한다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 21.2,
+      "viral_score": 15.3,
       "status": "Stable",
       "stakeholders": [
         "라이더",
         "직원"
       ],
-      "published_at": "2026-12-30T20:28:48+09:00",
-      "processed_at": "2027-01-01T13:40:40.058389+09:00",
+      "published_at": "2026-12-31T08:06:42+09:00",
+      "processed_at": "2027-01-01T23:16:09.850482+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -357,6 +333,83 @@
       ]
     },
     {
+      "uid": "c7508a0c5ca9b0b54c60c6edc929b810",
+      "brand": "쿠팡이츠",
+      "channel": "네이버뉴스",
+      "url": "https://www.insight.co.kr/news/584645",
+      "title": "AI 플랫폼으로 넓어진 배달앱 경쟁... 요기요, 앱 밖 주문 '승부수'새 창 열림",
+      "summary": "AI 플랫폼으로 넓어진 배달앱 경쟁 요기요, 앱 밖 주문 '승부수'새 창 열림",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 32.8,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2026-12-03T13:02:58+09:00",
+      "processed_at": "2026-12-03T14:58:52.890260+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
+      ],
+      "duplicate_count": 1,
+      "duplicates": [
+        {
+          "title": "\"오늘 저녁 주문해 줘\"···요기요, AI로 배달앱 경계 허문다새 창 열림",
+          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510978",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
+      "uid": "9c33d756cc6338d9623150195d919227",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "http://www.joseilbo.com/news/news_read.php?uid=582851&class=17&grp=",
+      "title": "\"라이더 부담 덜고 매연·소음 줄이고\"…배민·광명시, '녹색배달' 확대새 창 열림",
+      "summary": "\"라이더 부담 덜고 매연·소음 줄이고\"…배민·광명시, '녹색배달' 확대새 창 열림 배달의민족이 정부 및 지방자치단체와 손잡고 배달용 전기이륜차 보급 확대에 나선다",
+      "sentiment": "positive",
+      "tags": [
+        "#라이더",
+        "#기업·정책"
+      ],
+      "viral_score": 53.1,
+      "status": "Rising",
+      "stakeholders": [
+        "라이더"
+      ],
+      "published_at": "2026-12-30T11:02:06+09:00",
+      "processed_at": "2026-12-30T11:35:56.553767+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
+      ],
+      "duplicate_count": 3,
+      "duplicates": [
+        {
+          "title": "배민, '녹색 배달' 확산 앞장선다새 창 열림",
+          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510972",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기이륜차 300대...새 창 열림",
+          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217670",
+          "channel": "네이버뉴스"
+        },
+        {
+          "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
+          "url": "https://www.munhwa.com/article/11642587?ref=naver",
+          "channel": "네이버뉴스"
+        }
+      ]
+    },
+    {
       "uid": "41ff99e450444d329dc8dc9786fed970",
       "brand": "배달의민족, 쿠팡이츠",
       "channel": "네이버뉴스",
@@ -369,13 +422,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 33.8,
+      "viral_score": 26.8,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2027-01-01T07:00:00+09:00",
-      "processed_at": "2027-01-01T13:39:52.463721+09:00",
+      "processed_at": "2027-01-01T23:15:34.909575+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -468,13 +521,13 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 28.8,
+      "viral_score": 23.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T13:49:42+09:00",
-      "processed_at": "2027-01-01T13:39:55.631475+09:00",
+      "processed_at": "2027-01-01T23:15:38.162411+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -496,14 +549,14 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 28.0,
+      "viral_score": 23.4,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T12:30:00+09:00",
-      "processed_at": "2027-01-01T13:40:47.925569+09:00",
+      "processed_at": "2027-01-01T23:16:32.166320+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -511,44 +564,6 @@
       ],
       "duplicate_count": 0,
       "duplicates": []
-    },
-    {
-      "uid": "9c33d756cc6338d9623150195d919227",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "http://www.joseilbo.com/news/news_read.php?uid=582851&class=17&grp=",
-      "title": "\"라이더 부담 덜고 매연·소음 줄이고\"…배민·광명시, '녹색배달' 확대새 창 열림",
-      "summary": "\"라이더 부담 덜고 매연·소음 줄이고\"…배민·광명시, '녹색배달' 확대새 창 열림 배달의민족이 정부 및 지방자치단체와 손잡고 배달용 전기이륜차 보급 확대에 나선다",
-      "sentiment": "positive",
-      "tags": [
-        "#라이더",
-        "#기업·정책"
-      ],
-      "viral_score": 53.1,
-      "status": "Rising",
-      "stakeholders": [
-        "라이더"
-      ],
-      "published_at": "2026-12-30T11:02:06+09:00",
-      "processed_at": "2026-12-30T11:35:56.553767+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 2,
-      "duplicates": [
-        {
-          "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
-          "url": "https://www.munhwa.com/article/11642587?ref=naver",
-          "channel": "네이버뉴스"
-        },
-        {
-          "title": "배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기이륜차 300대...새 창 열림",
-          "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217670",
-          "channel": "네이버뉴스"
-        }
-      ]
     },
     {
       "uid": "87eafe8c1d149792f8a66187aac785ac",
@@ -734,7 +749,7 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 15.1,
+      "viral_score": 12.5,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -742,7 +757,7 @@
         "라이더"
       ],
       "published_at": "2026-12-31T08:00:04+09:00",
-      "processed_at": "2027-01-01T13:40:30.410281+09:00",
+      "processed_at": "2027-01-01T23:16:12.601026+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -764,13 +779,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 42.5,
+      "viral_score": 37.9,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T06:00:00+09:00",
-      "processed_at": "2027-01-01T13:40:06.306646+09:00",
+      "processed_at": "2027-01-01T23:15:49.302286+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -798,14 +813,14 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 37.1,
+      "viral_score": 32.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T05:40:16+09:00",
-      "processed_at": "2027-01-01T13:40:14.164291+09:00",
+      "processed_at": "2027-01-01T23:15:57.625699+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1111,17 +1126,17 @@
       "summary": "배민, 탈퇴까지 11단계 '미로 설계'…닫아도 또 뜨는 멤버십 권유, 소비 공정위, 취소·탈퇴 방해 판단기준 구체화…배민 탈퇴 메뉴 접근성 논란 정부가 온라인 플랫폼의 다크패턴에 대한",
       "sentiment": "negative",
       "tags": [
+        "#서비스·품질",
         "#소비자반응",
-        "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 31.3,
+      "viral_score": 30.4,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-29T14:16:09+09:00",
-      "processed_at": "2027-01-01T13:40:11.619200+09:00",
+      "processed_at": "2027-01-01T23:15:54.958585+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1685,40 +1700,6 @@
       "duplicates": []
     },
     {
-      "uid": "e1967dfc599809685d2cc5c8496c5ee5",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.socialvalue.kr/news/view/1065580432728542",
-      "title": "배민아카데미, 누적 참여자 37만명 돌파…외식업계도 AI 열풍새 창 열림",
-      "summary": "배민아카데미, 누적 참여자 37만명 돌파…외식업계도 AI 열풍새 창 열림 배달앱을 이용하는 외식업주들 사이에서도 인공지능(AI)을 활용한 매장 운영에 대한 관심이 높아지고 있다",
-      "sentiment": "positive",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 51.4,
-      "status": "Rising",
-      "stakeholders": [
-        "점주"
-      ],
-      "published_at": "2026-12-24T11:33:06+09:00",
-      "processed_at": "2026-12-24T13:08:19.248713+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민아카데미, 누적 수강생 37만8000명 돌파…올해 교육 키워드는 AI새 창 열림",
-          "url": "http://www.ttlnews.com/news/articleView.html?idxno=3175499",
-          "channel": "네이버뉴스"
-        }
-      ]
-    },
-    {
       "uid": "fb4e4b75d2197f4ba82277f203092e57",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -1967,6 +1948,34 @@
       "comments": 0,
       "matched_keywords": [
         "배달앱"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "e1967dfc599809685d2cc5c8496c5ee5",
+      "brand": "배달의민족",
+      "channel": "네이버뉴스",
+      "url": "https://www.socialvalue.kr/news/view/1065580432728542",
+      "title": "배민아카데미, 누적 참여자 37만명 돌파…외식업계도 AI 열풍새 창 열림",
+      "summary": "배민아카데미, 누적 참여자 37만명 돌파…외식업계도 AI 열풍새 창 열림 배달앱을 이용하는 외식업주들 사이에서도 인공지능(AI)을 활용한 매장 운영에 대한 관심이 높아지고 있다",
+      "sentiment": "positive",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 51.4,
+      "status": "Rising",
+      "stakeholders": [
+        "점주"
+      ],
+      "published_at": "2026-12-24T11:33:06+09:00",
+      "processed_at": "2026-12-24T13:08:19.248713+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달의민족"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -5991,34 +6000,6 @@
       "duplicates": []
     },
     {
-      "uid": "c7508a0c5ca9b0b54c60c6edc929b810",
-      "brand": "쿠팡이츠",
-      "channel": "네이버뉴스",
-      "url": "https://www.insight.co.kr/news/584645",
-      "title": "AI 플랫폼으로 넓어진 배달앱 경쟁... 요기요, 앱 밖 주문 '승부수'새 창 열림",
-      "summary": "AI 플랫폼으로 넓어진 배달앱 경쟁 요기요, 앱 밖 주문 '승부수'새 창 열림",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 32.8,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2026-12-03T13:02:58+09:00",
-      "processed_at": "2026-12-03T14:58:52.890260+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
       "uid": "ce2ca8f0044afaf5132b8bde145e6368",
       "brand": "배달의민족",
       "channel": "네이버뉴스",
@@ -9006,16 +8987,15 @@
           "sentiment": "positive",
           "tags": [
             "#마케팅·광고",
-            "#기업·정책",
-            "#감동·긍정"
+            "#기업·정책"
           ],
           "viral_score": 50.0,
           "status": "Rising",
           "stakeholders": [
             "소비자"
           ],
-          "published_at": "2027-01-01T13:38:00+09:00",
-          "processed_at": "2027-01-01T13:39:49.595429+09:00",
+          "published_at": "2027-01-01T23:14:00+09:00",
+          "processed_at": "2027-01-01T23:15:31.963085+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9023,6 +9003,39 @@
           ],
           "duplicate_count": 0,
           "duplicates": []
+        },
+        {
+          "uid": "b2c76a7f66baeab42e2143eccd3353e4",
+          "brand": "배달의민족",
+          "channel": "네이버뉴스",
+          "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510972",
+          "title": "배민, '녹색 배달' 확산 앞장선다새 창 열림",
+          "summary": "배민, '녹색 배달' 확산 앞장선다새 창 열림 배민 운영사 지난달 30일 우아한형제들은 기후에너지환경부, 광명시 등과 '광명시 녹색배달 확산을 위한 업무협",
+          "sentiment": "positive",
+          "tags": [
+            "#마케팅·광고",
+            "#기업·정책"
+          ],
+          "viral_score": 40.8,
+          "status": "Stable",
+          "stakeholders": [
+            "라이더"
+          ],
+          "published_at": "2027-01-01T17:00:00+09:00",
+          "processed_at": "2027-01-01T23:15:29.096671+09:00",
+          "views": 0,
+          "comments": 0,
+          "matched_keywords": [
+            "배달의민족"
+          ],
+          "duplicate_count": 1,
+          "duplicates": [
+            {
+              "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
+              "url": "https://www.munhwa.com/article/11642587?ref=naver",
+              "channel": "네이버뉴스"
+            }
+          ]
         },
         {
           "uid": "c8a7c2b9245e239bbd1adc76c559d079",
@@ -9037,13 +9050,13 @@
             "#서비스·품질",
             "#마케팅·광고"
           ],
-          "viral_score": 28.8,
+          "viral_score": 23.9,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-31T13:49:42+09:00",
-          "processed_at": "2027-01-01T13:39:55.631475+09:00",
+          "processed_at": "2027-01-01T23:15:38.162411+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9053,116 +9066,33 @@
           "duplicates": []
         },
         {
-          "uid": "84d434ab37f81bf14c7f628d4fab42ad",
+          "uid": "c7fe1b69ec98a286c7961870c7132a6b",
           "brand": "배달의민족",
           "channel": "네이버뉴스",
-          "url": "https://www.munhwa.com/article/11642587?ref=naver",
-          "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
-          "summary": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림 배달의민족 운영사 우아한형제들은 30일 기후에너지환경부·광명시 등과 ‘광명시 녹색배달 확산을 위한 업무협약(",
-          "sentiment": "positive",
+          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522682",
+          "title": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30...새 창 열림",
+          "summary": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30 배민은 앱과 라이더 채널을 통해 전기이륜차 전환사업을 알리는 캠페인을 운영하고 안전교육을 시행한다",
+          "sentiment": "neutral",
           "tags": [
-            "#서비스·품질",
+            "#라이더",
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 23.3,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-31T11:15:14+09:00",
-          "processed_at": "2027-01-01T13:39:58.299576+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 1,
-          "duplicates": [
-            {
-              "title": "배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기이륜차 300대...새 창 열림",
-              "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217670",
-              "channel": "네이버뉴스"
-            }
-          ]
-        },
-        {
-          "uid": "8f45f60ab95f93f185935cf3e9115529",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.wikitree.co.kr/articles/1187929",
-          "title": "'배민 1년 주문액' 늘 궁금했는데... 이렇게 간단할 줄 정말 몰랐습니다새 창 열림",
-          "summary": "'배민 1년 주문액' 늘 궁금했는데 이렇게 간단할 줄 정말 몰랐습니다새 창 열림",
-          "sentiment": "neutral",
-          "tags": [
-            "#서비스·품질",
-            "#소비자반응",
-            "#마케팅·광고"
-          ],
-          "viral_score": 15.7,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자"
-          ],
-          "published_at": "2026-12-31T09:33:00+09:00",
-          "processed_at": "2027-01-01T13:40:00.986226+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "d27d8e8877aa346f3390e1e700367cc9",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908685",
-          "title": "배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급새 창 열림",
-          "summary": "배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급새 창 열림 배민은 앱과 라이더 채널로 전기이륜차 전환사업을 알리고 라이더 안전교육을 시행한다",
-          "sentiment": "positive",
-          "tags": [
-            "#가격·수수료",
-            "#라이더",
-            "#기업·정책"
-          ],
-          "viral_score": 21.7,
+          "viral_score": 15.3,
           "status": "Stable",
           "stakeholders": [
             "라이더",
             "직원"
           ],
-          "published_at": "2026-12-30T22:12:13+09:00",
-          "processed_at": "2027-01-01T13:40:37.631018+09:00",
+          "published_at": "2026-12-31T08:06:42+09:00",
+          "processed_at": "2027-01-01T23:16:09.850482+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달의민족"
           ],
-          "duplicate_count": 4,
-          "duplicates": [
-            {
-              "title": "배민, 광명시에 배달용 전기이륜차 2030년까지 300대 이상 보급새 창 열림",
-              "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365350",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30...새 창 열림",
-              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522682",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민 광명에서 라이더 전기이륜차 300대 시대 연다새 창 열림",
-              "url": "https://www.econovill.com/news/articleView.html?idxno=762830",
-              "channel": "네이버뉴스"
-            },
-            {
-              "title": "배민, 2030년까지 전기이륜차 300대 이상 늘린다새 창 열림",
-              "url": "https://www.etoday.co.kr/news/view/2667005",
-              "channel": "네이버뉴스"
-            }
-          ]
+          "duplicate_count": 0,
+          "duplicates": []
         },
         {
           "uid": "e4da7c20af1ca05dc6575c1ad4b1c83a",
@@ -9177,7 +9107,7 @@
             "#점주·자영업",
             "#마케팅·광고"
           ],
-          "viral_score": 15.1,
+          "viral_score": 12.5,
           "status": "Stable",
           "stakeholders": [
             "소비자",
@@ -9185,7 +9115,7 @@
             "라이더"
           ],
           "published_at": "2026-12-31T08:00:04+09:00",
-          "processed_at": "2027-01-01T13:40:30.410281+09:00",
+          "processed_at": "2027-01-01T23:16:12.601026+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -9193,45 +9123,16 @@
           ],
           "duplicate_count": 0,
           "duplicates": []
-        },
-        {
-          "uid": "966e8966c875ccb7014be1510bfb6b09",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "http://www.finomy.com/news/articleView.html?idxno=271490",
-          "title": "배민, 정부·지자체 손잡고 전기이륜차 전환 속도새 창 열림",
-          "summary": "배민, 정부·지자체 손잡고 전기이륜차 전환 속도새 창 열림 배민은 앱과 라이더 전용 채널을 통해 전기이륜차 전환 지원사업을 알리고 안전교육을 진행한다",
-          "sentiment": "positive",
-          "tags": [
-            "#서비스·품질",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 21.2,
-          "status": "Stable",
-          "stakeholders": [
-            "라이더",
-            "직원"
-          ],
-          "published_at": "2026-12-30T20:28:48+09:00",
-          "processed_at": "2027-01-01T13:40:40.058389+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
         }
       ],
-      "total": 7,
-      "avg_score": 25.1,
+      "total": 5,
+      "avg_score": 28.5,
       "ratio": {
         "negative": 0,
-        "positive": 71,
-        "neutral": 29
+        "positive": 60,
+        "neutral": 40
       },
-      "mentions": 15
+      "mentions": 8
     },
     "coupang": {
       "issues": [],
@@ -9242,7 +9143,7 @@
         "positive": 0,
         "neutral": 0
       },
-      "mentions": 4
+      "mentions": 3
     }
   }
 }
