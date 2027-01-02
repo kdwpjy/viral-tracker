@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:03:50.383698+09:00",
+  "updated_at": "2027-01-02T11:31:31.272343+09:00",
   "hot": [
     {
       "uid": "0d82be6f40ac26147df126c456b270c9",
@@ -11,15 +11,16 @@
       "sentiment": "positive",
       "tags": [
         "#마케팅·광고",
-        "#기업·정책"
+        "#기업·정책",
+        "#감동·긍정"
       ],
       "viral_score": 50.0,
       "status": "Rising",
       "stakeholders": [
         "소비자"
       ],
-      "published_at": "2027-01-02T07:01:00+09:00",
-      "processed_at": "2027-01-02T07:02:49.084412+09:00",
+      "published_at": "2027-01-02T11:29:00+09:00",
+      "processed_at": "2027-01-02T11:30:12.602339+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -40,26 +41,20 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 32.3,
+      "viral_score": 28.5,
       "status": "Stable",
       "stakeholders": [
         "라이더"
       ],
       "published_at": "2027-01-01T17:00:00+09:00",
-      "processed_at": "2027-01-02T07:02:46.275448+09:00",
+      "processed_at": "2027-01-02T11:30:08.894191+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족"
       ],
-      "duplicate_count": 1,
-      "duplicates": [
-        {
-          "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
-          "url": "https://www.munhwa.com/article/11642587?ref=naver",
-          "channel": "네이버뉴스"
-        }
-      ]
+      "duplicate_count": 0,
+      "duplicates": []
     },
     {
       "uid": "9c2cc10898f2268bcebbbbdd792cbd84",
@@ -74,42 +69,14 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 27.8,
+      "viral_score": 26.2,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T14:37:56+09:00",
-      "processed_at": "2027-01-02T07:03:00.707525+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "14d6642be9f895e4efb47b98d82252ab",
-      "brand": "배달앱 일반",
-      "channel": "네이버뉴스",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510978",
-      "title": "\"오늘 저녁 주문해 줘\"···요기요, AI로 배달앱 경계 허문다새 창 열림",
-      "summary": "\"오늘 저녁 주문해 줘\"···요기요, AI로 배달앱 경계 허문다새 창 열림 요기요가 배달업계 최초로 인공지능(AI)을 활용해 별도의 배달앱 접속 없이 음식을 주문할 수 있는 환경 구축",
-      "sentiment": "neutral",
-      "tags": [
-        "#서비스·품질",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 23.1,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자"
-      ],
-      "published_at": "2027-01-01T17:50:00+09:00",
-      "processed_at": "2027-01-02T07:03:03.290469+09:00",
+      "processed_at": "2027-01-02T11:31:20.109735+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -131,18 +98,46 @@
         "#서비스·품질",
         "#마케팅·광고"
       ],
-      "viral_score": 22.9,
+      "viral_score": 21.1,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2027-01-01T07:00:00+09:00",
-      "processed_at": "2027-01-02T07:02:51.956679+09:00",
+      "processed_at": "2027-01-02T11:30:16.287034+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
         "배달의민족",
         "쿠팡이츠"
+      ],
+      "duplicate_count": 0,
+      "duplicates": []
+    },
+    {
+      "uid": "14d6642be9f895e4efb47b98d82252ab",
+      "brand": "배달앱 일반",
+      "channel": "네이버뉴스",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510978",
+      "title": "\"오늘 저녁 주문해 줘\"···요기요, AI로 배달앱 경계 허문다새 창 열림",
+      "summary": "\"오늘 저녁 주문해 줘\"···요기요, AI로 배달앱 경계 허문다새 창 열림 요기요가 배달업계 최초로 인공지능(AI)을 활용해 별도의 배달앱 접속 없이 음식을 주문할 수 있는 환경 구축",
+      "sentiment": "neutral",
+      "tags": [
+        "#서비스·품질",
+        "#마케팅·광고",
+        "#기업·정책"
+      ],
+      "viral_score": 20.4,
+      "status": "Stable",
+      "stakeholders": [
+        "소비자"
+      ],
+      "published_at": "2027-01-01T17:50:00+09:00",
+      "processed_at": "2027-01-02T11:30:27.272416+09:00",
+      "views": 0,
+      "comments": 0,
+      "matched_keywords": [
+        "배달앱"
       ],
       "duplicate_count": 0,
       "duplicates": []
@@ -157,16 +152,16 @@
       "sentiment": "positive",
       "tags": [
         "#가격·수수료",
-        "#서비스·품질",
+        "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 21.2,
+      "viral_score": 20.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T13:49:42+09:00",
-      "processed_at": "2027-01-02T07:02:55.140172+09:00",
+      "processed_at": "2027-01-02T11:30:20.426491+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -184,77 +179,18 @@
       "summary": "왓더버거, 배달앱 마케팅 앞세워 가맹점 매출 확대 도와새 창 열림 수제버거 가맹 브랜드 왓더버거가 배달앱 마케팅을 앞세워 점주들의 손님 확보와 매출 확대를 돕고 있다",
       "sentiment": "positive",
       "tags": [
-        "#서비스·품질",
+        "#가격·수수료",
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 20.8,
+      "viral_score": 19.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T12:30:00+09:00",
-      "processed_at": "2027-01-02T07:03:47.418793+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달앱"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "c7fe1b69ec98a286c7961870c7132a6b",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522682",
-      "title": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30...새 창 열림",
-      "summary": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30 배민은 앱과 라이더 채널을 통해 전기이륜차 전환사업을 알리는 캠페인을 운영하고 안전교육을 시행한다",
-      "sentiment": "neutral",
-      "tags": [
-        "#라이더",
-        "#마케팅·광고",
-        "#기업·정책"
-      ],
-      "viral_score": 13.8,
-      "status": "Stable",
-      "stakeholders": [
-        "라이더",
-        "직원"
-      ],
-      "published_at": "2026-12-31T08:06:42+09:00",
-      "processed_at": "2027-01-02T07:03:25.627135+09:00",
-      "views": 0,
-      "comments": 0,
-      "matched_keywords": [
-        "배달의민족"
-      ],
-      "duplicate_count": 0,
-      "duplicates": []
-    },
-    {
-      "uid": "e4da7c20af1ca05dc6575c1ad4b1c83a",
-      "brand": "배달의민족",
-      "channel": "네이버뉴스",
-      "url": "https://zdnet.co.kr/view/?no=20261230130355",
-      "title": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림",
-      "summary": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림 업종별 주문 집중 시간대 안내…강추위 속 라이더 수급은 변수 입점업체가 연휴 기간 주문 증가에 대비할 수 있",
-      "sentiment": "neutral",
-      "tags": [
-        "#라이더",
-        "#점주·자영업",
-        "#마케팅·광고"
-      ],
-      "viral_score": 10.9,
-      "status": "Stable",
-      "stakeholders": [
-        "소비자",
-        "점주",
-        "라이더"
-      ],
-      "published_at": "2026-12-31T08:00:04+09:00",
-      "processed_at": "2027-01-02T07:03:28.241882+09:00",
+      "processed_at": "2027-01-02T11:31:27.516584+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -490,16 +426,16 @@
       "sentiment": "positive",
       "tags": [
         "#가격·수수료",
-        "#서비스·품질",
+        "#소비자반응",
         "#마케팅·광고"
       ],
-      "viral_score": 21.2,
+      "viral_score": 20.0,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T13:49:42+09:00",
-      "processed_at": "2027-01-02T07:02:55.140172+09:00",
+      "processed_at": "2027-01-02T11:30:20.426491+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -517,18 +453,18 @@
       "summary": "왓더버거, 배달앱 마케팅 앞세워 가맹점 매출 확대 도와새 창 열림 수제버거 가맹 브랜드 왓더버거가 배달앱 마케팅을 앞세워 점주들의 손님 확보와 매출 확대를 돕고 있다",
       "sentiment": "positive",
       "tags": [
-        "#서비스·품질",
+        "#가격·수수료",
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 20.8,
+      "viral_score": 19.6,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T12:30:00+09:00",
-      "processed_at": "2027-01-02T07:03:47.418793+09:00",
+      "processed_at": "2027-01-02T11:31:27.516584+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -721,7 +657,7 @@
         "#점주·자영업",
         "#마케팅·광고"
       ],
-      "viral_score": 10.9,
+      "viral_score": 10.3,
       "status": "Stable",
       "stakeholders": [
         "소비자",
@@ -729,7 +665,7 @@
         "라이더"
       ],
       "published_at": "2026-12-31T08:00:04+09:00",
-      "processed_at": "2027-01-02T07:03:28.241882+09:00",
+      "processed_at": "2027-01-02T11:30:59.711375+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -751,13 +687,13 @@
         "#마케팅·광고",
         "#기업·정책"
       ],
-      "viral_score": 35.3,
+      "viral_score": 34.2,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-31T06:00:00+09:00",
-      "processed_at": "2027-01-02T07:03:06.008790+09:00",
+      "processed_at": "2027-01-02T11:30:30.742980+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -785,14 +721,14 @@
         "#점주·자영업",
         "#기업·정책"
       ],
-      "viral_score": 30.0,
+      "viral_score": 28.9,
       "status": "Stable",
       "stakeholders": [
         "소비자",
         "점주"
       ],
       "published_at": "2026-12-31T05:40:16+09:00",
-      "processed_at": "2027-01-02T07:03:14.079825+09:00",
+      "processed_at": "2027-01-02T11:30:41.270474+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -1102,13 +1038,13 @@
         "#소비자반응",
         "#기업·정책"
       ],
-      "viral_score": 29.9,
+      "viral_score": 29.7,
       "status": "Stable",
       "stakeholders": [
         "소비자"
       ],
       "published_at": "2026-12-29T14:16:09+09:00",
-      "processed_at": "2027-01-02T07:03:11.481106+09:00",
+      "processed_at": "2027-01-02T11:30:37.866847+09:00",
       "views": 0,
       "comments": 0,
       "matched_keywords": [
@@ -8959,15 +8895,16 @@
           "sentiment": "positive",
           "tags": [
             "#마케팅·광고",
-            "#기업·정책"
+            "#기업·정책",
+            "#감동·긍정"
           ],
           "viral_score": 50.0,
           "status": "Rising",
           "stakeholders": [
             "소비자"
           ],
-          "published_at": "2027-01-02T07:01:00+09:00",
-          "processed_at": "2027-01-02T07:02:49.084412+09:00",
+          "published_at": "2027-01-02T11:29:00+09:00",
+          "processed_at": "2027-01-02T11:30:12.602339+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
@@ -8988,26 +8925,20 @@
             "#마케팅·광고",
             "#기업·정책"
           ],
-          "viral_score": 32.3,
+          "viral_score": 28.5,
           "status": "Stable",
           "stakeholders": [
             "라이더"
           ],
           "published_at": "2027-01-01T17:00:00+09:00",
-          "processed_at": "2027-01-02T07:02:46.275448+09:00",
+          "processed_at": "2027-01-02T11:30:08.894191+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달의민족"
           ],
-          "duplicate_count": 1,
-          "duplicates": [
-            {
-              "title": "배민, 광명시·기후에너지부와 ‘녹색배달’ 협약새 창 열림",
-              "url": "https://www.munhwa.com/article/11642587?ref=naver",
-              "channel": "네이버뉴스"
-            }
-          ]
+          "duplicate_count": 0,
+          "duplicates": []
         },
         {
           "uid": "c8a7c2b9245e239bbd1adc76c559d079",
@@ -9019,92 +8950,33 @@
           "sentiment": "positive",
           "tags": [
             "#가격·수수료",
-            "#서비스·품질",
+            "#소비자반응",
             "#마케팅·광고"
           ],
-          "viral_score": 21.2,
+          "viral_score": 20.0,
           "status": "Stable",
           "stakeholders": [
             "소비자"
           ],
           "published_at": "2026-12-31T13:49:42+09:00",
-          "processed_at": "2027-01-02T07:02:55.140172+09:00",
+          "processed_at": "2027-01-02T11:30:20.426491+09:00",
           "views": 0,
           "comments": 0,
           "matched_keywords": [
             "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "c7fe1b69ec98a286c7961870c7132a6b",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522682",
-          "title": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30...새 창 열림",
-          "summary": "[뉴스워커_배민] 광명시 전기이륜차 보급 확대…2030년까지 라이더에 30 배민은 앱과 라이더 채널을 통해 전기이륜차 전환사업을 알리는 캠페인을 운영하고 안전교육을 시행한다",
-          "sentiment": "neutral",
-          "tags": [
-            "#라이더",
-            "#마케팅·광고",
-            "#기업·정책"
-          ],
-          "viral_score": 13.8,
-          "status": "Stable",
-          "stakeholders": [
-            "라이더",
-            "직원"
-          ],
-          "published_at": "2026-12-31T08:06:42+09:00",
-          "processed_at": "2027-01-02T07:03:25.627135+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달의민족"
-          ],
-          "duplicate_count": 0,
-          "duplicates": []
-        },
-        {
-          "uid": "e4da7c20af1ca05dc6575c1ad4b1c83a",
-          "brand": "배달의민족",
-          "channel": "네이버뉴스",
-          "url": "https://zdnet.co.kr/view/?no=20261230130355",
-          "title": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림",
-          "summary": "새해 첫날 최저 영하 15도…배달앱, 신정 연휴 특수 잡을까새 창 열림 업종별 주문 집중 시간대 안내…강추위 속 라이더 수급은 변수 입점업체가 연휴 기간 주문 증가에 대비할 수 있",
-          "sentiment": "neutral",
-          "tags": [
-            "#라이더",
-            "#점주·자영업",
-            "#마케팅·광고"
-          ],
-          "viral_score": 10.9,
-          "status": "Stable",
-          "stakeholders": [
-            "소비자",
-            "점주",
-            "라이더"
-          ],
-          "published_at": "2026-12-31T08:00:04+09:00",
-          "processed_at": "2027-01-02T07:03:28.241882+09:00",
-          "views": 0,
-          "comments": 0,
-          "matched_keywords": [
-            "배달앱"
           ],
           "duplicate_count": 0,
           "duplicates": []
         }
       ],
-      "total": 5,
-      "avg_score": 25.6,
+      "total": 3,
+      "avg_score": 32.8,
       "ratio": {
         "negative": 0,
-        "positive": 60,
-        "neutral": 40
+        "positive": 100,
+        "neutral": 0
       },
-      "mentions": 7
+      "mentions": 5
     },
     "coupang": {
       "issues": [],
